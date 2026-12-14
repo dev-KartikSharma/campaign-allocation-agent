@@ -1,0 +1,82 @@
+{
+  "case_id": "case_296",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {
+      "ad_123": 18.0,
+      "ad_124": 25.0
+    },
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1402"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1402"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3935,
+      "output_tokens": 2295,
+      "cost_usd": 0.0,
+      "latency_ms": 8080,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id=None."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3978,
+      "output_tokens": 1679,
+      "cost_usd": 0.0,
+      "latency_ms": 4878,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_296",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1402\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1402\"},\"spend_usd\":1090.08,\"qualifying_outcomes\":240,\"primary\":{\"name\":\"net_value\",\"value\":3229.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.13,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1402\"},\"spend_usd\":1090.08,\"qualifying_outcomes\":192,\"primary\":{\"name\":\"net_value\",\"value\":3709.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_124\",\"element\":\"cta\",\"proposed_change\":\"Retain CTA 'Check availability'\",\"reason\":\"ad_124 leads in net contribution per dollar ($3.36 vs ad_123's $2.96) despite fewer outcomes, indicating higher-value conversion behavior consistent with the 'Check availability' CTA framing. This CTA aligns with the objective of maximizing net value while maintaining a low return rate of 4.17% (below the 8.0% limit).\",\"source_id\":\"ad_124\"},{\"ad_variant_id\":\"ad_123\",\"element\":\"cta\",\"proposed_change\":\"Do not reallocate from ad_124 to ad_123 CTA 'Shop Now'\",\"reason\":\"Although ad_123 generates more qualifying outcomes (240 vs 192), its signed contribution per unit is lower ($18 vs $25) and its total net value is lower ($3229.92 vs $3709.92). Ad_124 remains the superior choice for maximizing net value within the budget and service limit.\",\"source_id\":\"ad_123\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"arms\":[\"ad_124\",\"ad_123\"],\"varied\":[\"Product SKU (Coastal QuietComfort Headphones vs Coastal Sport Open Earbuds)\",\"CTA ('Check availability' vs 'Shop Now')\",\"Media Type (Video vs Image)\"],\"held_fixed\":[\"Targeting Scope (NY, iOS, Instagram Stories)\",\"Signed Contribution Terms (per unit)\"],\"decision_rule\":\"Allocate additional budget to the variant with higher confirmed net value per dollar while keeping coastal_collection_return_rate <= 8.0%\",\"estimated_cost_usd\":155.0,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_296\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-17.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 (Bose · Sell the Bose Coastal Collection before it sells out).\"},{\"source_id\":\"scope_1402\",\"detail\":\"Eligible placement in New York ($155 cap).\"},{\"source_id\":\"delivery_2402\",\"detail\":\"ad_123 ran in scope_1402 on 2026-06-05 with spend=$1090.08.\"},{\"source_id\":\"outcome-report_5040\",\"detail\":\"Qualifying outcome report for (ad_123, scope_1402): status=confirmed, outcomes=240.\"},{\"source_id\":\"secondary-report_2413\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_1402) was 5.13% (48/936).\"},{\"source_id\":\"delivery_2403\",\"detail\":\"ad_124 ran in scope_1402 on 2026-06-05 with spend=$1090.08.\"},{\"source_id\":\"outcome-report_5042\",\"detail\":\"Qualifying outcome report for (ad_124, scope_1402): status=confirmed, outcomes=192.\"},{\"source_id\":\"secondary-report_2414\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_1402) was 4.17% (28/672).\"}]",
+    "rationale": "The plan allocates the full $155 budget to ad_124 in scope_1402, as it maximizes net value ($3709.92) and meets the secondary service limit (4.17% return rate <= 8.0%). This decision is grounded in confirmed delivery and outcome data from June 2026. What would change the plan: if ad_123's signed contribution per unit increased to match or exceed ad_124, or if ad_124's return rate exceeded the 8.0% limit in future periods, reallocation to ad_123 would be required."
+  }
+}

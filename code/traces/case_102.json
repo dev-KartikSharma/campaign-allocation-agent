@@ -1,0 +1,81 @@
+{
+  "case_id": "case_102",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 11,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-02",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_361"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_78"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_361"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6418,
+      "output_tokens": 1698,
+      "cost_usd": 0.0,
+      "latency_ms": 4894,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='ad_12_vs_ad_13_seattle'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6472,
+      "output_tokens": 2578,
+      "cost_usd": 0.0,
+      "latency_ms": 9571,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_102",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_361\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_361\"},\"spend_usd\":73.99,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_361\"},\"spend_usd\":73.99,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"cta\",\"proposed_change\":\"Replace generic CTA with value-anchored phrasing: “Install Now – Skip the Line & Earn Rewards”\",\"reference\":\"on_screen_text: “Order ahead in the app”, “Pick the time that works for you”, “Download the app and join”\",\"reason\":\"Current CTA is generic “Install Now”. The video’s core differentiators are skip-the-line pickup and rewards. Reinforcing the outcome in the CTA aligns the click promise with the primary success event (first fulfilled in-app order).\",\"source_id\":\"ad_13\"},{\"ad_variant_id\":\"ad_13\",\"element\":\"headline_copy\",\"proposed_change\":\"Test a UGC-style, proof-led image variant using a real in-store pickup moment rather than the current scheduled-pickup video loop\",\"reference\":\"Peer ad_17: UGC-style image, young man holding sandwich + iced coffee, on-screen text “trying Dunkin's $6 Meal Deal”, achieved 80 confirmed outcomes in Seattle scope_1265 and 70 in scope_1360\",\"reason\":\"Peer ad_17 (Dunkin') used a UGC image format with a concrete offer hook and delivered 80+70 outcomes in Seattle audiences on the same platform/device. Starbucks ad_13’s $3.36 cost-per-outcome confirms the audience converts; a UGC proof image with a Starbucks-specific reward hook (“$1 free drip on your first order”) could lift install-to-order completion vs. the current video.\",\"source_id\":\"ad_17\"},{\"ad_variant_id\":\"ad_14\",\"element\":\"video_creative\",\"proposed_change\":\"Add a 3-second “first order” confirmation moment showing the app receipt and rewards star to the payment-and-rewards video\",\"reference\":\"ad_14 on-screen text: “Order in the app & pay your way”, “Whatever you use, earn Rewards”; ad_16 visual: “Starbucks holiday beverages and cookies”\",\"reason\":\"ad_14/ad_16 focus on payment flexibility and rewards but lack a visible “first order” receipt confirmation. The success metric requires a first *fulfilled* order, not just app install. Showing a tangible order-fulfillment receipt bridges the gap between “install” and “order” and reduces post-install attrition.\",\"source_id\":\"ad_14\"},{\"ad_variant_id\":\"ad_192\",\"element\":\"cta\",\"proposed_change\":\"Change CTA from “Learn More” to “Install Now – Order Ahead”\",\"reference\":\"ad_192 CTA: “Learn More”; ad_193 CTA: “Install Now”; ad_13 CTA: “Install Now”\",\"reason\":\"ad_192 uses a softer CTA “Learn More” on the same scheduled-pickup video. Ad_13 and ad_193 both use “Install Now” and drive install. For a first-order goal, “Learn More” dilutes the install intent. Aligning CTA to “Install Now – Order Ahead” matches the conversion path.\",\"source_id\":\"ad_192\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_13 (scheduled-pickup video, CTA 'Install Now', on-screen text 'Order ahead in the app' / 'Pick the time that works for you')\",\"ad_13_v2 (scheduled-pickup video, CTA 'Install Now – Skip the Line & Earn Rewards', same on-screen text)\"],\"varied\":[\"CTA copy: 'Install Now' vs. 'Install Now – Skip the Line & Earn Rewards'\"],\"held_fixed\":[\"Video creative: media/starbucks/scheduled-pickup-1094349916323568.mp4\",\"Audience: scope_361 (Seattle, iPhone 35-44, Facebook feed)\",\"Budget split: 50/50\",\"Attribution window: 24h install, 48h order\"],\"decision_rule\":\"Fund the CTA variant with lower cost_per_outcome AND seven_day_uninstall_rate <= 10.0% AND >=11 confirmed outcomes\",\"estimated_cost_usd\":130.0,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_102\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit seven_day_uninstall_rate <= 10.0%, min_confirmed_outcomes=11, as_of=2026-06-02.\"},{\"source_id\":\"campaign_03\",\"detail\":\"Starbucks campaign: get iPhone users in Seattle/Boston to install app and place first fulfilled in-app order.\"},{\"source_id\":\"scope_361\",\"detail\":\"Eligible scope: Seattle, iPhone, 35-44, Facebook feed, max_spend_usd=$130.\"},{\"source_id\":\"ad_12\",\"detail\":\"Ad with CTA 'Install Now', no video media in summary.\"},{\"source_id\":\"ad_13\",\"detail\":\"Ad with scheduled-pickup video, CTA 'Install Now', on-screen text 'Order ahead in the app' / 'Pick the time that works for you' / 'Download the app and join'.\"},{\"source_id\":\"ad_14\",\"detail\":\"Ad with payment-and-rewards video, CTA 'Install Now', on-screen text 'Order in the app & pay your way' / 'Whatever you use, earn Rewards'.\"},{\"source_id\":\"ad_146\",\"detail\":\"Duplicate scheduled-pickup video creative, CTA 'Install Now'.\"},{\"source_id\":\"ad_15\",\"detail\":\"Duplicate scheduled-pickup video creative, CTA 'Install Now'.\"},{\"source_id\":\"ad_16\",\"detail\":\"Duplicate payment-and-rewards video creative, CTA 'Install Now'.\"},{\"source_id\":\"ad_17\",\"detail\":\"Peer ad: Dunkin' UGC-style image, on-screen text 'trying Dunkin's $6 Meal Deal', 80 outcomes Seattle scope_1265 + 70 outcomes Seattle scope_1360 (secondary unavailable).\"},{\"source_id\":\"ad_192\",\"detail\":\"Scheduled-pickup video with CTA 'Learn More' – weaker install intent than ad_13/ad_193.\"},{\"source_id\":\"ad_193\",\"detail\":\"Scheduled-pickup video with CTA 'Install Now' – same creative as ad_13/ad_146/ad_15.\"},{\"source_id\":\"delivery_864\",\"detail\":\"ad_12 in scope_361: spend=$73.99, outcomes=13, status=confirmed.\"},{\"source_id\":\"delivery_863\",\"detail\":\"ad_13 in scope_361: spend=$73.99, outcomes=22, status=confirmed.\"},{\"source_id\":\"outcome-report_1742\",\"detail\":\"ad_12 scope_361: 13 confirmed qualifying outcomes.\"},{\"source_id\":\"outcome-report_1744\",\"detail\":\"ad_13 scope_361: 22 confirmed qualifying outcomes.\"},{\"source_id\":\"secondary-report_933\",\"detail\":\"ad_12 scope_361: seven_day_uninstall_rate=7.84% (4/51), meets limit.\"},{\"source_id\":\"secondary-report_932\",\"detail\":\"ad_13 scope_361: seven_day_uninstall_rate=7.38% (9/122), meets limit.\"},{\"source_id\":\"ad-limit_78\",\"detail\":\"Active ad limit: ad_12 in scope_361 capped at $65, effective 2026-06-01.\"},{\"source_id\":\"delivery_2218\",\"detail\":\"Peer ad_17 Seattle scope_1265: $555.20 spend, 80 confirmed outcomes, secondary unavailable.\"},{\"source_id\":\"delivery_2348\",\"detail\":\"Peer ad_17 Seattle scope_1360: $486.43 spend, 70 confirmed outcomes, secondary unavailable.\"},{\"source_id\":\"media/starbucks/scheduled-pickup-1094349916323568.mp4\",\"detail\":\"Starbucks scheduled-pickup video used by ad_13, ad_146, ad_15, ad_192, ad_193.\"},{\"source_id\":\"media/starbucks/payment-and-rewards-1154833236943632.mp4\",\"detail\":\"Starbucks payment/rewards video used by ad_14, ad_16.\"},{\"source_id\":\"media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg\",\"detail\":\"Peer UGC-style image: young man with sandwich + iced coffee, on-screen text 'trying Dunkin's $6 Meal Deal'.\"}]",
+    "rationale": "All $130 funds ad_13 in scope_361 (the only eligible scope) because ad_13 already has 22 confirmed outcomes (exceeding the 11-outcome threshold) at $3.36 cost-per-outcome, well under ad_12's $5.69, and its 7.38% uninstall rate meets the <=10% limit; ad_12 is also capped at $65 by ad-limit_78, making ad_13 the only fully fundable option. No pending metrics exist: both ad_12 and ad_13 outcomes and secondary rates are confirmed as of 2026-06-02. Peer ad_17 (Dunkin' UGC image) delivered 150 confirmed outcomes in Seattle at a lower implied cost-per-outcome (~$6.50 vs. $3.36 for ad_13) but secondary data is unavailable, limiting direct comparability on retention; its UGC proof format is recommended for future creative testing. The $0 unallocated budget means no test slot is available today, so the proposed CTA copy test is recorded as a design recommendation pending next cycle funding. What would change the plan: if ad_13's seven_day_uninstall_rate exceeds 10.0% on the next settlement window, or if confirmed outcomes drop below 11, reallocate to ad_14 (payment-and-rewards video) which has not yet been delivered in scope_361, and test the UGC proof-image creative from peer ad_17 as a new ad variant."
+  }
+}

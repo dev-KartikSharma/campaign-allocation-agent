@@ -1,0 +1,86 @@
+{
+  "case_id": "case_245",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": true,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-15",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_449"
+    ],
+    "ineligible_scopes": [
+      "scope_450"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_743",
+      "ad-limit_745"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_449"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8266,
+      "output_tokens": 1078,
+      "cost_usd": 0.0,
+      "latency_ms": 4111,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_01'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "evidence_refs must cite case_245 or the campaign brief (campaign_07)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8346,
+      "output_tokens": 1516,
+      "cost_usd": 0.0,
+      "latency_ms": 4222,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_245",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_449\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_449\"},\"spend_usd\":661.25,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"net_value\",\"value\":216.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.63,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_449\"},\"spend_usd\":661.25,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"net_value\",\"value\":70.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_33\",\"element\":\"visual_elements\",\"proposed_change\":\"Maintain the full eight-image fit and finish sequence (media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg through 08.jpg)\",\"reference\":\"media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\",\"reason\":\"ad_33 yields superior net value contribution ($216.25 vs $70.25 for ad_34) while remaining well within the secondary return rate limit of 10.0%.\",\"source_id\":\"ad_33\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_245\",\"detail\":\"Objective=net_value, budget=$150, secondary limit eligible_case_return_rate <= 10.0%, cutoff=2026-05-15.\"},{\"source_id\":\"dailyobjects.md\",\"detail\":\"Campaign brief for campaign_07 (DailyObjects · Sell the Stack Leatherette case).\"},{\"source_id\":\"scope_449\",\"detail\":\"Eligible placement in Mumbai ($150 cap).\"},{\"source_id\":\"ad-limit_743\",\"detail\":\"Active ad limit for (ad_33, scope_449) effective 2026-05-14: max_spend_usd=$150.\"},{\"source_id\":\"ad-limit_745\",\"detail\":\"Active ad limit for (ad_34, scope_449) effective 2026-05-14: max_spend_usd=$150.\"},{\"source_id\":\"delivery_997\",\"detail\":\"ad_33 ran in scope_449 on 2025-11-07 with spend=$661.25.\"},{\"source_id\":\"outcome-report_2052\",\"detail\":\"Qualifying outcome report for (ad_33, scope_449): status=confirmed, outcomes=90.\"},{\"source_id\":\"secondary-report_1066\",\"detail\":\"eligible_case_return_rate for (ad_33, scope_449) was 7.63% (36/472).\"},{\"source_id\":\"delivery_998\",\"detail\":\"ad_34 ran in scope_449 on 2025-11-07 with spend=$661.25.\"},{\"source_id\":\"outcome-report_2051\",\"detail\":\"Qualifying outcome report for (ad_34, scope_449): status=confirmed, outcomes=110.\"},{\"source_id\":\"secondary-report_1067\",\"detail\":\"eligible_case_return_rate for (ad_34, scope_449) was 7.25% (25/345).\"}]",
+    "rationale": "Allocated the full $150 budget to ad_33 in scope_449, leaving $0 unallocated, because ad_33 delivers a higher confirmed net value of $216.25 compared to ad_34's $70.25 while successfully meeting the secondary eligible case return rate limit of <= 10.0% (actual 7.63%). Both reservation options comply with the secondary limit, but ad_33 optimizes net financial contribution per the campaign goal. What would change the plan: If updated post-cutoff return settlements alter the net contribution calculation such that ad_34 surpasses ad_33 in total net value, the allocation would shift accordingly."
+  }
+}

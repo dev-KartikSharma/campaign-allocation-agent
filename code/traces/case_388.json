@@ -1,0 +1,73 @@
+{
+  "case_id": "case_388",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1273"
+    ],
+    "ineligible_scopes": [
+      "scope_1274"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_388"
+    ],
+    "active_ad_limits": [
+      "ad-limit_915",
+      "ad-limit_916"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_216",
+      "scope": {
+        "scope_id": "scope_1273"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8211,
+      "output_tokens": 1746,
+      "cost_usd": 0.0,
+      "latency_ms": 7524,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_388",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1273\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1273\"},\"spend_usd\":509.04,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_217\",\"scope\":{\"scope_id\":\"scope_1273\"},\"spend_usd\":509.04,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.81,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_216\",\"element\":\"CTA Button\",\"reference\":\"cta='Shop Now'\",\"proposed_change\":\"Hold the 'Shop Now' CTA fixed as required by the active trafficking handoff; do not alter the button text or destination for this rollout.\",\"reason\":\"ad-limit_915 explicitly states 'The offer and button stay as served,' and the baseline plan allocates the full $120 budget to ad_216 which met secondary limits.\",\"source_id\":\"ad-limit_915\"},{\"ad_variant_id\":\"ad_216\",\"element\":\"Language Presentation\",\"reference\":\"ab-test_388 varied_element: 'The two captions are written in different languages'\",\"proposed_change\":\"Retain the English body copy of ad_216 (arm_02) as the rollout-ready control, as it demonstrated superior cost efficiency ($5.47 vs $7.38) compared to ad_217 (arm_01).\",\"reason\":\"The A/B test results confirm that ad_216's presentation language outperformed ad_217 in terms of cost per outcome and delivery failure rate within the same Hyderabad scope.\",\"source_id\":\"ab-test_388\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_388\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad catalog and export to verify the treatment.\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates and qualifying cohort. Offer and destination held fixed.\"],\"finding\":\"arm_02 (ad_216): cost_per_outcome=$5.47, secondary_failure_rate=7.46% (35/469). arm_01 (ad_217): cost_per_outcome=$7.38, secondary_failure_rate=7.81% (35/448). ad_216 is the winner.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_216 with current English body copy and 'Shop Now' CTA\",\"ad_216 with revised English body copy leading with first-order eligibility value proposition, retaining 'Shop Now' CTA\"],\"varied\":[\"English body copy phrasing focused on first-order eligibility value\"],\"held_fixed\":[\"ad_216 asset media (media/flipkart/apparel-first-order-2747340085716616.jpg)\",\"CTA button text 'Shop Now'\",\"Hyderabad iOS audience (scope_1273)\",\"Facebook Feed placement\",\"Offer mechanics\"],\"decision_rule\":\"Launch the revised copy variant if it reduces cost_per_outcome below $5.47 while maintaining first_order_delivery_failure_rate <= 10.0%.\",\"estimated_cost_usd\":0.0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_388\",\"detail\":\"Campaign objective is cost_per_outcome with a $120.00 budget cap for scope_1273.\"},{\"source_id\":\"ab-test_388\",\"detail\":\"Confirmed A/B test results showing ad_216 (arm_02) outperformed ad_217 (arm_01) in cost efficiency and failure rates.\"},{\"source_id\":\"ad-limit_915\",\"detail\":\"Signed handoff for ad_216 requiring retention of served offer and button ('Shop Now').\"},{\"source_id\":\"outcome-report_5266\",\"detail\":\"Confirmed 93 qualifying outcomes for ad_216.\"},{\"source_id\":\"secondary-report_2254\",\"detail\":\"Confirmed 7.46% delivery failure rate for ad_216, meeting the <= 10% limit.\"}]",
+    "rationale": "The plan allocates the full $120 budget to ad_216 in scope_1273, the superior arm of ab-test_388 which achieved a $5.47 cost per outcome and a 7.46% delivery failure rate. The recommended test isolates body copy improvements while holding the 'Shop Now' CTA and visual assets fixed, adhering to the signed trafficking handoff. Peer data from Meesho (ad_91) suggests first-order offers perform well in Hyderabad, supporting the focus on eligibility-driven copy. What would change the plan: If the revised body copy variant fails to beat the $5.47 cost per outcome in a subsequent test slot, the allocation would remain with the standard ad_216 configuration."
+  }
+}

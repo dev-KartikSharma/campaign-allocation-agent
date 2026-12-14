@@ -1,0 +1,73 @@
+{
+  "case_id": "case_228",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-02-06",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1174"
+    ],
+    "ineligible_scopes": [
+      "scope_1175"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_228"
+    ],
+    "active_ad_limits": [
+      "ad-limit_814",
+      "ad-limit_813"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_199",
+      "scope": {
+        "scope_id": "scope_1174"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6962,
+      "output_tokens": 1503,
+      "cost_usd": 0.0,
+      "latency_ms": 5617,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_228",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1174\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_198\",\"scope\":{\"scope_id\":\"scope_1174\"},\"spend_usd\":801.9,\"qualifying_outcomes\":39,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":20.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1174\"},\"spend_usd\":801.9,\"qualifying_outcomes\":53,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_199\",\"element\":\"Video Opening Sequence\",\"proposed_change\":\"Cut the video to start directly at 00:03.7 to eliminate the low-retention 00:00.0–00:03.7 segments\",\"reason\":\"According to video-segment_554, the 00:03.7–00:05.2 segment achieved 88.71% viewer retention (7,204 of 8,121 playbacks), significantly outperforming the opening segments (video-segment_552 at 79.0% and video-segment_553 at 78.48%). Moving this high-retention moment to the front of the 15-second video will reduce early drop-off and align the creative with the winning ad_199 arm.\",\"reference\":\"video-segment_554 (00:03.7–00:05.2)\",\"source_id\":\"video-segment_554\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_228\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation.\"],\"held_fixed\":[\"Northeast US audience (35-44, iOS, en-US)\",\"Facebook mobile feed placement\",\"Starter brief and CTA offer\"],\"finding\":\"arm_01 (ad_198): cost_per_outcome=20.56 USD; post_publish_verification_failure_rate=7.35% (met <=10% limit). arm_02 (ad_199): cost_per_outcome=15.13 USD; post_publish_verification_failure_rate=6.45% (met <=10% limit). ad_199 is the clear winner on both cost and quality.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_199 original video sequence\",\"ad_199 recut starting at 00:03.7\"],\"varied\":[\"Video opening sequence (00:03.7–00:05.2 moved to start)\"],\"held_fixed\":[\"Northeast audience (35-44 iOS)\",\"Facebook Feed placement\",\"Starter workflow offer\",\"CTA button\"],\"decision_rule\":\"Scale the recut if it maintains a cost_per_outcome below 15.13 USD or achieves a higher outcome count than the 53 recorded in ab-test_228, while keeping post_publish_verification_failure_rate <= 10%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_228\",\"detail\":\"Northeast Lovable workspace creative readout request; budget $145 with secondary limit of 10% failure rate.\"},{\"source_id\":\"ab-test_228\",\"detail\":\"Completed A/B test showing ad_199 (arm_02) outperformed ad_198 (arm_01) with a cost of 15.13 vs 20.56.\"},{\"source_id\":\"video-segment_554\",\"detail\":\"Analysis of ad_199's video asset showing 88.71% retention at 00:03.7–00:05.2, compared to 78.48% in the 00:01.7–00:03.7 segment.\"},{\"source_id\":\"secondary-report_2140\",\"detail\":\"Confirmed ad_199 post-publish verification failure rate at 6.45% (36/558), successfully passing the <=10.0% limit.\"},{\"source_id\":\"ad-limit_813\",\"detail\":\"Active limit for ad_199 in scope_1174; the approved package must include the populated weekly shift schedule which is visible in the 00:03.7–00:05.2 segment.\"}]",
+    "rationale": "The readout confirms ad_199 is the superior variant, having delivered 53 qualifying outcomes at a cost of 15.13 USD per outcome and a 6.45% failure rate, both well within the secondary limit. The creative recommendation to shift the video opener to the 00:03.7 timestamp is supported by a 10.23 percentage point increase in segment retention, ensuring the required populated shift schedule is seen earlier in the scroll. Because the $145 budget is fully committed to the ad_199 rollout with 0 remaining for testing, the proposed A/B test on the recut video should be queued for the next available workspace allocation once the current delivery window closes."
+  }
+}

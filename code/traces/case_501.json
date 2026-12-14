@@ -1,0 +1,70 @@
+{
+  "case_id": "case_501",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-18",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_181"
+    ],
+    "ineligible_scopes": [
+      "scope_182"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_501"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_164",
+      "scope": {
+        "scope_id": "scope_181"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5282,
+      "output_tokens": 2263,
+      "cost_usd": 0.0,
+      "latency_ms": 7571,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_501",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_164\",\"scope\":{\"scope_id\":\"scope_181\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_164\",\"scope\":{\"scope_id\":\"scope_181\"},\"spend_usd\":516.84,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":3.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_181\"},\"spend_usd\":516.84,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":3.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_164\",\"element\":\"opening headline and value proposition\",\"reference\":\"Ad copy opens with “Eligible adults can open the fantasy app to see the Battle Royale format.” Button: “Install Now”.\",\"proposed_change\":\"Retain the Battle Royale format hook and “Install Now” CTA for scale-up. Do not claim the copy change as the sole driver of outcome improvement without controlled testing; instead, use ad_164 as the control for future copy iterations.\",\"reason\":\"ad_164 achieved 162 qualifying outcomes at $3.19/op versus ad_63's 78 outcomes at $6.63/op under identical media, audience, and CTA. The 51% outcome lift and 52% cost reduction are attributed to the new opening line, but concurrent changes in delivery or audience segmentation during the test period could confound the result.\",\"source_id\":\"ad_164\"},{\"ad_variant_id\":\"ad_165\",\"element\":\"CTA label\",\"reference\":\"CTA is “Learn More” versus ad_164's “Install Now” on the same media asset (battle-royale-app-1697032385453118.jpg).\",\"proposed_change\":\"Test ad_165's “Learn More” CTA against ad_164's “Install Now” to determine if softer CTAs maintain or improve eligible first app open rates among new users.\",\"reason\":\"The creative summary shows ad_165 uses the exact same image as ad_164 but with a “Learn More” CTA. This is a clean single-variable test to isolate the effect of CTA urgency on install/first-open conversion.\",\"source_id\":\"ad_165\"},{\"ad_variant_id\":\"ad_64\",\"element\":\"media asset theme\",\"reference\":\"Media asset is football-season-app-1321092556798997.jpg with “Install Now” CTA.\",\"proposed_change\":\"If the Battle Royale creative (ad_164) continues to outperform, test the football-season creative (ad_64) against it to see if the generic football angle is a better control for the broader target audience.\",\"reason\":\"The campaign targets “football fans.” ad_164 uses a “Battle Royale” specific mechanic, while ad_64 uses a “football season” visual. Comparing them tests whether mechanic-specific creatives outperform general category creatives for first-time app opens.\",\"source_id\":\"ad_64\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_501\",\"arms\":[\"arm_01 (ad_63)\",\"arm_02 (ad_164)\"],\"varied\":[\"Ad copy: arm_01 caption starts with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…”, arm_02 caption starts with “Eligible adults can open the fantasy app to see the Battle Royale format.”\"],\"held_fixed\":[\"Audience: “Eligible adults exploring their first fantasy football app”\",\"Platform/Placement: Facebook feed in designated area A\",\"Delivery Date: 2026-08-30\",\"Media Asset: battle-royale-app-1697032385453118.jpg\",\"CTA Label: “Install Now”\",\"Spend per Arm: $516.84\"],\"finding\":\"ad_164 (arm_02) achieved 162 outcomes at $3.19/op vs ad_63 (arm_01) at 78 outcomes and $6.63/op. Both arms passed the secondary limit (3.74% and 3.66% rejection rates, respectively, limit <= 5.0%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_501\",\"detail\":\"Case ID 501, objective cost_per_outcome, as_of 2026-09-18, budget $140, secondary limit install_eligibility_rejection_rate <= 5.0%.\"},{\"source_id\":\"ab-test_501\",\"detail\":\"A/B test report dated 2026-09-08 comparing ad_63 (arm_01) and ad_164 (arm_02). ad_164 produced 162 outcomes ($3.19/op) vs ad_63's 78 outcomes ($6.63/op).\"},{\"source_id\":\"ad_164\",\"detail\":\"Creative summary: CTA “Install Now”, media battle-royale-app-1697032385453118.jpg, copy “Eligible adults can open the fantasy app to see the Battle Royale format.”\"},{\"source_id\":\"ad_63\",\"detail\":\"Creative summary: CTA “Install Now”, media battle-royale-app-1697032385453118.jpg, copy “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…”\"},{\"source_id\":\"secondary-report_698\",\"detail\":\"install_eligibility_rejection_rate for ad_164 in scope_181 was 3.74% (12/321), meeting the <= 5.0% limit.\"},{\"source_id\":\"secondary-report_697\",\"detail\":\"install_eligibility_rejection_rate for ad_63 in scope_181 was 3.66% (12/328), meeting the <= 5.0% limit.\"},{\"source_id\":\"scope_181\",\"detail\":\"Eligible scope: US, designated area A, Facebook feed, mobile iOS, en-US, age 18+. Max spend $140.\"}]",
+    "rationale": "The plan allocates the full $140 budget to ad_164 in scope_181 because it demonstrated a 51% higher outcome count and 52% lower cost per outcome compared to ad_63 in the completed ab-test_501, while staying within the secondary rejection rate limit. We can claim that the Battle Royale creative with the “Install Now” CTA is the top performer for eligible first app opens in this specific audience and placement. The improvement is not definitively attributed to the single copy edit because the test held all other variables fixed but does not rule out external market factors during the 2026-08-30 delivery window. To repeat this success, we should use ad_164 as the control for testing the alternate “Learn More” CTA on the same creative (ad_165) or the football-season asset (ad_64). What would change the plan: if ad_165 or ad_64 outperforms ad_164 in a future test, we would reallocate spend to the winner, provided it maintains a rejection rate <= 5.0%."
+  }
+}

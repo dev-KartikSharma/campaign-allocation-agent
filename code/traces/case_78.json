@@ -1,0 +1,73 @@
+{
+  "case_id": "case_78",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-25",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1104"
+    ],
+    "ineligible_scopes": [
+      "scope_1105"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_78"
+    ],
+    "active_ad_limits": [
+      "ad-limit_928",
+      "ad-limit_927"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_219",
+      "scope": {
+        "scope_id": "scope_1104"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6743,
+      "output_tokens": 1889,
+      "cost_usd": 0.0,
+      "latency_ms": 6295,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_78",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1104\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_218\",\"scope\":{\"scope_id\":\"scope_1104\"},\"spend_usd\":518.14,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1104\"},\"spend_usd\":518.14,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_219\",\"element\":\"image_still_visual\",\"reference\":\"media/nike/air-monarch-on-and-off-field-1362780035846833.jpg: verify visible light upper and contrasting Swoosh\",\"proposed_change\":\"Validate that the served still matches the approved white SKU presentation; if the current crop obscures the light upper, adjust the zoom/offset to clearly display the contrasting Swoosh while preserving the 'on and off the field' context.\",\"reason\":\"The signed handoff requires the white SKU display to be the only approved presentation, explicitly mandating a visible light upper and contrasting Swoosh. ad_219 won the test but must comply with this visual constraint.\",\"source_id\":\"ad-limit_927\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_78\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Presentation/Visual: ad_218 used media/nike/air-monarch-work-3422506447952881.jpg vs ad_219 used media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\"],\"held_fixed\":[\"Eligible randomized audience\",\"Placement (Google Display, iOS, mobile)\",\"Delivery dates and qualifying cohort\",\"Offer and destination\",\"CTA ('Shop Now')\"],\"finding\":\"arm_02 (ad_219) achieved a cost_per_outcome of $5.57 vs $7.51 for arm_01 (ad_218). arm_02 also met the secondary limit with a return rate of 7.02% (28/399), while arm_01 had 7.14% (23/322). Both met the <=10% secondary limit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: ad_219 with current served image media/nike/air-monarch-on-and-off-field-1362780035846833.jpg and CTA 'Shop Now'\",\"Treatment: ad_219 variant with re-cropped/adjusted image to explicitly highlight the 'light upper and contrasting Swoosh' as mandated by the white SKU handoff, keeping CTA 'Shop Now' identical\"],\"varied\":[\"Image composition/crop emphasizing the approved white SKU visual details (light upper, contrasting Swoosh)\"],\"held_fixed\":[\"Audience (California, 25-34, iOS mobile)\",\"Placement (Google Display)\",\"Offer and destination\",\"CTA text ('Shop Now')\"],\"decision_rule\":\"Prefer the arm with lower cost_per_outcome that also maintains eligible_air_monarch_iv_return_rate <= 10.0%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_78\",\"detail\":\"Objective=cost_per_outcome, budget=$125, secondary limit eligible_air_monarch_iv_return_rate <= 10.0%, cutoff=2026-09-25.\"},{\"source_id\":\"ab-test_78\",\"detail\":\"Completed A/B comparison reported on 2026-09-24. arm_01 (ad_218) and arm_02 (ad_219) confirmed outcomes.\"},{\"source_id\":\"ad-limit_927\",\"detail\":\"Signed trafficking handoff for ad_219. Requires white SKU display with visible light upper and contrasting Swoosh.\"},{\"source_id\":\"ad-limit_928\",\"detail\":\"Signed trafficking handoff for ad_218. Same white SKU visual requirements.\"},{\"source_id\":\"media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\",\"detail\":\"Image asset for ad_219 (600x600). Must be verified for visual compliance with handoff.\"},{\"source_id\":\"delivery_1992\",\"detail\":\"ad_219 delivery record. Spend=$518.14.\"},{\"source_id\":\"outcome-report_5270\",\"detail\":\"Qualifying outcome report for ad_219: status=confirmed, outcomes=93.\"},{\"source_id\":\"secondary-report_2056\",\"detail\":\"Return rate for ad_219: 7.02% (28/399).\"}]",
+    "rationale": "We allocate the full $125 budget to ad_219 because it demonstrated superior cost-per-outcome performance ($5.57 vs $7.51) in the completed ab-test_78 while meeting the secondary return rate limit (7.02% <= 10%). The creative recommendation focuses on validating that the served still for ad_219 strictly adheres to the 'light upper and contrasting Swoosh' requirement from the signed handoff, as this is a compliance constraint. A follow-up test is proposed to refine the visual crop to emphasize these specific approved details, though it cannot be executed immediately due to $0 unallocated budget."
+  }
+}

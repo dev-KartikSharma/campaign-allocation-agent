@@ -1,0 +1,69 @@
+{
+  "case_id": "case_90",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_683"
+    ],
+    "ineligible_scopes": [
+      "scope_684",
+      "scope_685"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_683"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5886,
+      "output_tokens": 1768,
+      "cost_usd": 0.0,
+      "latency_ms": 6611,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_90",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_683\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_683\"},\"spend_usd\":188.62,\"qualifying_outcomes\":38,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":38,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.28,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_683\"},\"spend_usd\":188.62,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":22,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.36,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"Visual Focus & Product Positioning\",\"proposed_change\":\"Maintain the current 'The most accurate heart rate sensing in a wearable.' value proposition as the primary driver of outcomes. Consider emphasizing the 'New' badge more prominently to capture attention in the crowded holiday feed.\",\"reference\":\"media/target/apple-watch-series-12-1413050974101019.jpg: on_screen_text includes 'New' and 'The most accurate heart rate sensing in a wearable.'\",\"reason\":\"ad_09 delivered 38 confirmed outcomes vs. 22 for ad_11 in the same scope, indicating the Apple Watch Series 12 heart-rate-specific messaging outperformed the generic AirPods Max 2 color-assortment messaging.\",\"source_id\":\"outcome-report_2861\"},{\"ad_variant_id\":\"ad_11\",\"element\":\"Creative Asset Efficiency\",\"proposed_change\":\"Reallocate budget from ad_11 to ad_09. If ad_11 must run, test a variant that highlights the 'AirPods Max 2' product name over the generic rainbow visual arrangement, as the current minimal text may undercommunicate the specific SKU.\",\"reference\":\"media/target/airpods-max-sound-waves-3648227128660176.jpg: on_screen_text only shows 'AirPods Max 2' with no benefit copy.\",\"reason\":\"ad_11 has a lower cost per outcome ($8.57) compared to ad_09 ($4.96), and the visual lacks the specific benefit messaging that drove ad_09's superior conversion rate.\",\"source_id\":\"outcome-report_2863\"},{\"ad_variant_id\":null,\"element\":\"Competitive Benchmarking\",\"proposed_change\":\"No immediate creative change, but monitor peer Best Buy ad 'Save $250' on Garmin. Our ad_09 is positioned on tech-feature differentiation rather than price. Given the high volume of confirmed outcomes, the feature-led approach is currently winning.\",\"reference\":\"ad_10 (peer): on_screen_text 'Save $250' on a Garmin smartwatch.\",\"reason\":\"Peer ads have 'unavailable' outcome status, so we cannot quantitatively benchmark efficiency. However, our ad_09's success suggests that for Target's Apple audience, feature-led messaging ('accurate heart rate') is more effective than competitor price-led messaging, or at least sufficient to drive max confirmed outcomes within the current budget.\",\"source_id\":\"delivery_2024\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_90\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%.\"},{\"source_id\":\"campaign_briefs/target.md\",\"detail\":\"Campaign_02 targets Twin Cities/Chicago Apple gift buyers. Success is net fulfilled units.\"},{\"source_id\":\"scope_683\",\"detail\":\"Eligible scope: Twin Cities, Target Circle members who saved Apple items, Facebook mobile iOS. Cap $125.\"},{\"source_id\":\"delivery_1358\",\"detail\":\"ad_09 delivery in scope_683 on 2026-12-04, spend $188.62.\"},{\"source_id\":\"outcome-report_2861\",\"detail\":\"ad_09 confirmed 38 qualifying outcomes.\"},{\"source_id\":\"secondary-report_1427\",\"detail\":\"ad_09 late_gift_fulfillment_rate is 3.28% (meets <=6% limit).\"},{\"source_id\":\"delivery_1359\",\"detail\":\"ad_11 delivery in scope_683 on 2026-12-04, spend $188.62.\"},{\"source_id\":\"outcome-report_2863\",\"detail\":\"ad_11 confirmed 22 qualifying outcomes.\"},{\"source_id\":\"secondary-report_1428\",\"detail\":\"ad_11 late_gift_fulfillment_rate is 3.36% (meets <=6% limit).\"},{\"source_id\":\"delivery_2024\",\"detail\":\"Peer ad_10 (Best Buy) outcome status unavailable. Spend $618.31 in Twin Cities.\"}]",
+    "rationale": "The $125 budget is fully allocated to ad_09 in scope_683 because it demonstrated the highest efficiency (38 outcomes vs. 22 for ad_11) while maintaining a low late fulfillment rate (3.28% < 6.0%). The breakdown that matters is the cost-per-confirmed-outcome; ad_09's feature-focused Apple Watch messaging outperforms the generic AirPods Max visual. What would change the plan: if peer ad_10 outcomes became available and showed a significantly lower cost per outcome despite its price-led 'Save $250' messaging, we might shift to a price-competitive creative variant for the next increment."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "case_id": "case_326",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-09",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1240"
+    ],
+    "ineligible_scopes": [
+      "scope_1241"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_1240"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3219,
+      "output_tokens": 2016,
+      "cost_usd": 0.0,
+      "latency_ms": 21027,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_326",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1240\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1240\"},\"spend_usd\":216.54,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.68,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1240\"},\"spend_usd\":216.54,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":8.2,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_58\",\"element\":\"cta\",\"proposed_change\":\"Keep 'Schedule a test post' CTA exactly as-is; the winning CTA drives confirmed cross-post outcomes at $4.81 with 9.68% failure rate (under 12% limit). For placement approval compliance: revise on-screen instruction text to explicitly reference scheduled-post preview wording with checklist, include both publishing status indicators ('Pending' and 'Confirmed live on both channels').\",\"reason\":\"ad_58 confirmed primary metric ($4.81 cost_per_outcome) and secondary metric (9.68% two_channel_publication_failure_rate <= 12% limit). The question specifically asks about placement approval requiring scheduled-post preview wording with checklist and pointing to preview + both publishing statuses.\",\"source_id\":\"ad_58\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_326\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit two_channel_publication_failure_rate <= 12.0%, cutoff=2026-04-09.\"},{\"source_id\":\"fanout.md\",\"detail\":\"Campaign brief for campaign_13 (Fanout · Publish the first cross-post).\"},{\"source_id\":\"scope_1240\",\"detail\":\"Eligible US Eastern placement ($135 max spend).\"},{\"source_id\":\"delivery_2181\",\"detail\":\"ad_58 delivered in scope_1240 on 2026-02-11 with spend=$216.54.\"},{\"source_id\":\"outcome-report_4582\",\"detail\":\"ad_58 qualified outcomes: 45 confirmed cross-posts.\"},{\"source_id\":\"secondary-report_2218\",\"detail\":\"ad_58 two_channel_publication_failure_rate=9.68% (18/186 failures), meets <=12% limit.\"},{\"source_id\":\"delivery_2182\",\"detail\":\"ad_61 delivered in scope_1240 on 2026-02-11 with spend=$216.54.\"},{\"source_id\":\"outcome-report_4584\",\"detail\":\"ad_61 qualified outcomes: 45 confirmed cross-posts.\"},{\"source_id\":\"secondary-report_2219\",\"detail\":\"ad_61 two_channel_publication_failure_rate=8.2% (15/183 failures), meets <=12% limit.\"},{\"source_id\":\"ad_58\",\"detail\":\"ad_58 CTA='Schedule a test post' confirmed effective for primary and secondary metrics.\"}]",
+    "rationale": "Fund ad_58 with $135 in scope_1240 (US Eastern) as the only eligible placement. ad_58 is funded because it achieved confirmed cost_per_outcome of $4.81 and secondary metric 9.68% failure rate (well under the 12% limit). The question asks specifically about placement approval wording: the shipped creative must use 'scheduled-post preview wording' with checklist and reference both publishing statuses (pending confirmation + confirmed live on both channels). Keep the winning 'Schedule a test post' CTA unchanged. No A/B tests exist in the filtered cutoff. What would change the plan: if ad_58 on-screen instruction text cannot be revised to include the required preview/checkbox wording, placement approval would be blocked and a new creative brief would be needed."
+  }
+}

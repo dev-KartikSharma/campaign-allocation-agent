@@ -1,0 +1,71 @@
+{
+  "case_id": "case_162",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-24",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1146"
+    ],
+    "ineligible_scopes": [
+      "scope_1147"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_686",
+      "ad-limit_689"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_1146"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5970,
+      "output_tokens": 1573,
+      "cost_usd": 0.0,
+      "latency_ms": 5038,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_162",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1146\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1146\"},\"spend_usd\":455.64,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1146\"},\"spend_usd\":455.64,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"cta\",\"proposed_change\":\"Retain 'Learn More' for ad_75 to comply with ad-limit_686, which mandates that the consideration page CTA must be 'Learn More'.\",\"reference\":\"cta='Learn More' in ad_75 creative summary and ad-limit_686 reason text\",\"reason\":\"ad_75 has a confirmed cost_per_outcome of $6.33 and a dealer_no_show_rate of 14.0%, satisfying the <=18% secondary limit, making it the optimal choice to reserve for the Greater London slot.\",\"source_id\":\"ad-limit_686\"},{\"ad_variant_id\":\"ad_75\",\"element\":\"headline\",\"proposed_change\":\"Ensure the caption explicitly asks how the Kangoo E-Tech trim fits a specific route, and restrict the visual to a generic Kangoo Van title as permitted by ad-limit_686.\",\"reference\":\"ad-limit_686 reason: 'caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title.'\",\"reason\":\"The signed creative conditions for the consideration slot require route-specific copy in the caption while allowing a generic title in the visual, and ad_75 is the only unit with confirmed positive performance within these constraints.\",\"source_id\":\"ad-limit_686\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_75 with CTA 'Learn More' and route-specific caption\",\"ad_76 with CTA 'Book Now' and route-specific caption\"],\"varied\":[\"cta\",\"destination_conditions\"],\"held_fixed\":[\"scope_1146 targeting\",\"Kangoo E-Tech visual\"],\"decision_rule\":\"If ad_75 continues to maintain dealer_no_show_rate < 18% while ad_76 violates it or shows no cost efficiency gain, ad_75 is the only valid reservation for the consideration slot.\",\"fits_budget\":false,\"fits_deadline\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_162\",\"detail\":\"Client question specifies reserving an existing unit for Greater London consideration slot using signed creative and destination conditions.\"},{\"source_id\":\"ad-limit_686\",\"detail\":\"Active limit for ad_75 in scope_1146: requires 'Learn More' CTA, caption to ask about route fit, and visual to carry generic Kangoo Van title.\"},{\"source_id\":\"ad-limit_689\",\"detail\":\"Active limit for ad_76 in scope_1146: mirrors ad_75 conditions, requiring cross-check against 'Learn More' placement sign-off.\"},{\"source_id\":\"ad_75\",\"detail\":\"Creative summary shows ad_75 uses 'Learn More' CTA, aligning with ad-limit_686 for the consideration slot.\"},{\"source_id\":\"secondary-report_2107\",\"detail\":\"Confirmed dealer_no_show_rate for ad_75 is 14.0%, well within the 18% limit.\"},{\"source_id\":\"outcome-report_4310\",\"detail\":\"Confirmed qualifying outcomes for ad_75 total 72, supporting the $6.33 cost_per_outcome.\"}]",
+    "rationale": "The plan allocates the full $155 budget to ad_75 in scope_1146, as it is the only unit that meets the signed creative conditions of a 'Learn More' CTA and route-specific caption required for the consideration slot. Ad_75's confirmed 14.0% no-show rate comfortably satisfies the <=18% secondary limit, unlike ad_76 which would require a CTA change to 'Book Now' that conflicts with the consideration page's sign-off. Peer deliveries like ad_77 and ad_78 lack confirmed outcome metrics, making them unusable for reserving a funded slot. What would change the plan: if ad_75's no-show rate exceeded 18% in the new slot, or if the signed creative conditions for the consideration slot were updated to require a 'Book Now' CTA, ad_76 would need to be re-evaluated against the updated limit."
+  }
+}

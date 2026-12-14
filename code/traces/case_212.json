@@ -1,0 +1,77 @@
+{
+  "case_id": "case_212",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-18",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_772",
+      "scope_773"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_217",
+      "ad-limit_216"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_772"
+      },
+      "allocation_usd": 77
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_773"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 43,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4834,
+      "output_tokens": 2103,
+      "cost_usd": 0.0,
+      "latency_ms": 9521,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_212",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_772\"},\"allocation_usd\":77},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_773\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "43",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_772\"},\"spend_usd\":1233.76,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"value\":6158.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_772\"},\"spend_usd\":1233.76,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"net_value\",\"value\":3386.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_773\"},\"spend_usd\":1310.87,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"net_value\",\"value\":1923.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_123\",\"element\":\"cta\",\"proposed_change\":\"Retain \\\"Shop Now\\\" as primary call-to-action\",\"reference\":\"Ad creative shows CTA 'Shop Now' and uses media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\",\"reason\":\"ad_123 delivered $6,158.24 net value with 176 qualifying outcomes in scope_772, making it the highest-value confirmed delivery for a funded slot.\",\"source_id\":\"outcome-report_3149\"},{\"ad_variant_id\":\"ad_124\",\"element\":\"cta\",\"proposed_change\":\"Retain \\\"Check availability\\\" for Massachusetts deployment\",\"reference\":\"Video asset coastal-quietcomfort-headphones-4530401040552792.mp4 paired with CTA \\\"Check availability\\\"\",\"reason\":\"ad_124 is the only confirmed delivery in scope_773, with $1,923.13 net value, 77 outcomes, and 4.55% returns, fitting the approved $35 allocation.\",\"source_id\":\"outcome-report_3151\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_123 with CTA \\\"Shop Now\\\" and media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\",\"ad_124 with CTA \\\"Check availability\\\" and media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4\"],\"varied\":[\"CTA copy\",\"media asset type\"],\"held_fixed\":[\"Facebook mobile iOS audience who saved a Coastal Collection color\",\"New York placement\",\"$43 remaining test budget\"],\"decision_rule\":\"Favor arm with higher 14-day net contribution that also keeps returns <= 8.0%\",\"estimated_cost_usd\":43.0,\"available_for_test_usd\":43,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_212\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-18.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 emphasizes selling out before stock depletion.\"},{\"source_id\":\"scope_772\",\"detail\":\"Eligible placement in New York with $77 cap.\"},{\"source_id\":\"scope_773\",\"detail\":\"Eligible placement in Massachusetts with $35 cap.\"},{\"source_id\":\"ad-limit_217\",\"detail\":\"Active limit on (ad_123, scope_772) effective 2026-06-17, max_spend_usd=$77.\"},{\"source_id\":\"ad-limit_216\",\"detail\":\"Active limit on (ad_124, scope_772) effective 2026-06-17, max_spend_usd=$77.\"},{\"source_id\":\"outcome-report_3149\",\"detail\":\"ad_123 (scope_772): 176 qualifying outcomes, confirmed.\"},{\"source_id\":\"secondary-report_1566\",\"detail\":\"ad_123 (scope_772): coastal_collection_return_rate=6.25%, within <=8% limit.\"},{\"source_id\":\"outcome-report_3151\",\"detail\":\"ad_124 (scope_773): 77 qualifying outcomes, confirmed.\"},{\"source_id\":\"secondary-report_1567\",\"detail\":\"ad_124 (scope_773): coastal_collection_return_rate=4.55%, within <=8% limit.\"},{\"source_id\":\"ad_123\",\"detail\":\"Creative: CTA 'Shop Now', media/bose/coastal-sport-open-earbuds-2400310990780695.jpg.\"},{\"source_id\":\"ad_124\",\"detail\":\"Creative: CTA 'Check availability', media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4.\"}]",
+    "rationale": "Fund ad_123 in scope_772 ($77) and ad_124 in scope_773 ($35) because both have confirmed outcomes and satisfy the 8% return limit. ad_123 delivers the highest net value in New York; ad_124 is the only validated creative for Massachusetts. Hold $43 unallocated for optional A/B testing of CTA/media variants. What would change the plan: if a new creative shows superior net contribution under the same return ceiling, the unallocated $43 should shift to that variant."
+  }
+}

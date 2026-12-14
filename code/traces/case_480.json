@@ -1,0 +1,70 @@
+{
+  "case_id": "case_480",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-08",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-08",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_955",
+      "scope_956"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_379",
+      "ad-limit_381"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_955"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3700,
+      "output_tokens": 1060,
+      "cost_usd": 0.0,
+      "latency_ms": 13795,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_480",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_955\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_955\"},\"spend_usd\":392.72,\"qualifying_outcomes\":76,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":8.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_956\"},\"spend_usd\":392.72,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.21,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_480\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit two_channel_publication_failure_rate <= 12.0%, cutoff=2026-04-08.\"},{\"source_id\":\"fanout.md\",\"detail\":\"Campaign brief for campaign_13 (Fanout · Publish the first cross-post).\"},{\"source_id\":\"scope_955\",\"detail\":\"Eligible placement in US Eastern ($135 cap).\"},{\"source_id\":\"scope_956\",\"detail\":\"Eligible placement in US Pacific ($135 cap).\"},{\"source_id\":\"ad-limit_379\",\"detail\":\"Active ad limit for (ad_58, scope_955) effective 2026-04-07: max_spend_usd=$135.\"},{\"source_id\":\"ad-limit_381\",\"detail\":\"Active ad limit for (ad_61, scope_956) effective 2026-04-07: max_spend_usd=$67.\"},{\"source_id\":\"delivery_1773\",\"detail\":\"ad_58 ran in scope_955 on 2025-07-31 with spend=$392.72.\"},{\"source_id\":\"outcome-report_3726\",\"detail\":\"Qualifying outcome report for (ad_58, scope_955): status=confirmed, outcomes=76.\"},{\"source_id\":\"secondary-report_1842\",\"detail\":\"two_channel_publication_failure_rate for (ad_58, scope_955) was 8.75% (28/320).\"},{\"source_id\":\"delivery_1774\",\"detail\":\"ad_61 ran in scope_956 on 2025-07-31 with spend=$392.72.\"},{\"source_id\":\"outcome-report_3728\",\"detail\":\"Qualifying outcome report for (ad_61, scope_956): status=confirmed, outcomes=52.\"},{\"source_id\":\"secondary-report_1843\",\"detail\":\"two_channel_publication_failure_rate for (ad_61, scope_956) was 9.21% (28/304).\"}]",
+    "rationale": "Allocated $135 to ad_58 in scope_955 (leaving $0 of $135 unallocated) based on confirmed results by 2026-04-08 that satisfy two_channel_publication_failure_rate <= 12%. The ad_58 CTA 'Schedule a test post' drove 76 qualifying outcomes at $5.17 CPO, outperforming ad_61's $7.55 CPO. What would change the plan: if additional spend becomes available before the operating cutoff, ad_61 in scope_956 could be activated with up to $67 remaining capacity under ad-limit_381."
+  }
+}

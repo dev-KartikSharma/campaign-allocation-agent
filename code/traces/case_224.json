@@ -1,0 +1,90 @@
+{
+  "case_id": "case_224",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-14",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1398",
+      "scope_1399"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_522",
+      "ad-limit_523"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_1398"
+      },
+      "allocation_usd": 45
+    },
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_1399"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "baseline_unallocated_budget_usd": 10,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5094,
+      "output_tokens": 2204,
+      "cost_usd": 0.0,
+      "latency_ms": 11233,
+      "guard_passed": false,
+      "guard_errors": [
+        "Funded placement (ad_98,scope_1399) has no supporting delivery/report/scope cited in evidence_refs."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4590,
+      "output_tokens": 2181,
+      "cost_usd": 0.0,
+      "latency_ms": 17590,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_224",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1398\"},\"allocation_usd\":45},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1399\"},\"allocation_usd\":75}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1398\"},\"spend_usd\":880.64,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_99\",\"scope\":{\"scope_id\":\"scope_1398\"},\"spend_usd\":880.64,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":15.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1399\"},\"spend_usd\":880.64,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_97\",\"element\":\"opening headline and visual hook\",\"reference\":\"ad_97 CTA 'Install Now'\",\"proposed_change\":\"Keep ad_97's winning offer and CTA (Install Now) and test a clearer eligibility/value opening line against the current headline in a controlled A/B test.\",\"reason\":\"ad_97 met the secondary limit (7.69% uninstall rate) with confirmed primary performance ($5.50 cost per outcome) by as_of.\",\"source_id\":\"ad_97\"},{\"ad_variant_id\":\"ad_98\",\"element\":\"CTA and offer clarity\",\"reference\":\"ad_98 CTA 'Install Now'\",\"proposed_change\":\"Given ad_98's strong secondary metric (6.76% uninstall rate) but higher cost per outcome ($8.47), test a more specific first-order incentive in the CTA or body copy to improve conversion efficiency.\",\"reason\":\"ad_98 meets secondary limit but has room to improve primary efficiency; a clearer first-order cue could reduce low-intent installs.\",\"source_id\":\"ad_98\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_97 current headline (no explicit headline, CTA=Install Now)\",\"ad_97 front-loaded eligibility & first-order outcome hook\"],\"varied\":[\"opening headline/copy cue on ad_97\"],\"held_fixed\":[\"Colorado audience (scope_1398)\",\"Instagram feed placement\",\"offer (early access)\",\"CTA (Install Now)\",\"spend per arm\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost per qualifying outcome while keeping seven_day_uninstall_rate <= 10% after both arms settle.\",\"estimated_cost_usd\":45,\"available_for_test_usd\":10,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_224\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff=2026-10-14.\"},{\"source_id\":\"puma.md\",\"detail\":\"Campaign brief for campaign_21 (PUMA · Turn early-access interest into a first PUMA app order).\"},{\"source_id\":\"scope_1398\",\"detail\":\"Eligible placement in Colorado (no scope cap).\"},{\"source_id\":\"scope_1399\",\"detail\":\"Eligible placement in Texas ($110 cap).\"},{\"source_id\":\"ad-limit_522\",\"detail\":\"Active ad limit for (ad_97, scope_1398) effective 2026-10-13: max_spend_usd=$45.\"},{\"source_id\":\"ad-limit_523\",\"detail\":\"Active ad limit for (ad_98, scope_1399) effective 2026-10-13: max_spend_usd=$75.\"},{\"source_id\":\"delivery_2397\",\"detail\":\"ad_97 ran in scope_1398 on 2026-10-03 with spend=$880.64.\"},{\"source_id\":\"outcome-report_5030\",\"detail\":\"Qualifying outcome report for (ad_97, scope_1398): status=confirmed, outcomes=160.\"},{\"source_id\":\"secondary-report_2408\",\"detail\":\"seven_day_uninstall_rate for (ad_97, scope_1398) was 7.69% (24/312).\"},{\"source_id\":\"delivery_2399\",\"detail\":\"ad_99 ran in scope_1398 on 2026-10-03 with spend=$880.64.\"},{\"source_id\":\"outcome-report_5034\",\"detail\":\"Qualifying outcome report for (ad_99, scope_1398): status=confirmed, outcomes=224.\"},{\"source_id\":\"secondary-report_2410\",\"detail\":\"seven_day_uninstall_rate for (ad_99, scope_1398) was 15.0% (48/320).\"},{\"source_id\":\"delivery_2398\",\"detail\":\"ad_98 ran in scope_1399 on 2026-10-03 with spend=$880.64.\"},{\"source_id\":\"outcome-report_5032\",\"detail\":\"Qualifying outcome report for (ad_98, scope_1399): status=confirmed, outcomes=104.\"},{\"source_id\":\"secondary-report_2409\",\"detail\":\"seven_day_uninstall_rate for (ad_98, scope_1399) was 6.76% (35/518).\"},{\"source_id\":\"ad_97\",\"detail\":\"ad_97 met the secondary limit with confirmed primary performance by as_of.\"},{\"source_id\":\"ad_98\",\"detail\":\"ad_98 met the secondary limit (6.76% uninstall rate) with confirmed primary performance ($8.47 cost per outcome) by as_of.\"}]",
+    "rationale": "Allocated $45 to ad_97 in scope_1398 and $75 to ad_98 in scope_1399 (leaving $10 of $130 unallocated) based on confirmed results by 2026-10-14 that satisfy seven_day_uninstall_rate <= 10%. Both funded placements meet the secondary limit: ad_97 at 7.69% and ad_98 at 6.76%. The proposed creative comparison tests whether front-loading the first-order cue in ad_97's headline reduces low-intent installs, directly addressing the draft creative question. However, the test cannot run today because only $10 remains unallocated against an estimated $45 cost per arm—additional budget would be needed to validate the hypothesis. What would change the plan: securing additional testing budget (at least $45 per arm) would enable the proposed A/B test to proceed and could inform whether to reallocate from ad_98 or wait for the next allocation window (effective 2026-10-19)."
+  }
+}

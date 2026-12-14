@@ -1,0 +1,68 @@
+{
+  "case_id": "case_118",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-04",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 8,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-04",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_376"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_81"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_38",
+      "scope": {
+        "scope_id": "scope_376"
+      },
+      "allocation_usd": 77
+    }
+  ],
+  "baseline_unallocated_budget_usd": 78,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4425,
+      "output_tokens": 1904,
+      "cost_usd": 0.0,
+      "latency_ms": 5446,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_118",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_376\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": "78",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_376\"},\"spend_usd\":103.95,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.19,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_376\"},\"spend_usd\":103.95,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.39,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.49,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_38\",\"element\":\"cta\",\"proposed_change\":\"Change CTA from 'Shop Now' to 'Check trade-in value'\",\"reference\":\"CTA in ad_38 summary is 'Shop Now', while ad_37 (same creative image) uses 'Check trade-in value'\",\"reason\":\"align the call-to-action with the primary success event (completing a trade-in estimate) rather than a generic shop intent\",\"source_id\":\"ad_38\"},{\"ad_variant_id\":\"ad_37\",\"element\":\"outcome_status\",\"proposed_change\":\"Hold funding until qualifying_outcomes are confirmed (currently null)\",\"reference\":\"outcome-report_1793 for ad_37 has status pending and outcomes=None\",\"reason\":\"the 8 minimum confirmed outcomes requirement cannot be verified until ad_37 outcomes land; ad_38 already meets it with 10 confirmed outcomes\",\"source_id\":\"outcome-report_1793\"},{\"ad_variant_id\":\"ad_38\",\"element\":\"visual_image\",\"proposed_change\":\"Keep the iPhone trade-in visual (iphone-trade-in-1446205074020714.jpg) and add on-screen text stating the estimate is instant and applies to eligible iPhone/Android devices\",\"reference\":\"Media path media/apple/iphone-trade-in-1446205074020714.jpg\",\"reason\":\"clarify the eligible device/condition rule from the brief to reduce invalid_estimate_rate further\",\"source_id\":\"media/apple/iphone-trade-in-1446205074020714.jpg\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_38 (CTA 'Shop Now', image iphone-trade-in-1446205074020714.jpg)\",\"ad_38 with CTA 'Check trade-in value' (same image)\"],\"varied\":[\"cta_label\"],\"held_fixed\":[\"scope_376\",\"image\",\"audience\",\"target_event\"],\"decision_rule\":\"Favor the variant with lower cost_per_outcome while keeping invalid_estimate_rate <= 8.0% and achieving at least 8 confirmed outcomes\",\"estimated_cost_usd\":78,\"available_for_test_usd\":78,\"fits_budget\":true,\"fits_deadline\":null},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_38 (iPhone image, CTA 'Shop Now')\",\"ad_39 (Android image android-trade-in-1059952120380116.jpg, CTA 'Shop Now')\"],\"varied\":[\"visual_device_type\"],\"held_fixed\":[\"scope_376\",\"cta\",\"audience\"],\"decision_rule\":\"Select the arm that maintains invalid_estimate_rate <= 8.0% and minimizes cost_per_outcome once 8 outcomes are confirmed per arm\",\"estimated_cost_usd\":78,\"available_for_test_usd\":78,\"fits_budget\":true,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_118\",\"detail\":\"As-of 2026-11-04, budget $155, objective cost_per_outcome, secondary limit invalid_estimate_rate <= 8%, min 8 confirmed outcomes required.\"},{\"source_id\":\"apple.md\",\"detail\":\"Campaign brief defines success as first completed eligible trade-in estimate for supported device/condition.\"},{\"source_id\":\"scope_376\",\"detail\":\"Eligible scope: California, Google Display, mobile/iOS, 45-54, trade-in quote openers.\"},{\"source_id\":\"ad-limit_81\",\"detail\":\"Active limit caps ad_38 spend in scope_376 at $77 (effective 2026-11-03).\"},{\"source_id\":\"delivery_886\",\"detail\":\"ad_38 delivered with spend $103.95 in scope_376.\"},{\"source_id\":\"outcome-report_1792\",\"detail\":\"ad_38 confirmed 10 qualifying outcomes, meeting the 8-outcome minimum.\"},{\"source_id\":\"secondary-report_955\",\"detail\":\"ad_38 invalid_estimate_rate 5.49%, within the 8% limit.\"},{\"source_id\":\"ad_37\",\"detail\":\"ad_37 uses CTA 'Check trade-in value' with Android trade-in visual; outcomes are still pending.\"}]",
+    "rationale": "The plan funds $77 to ad_38 in scope_376 because ad_38 is the only variant with 10 confirmed outcomes and an invalid_estimate_rate of 5.49% (well under the 8% limit). The remaining $78 stays unallocated because ad_37 outcomes are pending and no A/B test slots are predefined. What would change the plan: if ad_37's pending outcome report confirms at least 8 outcomes and a cost_per_outcome below $10.39 while holding invalid_estimate_rate <= 8%, we can shift the unallocated $78 toward ad_37 or run a CTA/device-variant test."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "case_id": "case_165",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_135",
+          "ad_136"
+        ],
+        "effective_on": "2026-10-05",
+        "max_spend_usd": 125.0
+      }
+    ],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-06",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1388",
+      "scope_1389"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_502",
+      "ad-limit_503"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1388"
+      },
+      "allocation_usd": 72
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope": {
+        "scope_id": "scope_1389"
+      },
+      "allocation_usd": 53
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5628,
+      "output_tokens": 1653,
+      "cost_usd": 0.0,
+      "latency_ms": 4853,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_165",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1388\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1389\"},\"allocation_usd\":53}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1388\"},\"spend_usd\":438.06,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1389\"},\"spend_usd\":438.06,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_135\",\"element\":\"media video structure\",\"reference\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"proposed_change\":\"Edit the video to show the passing test result before the demo preview to address the creative question and reduce perceived ambiguity of the first review task.\",\"reason\":\"ad_135 drives the strongest primary outcome ($4.56 cost per outcome) and meets the secondary limit with 9.09% test failure; clarifying the passing test upfront targets the specific question of showing a passing test before the demo preview.\",\"source_id\":\"ad_135\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_135 (media/cursor/review-agent-work-faster-1594766782215046.mp4)\",\"ad_206 (media/cursor/review-agent-work-faster-1594766782215046.mp4)\"],\"varied\":[\"whether the video shows the passing test result before the demo preview\"],\"held_fixed\":[\"CTA (Open the starter exercise)\",\"US Northeast audience (scope_1388)\",\"LinkedIn desktop placement\"],\"decision_rule\":\"Approve the 'passing test before demo preview' variant if it maintains first_exercise_test_failure_rate <= 12.0% and lowers cost_per_outcome relative to the ad_135 baseline.\",\"estimated_cost_usd\":null,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_165\",\"detail\":\"As-of date 2026-10-06, active budget of $125 for first submitted reviews of passing agent changes with a secondary limit on test failure rate.\"},{\"source_id\":\"ad-limit_502\",\"detail\":\"Allocation of $72 to ad_135 for scope_1388 effective 2026-10-05.\"},{\"source_id\":\"ad-limit_503\",\"detail\":\"Allocation of $53 to ad_136 for scope_1389 effective 2026-10-05.\"},{\"source_id\":\"outcome-report_5006\",\"detail\":\"96 confirmed outcomes for ad_135, driving a $4.56 cost per outcome.\"},{\"source_id\":\"outcome-report_5008\",\"detail\":\"60 confirmed outcomes for ad_136, driving a $7.30 cost per outcome.\"},{\"source_id\":\"secondary-report_2396\",\"detail\":\"9.09% first_exercise_test_failure_rate for ad_135, within the 12.0% secondary limit.\"},{\"source_id\":\"ad_135\",\"detail\":\"Current CTA 'Open the starter exercise' and media 'review-agent-work-faster-1594766782215046.mp4'.\"},{\"source_id\":\"ad_206\",\"detail\":\"Proposed peer variant with matching CTA 'Open the starter exercise' and media 'review-agent-work-faster-1594766782215046.mp4' for the video ordering test.\"}]",
+    "rationale": "The frozen plan allocates $125 ($72 to ad_135, $53 to ad_136) to maximize outcome volume under the shared cap, as ad_135 demonstrates superior cost efficiency. Both variants remain under the 12% secondary limit for first_exercise_test_failure_rate. To address the creative question of showing passing tests before the demo preview, a proposed comparison between ad_135 and ad_206 is identified, though it is blocked by a $0 unallocated budget and requires waiting for the ad-limit_504 window on 2026-10-10. What would change the plan: If a test slot or additional budget becomes available on or after 2026-10-10, the proposed comparison can be activated to validate the video edit."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "case_id": "case_202",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-18",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_421"
+    ],
+    "ineligible_scopes": [
+      "scope_422"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_421"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5624,
+      "output_tokens": 1635,
+      "cost_usd": 0.0,
+      "latency_ms": 18894,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='cmp_09_vs_11'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1].varied must be a non-empty list of strings.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6130,
+      "output_tokens": 1208,
+      "cost_usd": 0.0,
+      "latency_ms": 87503,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='ad_09_vs_ad_11'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "evidence_refs must cite case_202 or the campaign brief (campaign_02)."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_202",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_421\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_421\"},\"spend_usd\":590.05,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":105,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_421\"},\"spend_usd\":590.05,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":75,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"on_screen_text\",\"proposed_change\":\"Add explicit 'Same-day pickup available' text to the white background area\",\"reason\":\"The discrepancy between checkout starts and fulfilled orders suggests friction in the final fulfillment step; highlighting local availability may reduce abandonment.\",\"source_id\":\"ad_09\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_09\",\"ad_145\"],\"varied\":[\"on_screen_text: 'The most accurate heart rate sensing' vs 'New: Apple Watch Series 12'\"],\"held_fixed\":[\"visual_elements: Two interconnected Apple Watch Series 12 units with brown Milanese loop bands\"],\"decision_rule\":\"Test if simplifying the on-screen text to focus on the product name rather than the technical heart rate claim improves conversion.\",\"estimated_cost_usd\":125,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_202\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff=2026-12-18.\"},{\"source_id\":\"target.md\",\"detail\":\"Campaign brief for campaign_02 (Target · Sell more Apple gifts).\"},{\"source_id\":\"scope_421\",\"detail\":\"Eligible placement in Twin Cities ($125 cap).\"},{\"source_id\":\"delivery_955\",\"detail\":\"ad_09 ran in scope_421 on 2026-12-05 with spend=$590.05.\"},{\"source_id\":\"outcome-report_1952\",\"detail\":\"Qualifying outcome report for (ad_09, scope_421): status=confirmed, outcomes=105.\"},{\"source_id\":\"secondary-report_1024\",\"detail\":\"late_gift_fulfillment_rate for (ad_09, scope_421) was 3.85% (20/520).\"},{\"source_id\":\"delivery_956\",\"detail\":\"ad_11 ran in scope_421 on 2026-12-05 with spend=$590.05.\"},{\"source_id\":\"outcome-report_1954\",\"detail\":\"Qualifying outcome report for (ad_11, scope_421): status=confirmed, outcomes=75.\"},{\"source_id\":\"secondary-report_1025\",\"detail\":\"late_gift_fulfillment_rate for (ad_11, scope_421) was 4.17% (15/360).\"}]",
+    "rationale": "The plan prioritizes ad_09 due to its superior performance (105 vs 75 outcomes) and lower late fulfillment rate (3.85% vs 4.17%). The discrepancy between checkout starts and final results is likely due to fulfillment friction, which we address by recommending clearer local pickup messaging. What would change the plan: If the late_gift_fulfillment_rate for ad_09 exceeds 6% in the next reporting window, we would shift budget to a variant with higher fulfillment reliability."
+  }
+}

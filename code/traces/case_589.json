@@ -1,0 +1,70 @@
+{
+  "case_id": "case_589",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1037",
+      "scope_1038"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_461",
+      "ad-limit_463"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1037"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4489,
+      "output_tokens": 1076,
+      "cost_usd": 0.0,
+      "latency_ms": 15636,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_589",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1037\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1037\"},\"spend_usd\":1646.88,\"qualifying_outcomes\":352,\"primary\":{\"name\":\"net_value\",\"value\":7505.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.19,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1038\"},\"spend_usd\":1646.88,\"qualifying_outcomes\":256,\"primary\":{\"name\":\"net_value\",\"value\":5009.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_589\",\"detail\":\"Objective=net_value, budget=$125, secondary limit late_gift_delivery_rate <= 8.0%, cutoff=2026-12-17.\"},{\"source_id\":\"barnes-and-noble.md\",\"detail\":\"Campaign brief for campaign_11 (Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble).\"},{\"source_id\":\"scope_1037\",\"detail\":\"Eligible placement in Northeast ($125 cap).\"},{\"source_id\":\"scope_1038\",\"detail\":\"Eligible placement in Midwest ($125 cap).\"},{\"source_id\":\"ad-limit_461\",\"detail\":\"Active ad limit for (ad_50, scope_1037) effective 2026-12-16: max_spend_usd=$125.\"},{\"source_id\":\"ad-limit_463\",\"detail\":\"Active ad limit for (ad_51, scope_1038) effective 2026-12-16: max_spend_usd=$62.\"},{\"source_id\":\"delivery_1888\",\"detail\":\"ad_50 ran in scope_1037 on 2026-12-03 with spend=$1646.88.\"},{\"source_id\":\"outcome-report_3971\",\"detail\":\"Qualifying outcome report for (ad_50, scope_1037): status=confirmed, outcomes=352.\"},{\"source_id\":\"secondary-report_1957\",\"detail\":\"late_gift_delivery_rate for (ad_50, scope_1037) was 5.19% (49/945).\"},{\"source_id\":\"delivery_1889\",\"detail\":\"ad_51 ran in scope_1038 on 2026-12-03 with spend=$1646.88.\"},{\"source_id\":\"outcome-report_3973\",\"detail\":\"Qualifying outcome report for (ad_51, scope_1038): status=confirmed, outcomes=256.\"},{\"source_id\":\"secondary-report_1958\",\"detail\":\"late_gift_delivery_rate for (ad_51, scope_1038) was 5.56% (35/630).\"}]",
+    "rationale": "Allocated $125 to ad_50 in scope_1037 (leaving $0 of $125 unallocated) based on confirmed results by 2026-12-17 that satisfy late_gift_delivery_rate <= 8%. The campaign achieved 352 qualifying outcomes with net value of $7,505.12, meeting the primary objective. What would change the plan: if additional spend capacity becomes available through revised ad limits or extended testing allowance, reallocation to ad_51 in scope_1038 could be evaluated given its confirmed 256 outcomes and 5.56% secondary metric compliance."
+  }
+}

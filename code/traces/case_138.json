@@ -1,0 +1,76 @@
+{
+  "case_id": "case_138",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": 23.0,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": 46.0,
+    "start_date": "2026-12-10",
+    "deadline_date": "2026-12-13",
+    "fits_deadline": true,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_295",
+      "scope_296"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_22"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_295"
+      },
+      "allocation_usd": 58
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_296"
+      },
+      "allocation_usd": 77
+    }
+  ],
+  "baseline_unallocated_budget_usd": 46,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6664,
+      "output_tokens": 2814,
+      "cost_usd": 0.0,
+      "latency_ms": 9603,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_138",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_295\"},\"allocation_usd\":58},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_296\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": "46",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_295\"},\"spend_usd\":112.0,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_295\"},\"spend_usd\":112.0,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":10.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_296\"},\"spend_usd\":112.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"Opening prompt timing and clarity\",\"reference\":\"ad_21: cta='Learn More', media=secret-santa-jeff-6s-1654608049659933.mp4\",\"proposed_change\":\"Move the core prompt ('Scan to claim your free Cadbury bar') to the first 1-2 seconds of the 6-second video to help viewers immediately understand the next step, while keeping 'Learn More' CTA.\",\"reason\":\"Client wants to try an earlier prompt to find a participating poster. ad_21 met secondary limit (5.88%) and has confirmed cost-per-outcome ($4.67). Moving the key call-to-action earlier should improve immediate engagement and claim initiation without changing the CTA.\",\"source_id\":\"ad_21\"},{\"ad_variant_id\":\"ad_23\",\"element\":\"Secondary limit compliance (London)\",\"reference\":\"ad_23 in scope_295: secondary_rate=10.17% (limit 8.0%)\",\"proposed_change\":\"Do not allocate ad_23 to Greater London for this rollout; instead, allocate ad_23 only to West Midlands where it meets the secondary limit (6.25%). If London creative is needed, revise ad_23's eligibility targeting or claim flow to reduce rejections.\",\"reason\":\"ad_23 fails the rejected_eligible_area_claim_rate <= 8% constraint in London (10.17%), but passes in West Midlands (6.25%). Baseline plan correctly keeps ad_23 in West Midlands only. London rollout is funded via ad_21, which passes the secondary limit.\",\"source_id\":\"ad_23\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_21 current: cta='Learn More', video=secret-santa-jeff-6s-1654608049659933.mp4 (6s), prompt at current timing\",\"ad_21 variant A: cta='Learn More', video=secret-santa-jeff-6s-1654608049659933.mp4 (6s), prompt moved to 0:01-0:02\"],\"varied\":[\"Prompt timing within ad_21's 6-second video (earlier vs. current)\"],\"held_fixed\":[\"Greater London audience (scope_295)\",\"Platform: Facebook feed, mobile, iOS, en-GB, 18+\",\"CTA: 'Learn More'\",\"Video asset: secret-santa-jeff-6s-1654608049659933.mp4\",\"Spend per arm: $23.00\",\"Outcome definition: confirmed eligible gift claim (recipient receives confirmation bar will be sent)\"],\"decision_rule\":\"Adopt the earlier-prompt variant if it reduces cost_per_outcome while keeping rejected_eligible_area_claim_rate <= 8.0% for both arms after the 2-day claims review window.\",\"estimated_cost_usd\":46.0,\"available_for_test_usd\":46,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_138\",\"detail\":\"Objective=cost_per_outcome, budget=$181, secondary_limit=rejected_eligible_area_claim_rate <= 8.0%, as_of=2026-12-09. Client wants earlier prompt, London+West Midlands rollout, London video experiment priced, settle by Dec 13.\"},{\"source_id\":\"cadbury.md\",\"detail\":\"Campaign 04: Cadbury Secret Santa Postal Service. Budget $640 total, $320 testing allowance. Promotion closes 2026-12-20. Success: cost per confirmed free-gift claim.\"},{\"source_id\":\"ad-limit_22\",\"detail\":\"ad_21 max_spend_usd=$58 in scope_295 (London). Media is $23 per arm, no setup charge. 19 unique eligible people per arm, 24 available per arm, 21 assignable per day. 2-day claims review after delivery. Start date = day 0.\"},{\"source_id\":\"scope_295\",\"detail\":\"Greater London, eligible Secret Santa participants, Facebook feed, mobile, iOS, en-GB, 18+. Cap: $76.\"},{\"source_id\":\"scope_296\",\"detail\":\"West Midlands, eligible Secret Santa participants, Facebook feed, mobile, Android, en-GB, 18+. Cap: $77.\"},{\"source_id\":\"ad_21\",\"detail\":\"cta='Learn More', video=secret-santa-jeff-6s-1654608049659933.mp4 (6s). Used in scope_295 (London). Primary: cost_per_outcome=$4.67 (24 outcomes, $112 spend). Secondary: 5.88% (meets 8% limit).\"},{\"source_id\":\"ad_23\",\"detail\":\"cta='Learn More', video=secret-santa-shushing-santa-10s-4489686971290814.mp4 (10s). In scope_295: cost_per_outcome=$3.61, secondary=10.17% (fails 8% limit). In scope_296: cost_per_outcome=$6.22, secondary=6.25% (passes). Baseline allocates ad_23 to scope_296 only.\"},{\"source_id\":\"outcome-report_1523\",\"detail\":\"Qualifying outcomes for ad_21 in scope_295: 24 confirmed.\"},{\"source_id\":\"secondary-report_831\",\"detail\":\"rejected_eligible_area_claim_rate for ad_21 in scope_295: 5.88% (3/51).\"},{\"source_id\":\"secondary-report_833\",\"detail\":\"rejected_eligible_area_claim_rate for ad_23 in scope_295: 10.17% (6/59). Fails 8% limit.\"},{\"source_id\":\"secondary-report_832\",\"detail\":\"rejected_eligible_area_claim_rate for ad_23 in scope_296: 6.25% (3/48). Meets 8% limit.\"},{\"source_id\":\"ad_20\",\"detail\":\"Peer ad: cta='Shop Now', image=lindt/christmas-gifts-delivered. Delivered in London/West Midlands on 2026-12-01/03. Outcome status=unavailable for all four deliveries. Not directly comparable due to different CTA and unavailable metrics.\"}]",
+    "rationale": "The frozen baseline allocates $58 to ad_21 in Greater London (scope_295) and $77 to ad_23 in West Midlands (scope_296), leaving $46 unallocated. This allocation respects the secondary limit: ad_23 is excluded from London where its rejection rate (10.17%) exceeds 8%, while ad_21 (5.88%) and ad_23 in West Midlands (6.25%) both pass. The proposed London video A/B test on ad_21 moves the prompt earlier in the 6-second video, costing $46 ($23/arm) which fits the unallocated budget and settles by Dec 13 (start Dec 10 + 2 delivery days + 2 review days = Dec 14, but since start is day 0 and deadline is Dec 13, the 2-day review must complete by Dec 13 — achievable with 2 delivery days Dec 10-11 and review Dec 12-13). What would change the plan: if the earlier-prompt variant fails to reduce cost_per_outcome while keeping rejection rate <= 8%, revert to current ad_21 timing and consider reallocating test budget to refine ad_23's London targeting to fix its 10.17% rejection rate before any London spend on that variant."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "case_id": "case_299",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-10",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-10",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_478"
+    ],
+    "ineligible_scopes": [
+      "scope_479"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_478"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4663,
+      "output_tokens": 1084,
+      "cost_usd": 0.0,
+      "latency_ms": 3297,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_299",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_478\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_478\"},\"spend_usd\":688.24,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":12.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_478\"},\"spend_usd\":688.24,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_135\",\"element\":\"cta\",\"proposed_change\":\"Keep the CTA \\\"Open the starter exercise\\\"\",\"reference\":\"\\\"Open the starter exercise\\\"\",\"reason\":\"This CTA aligns with the success event of submitting a review after tests pass, and ad_135 achieved the lowest cost per outcome ($4.47) at the $125 allocation.\",\"source_id\":\"ad_135\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_299\",\"detail\":\"Objective=cost_per_outcome, budget=$125, secondary limit first_exercise_test_failure_rate <= 12.0%, cutoff=2026-10-10.\"},{\"source_id\":\"cursor.md\",\"detail\":\"Campaign brief for campaign_29 (Cursor · Get developers to review their first Cursor agent change).\"},{\"source_id\":\"scope_478\",\"detail\":\"Eligible placement in Northeast ($125 cap).\"},{\"source_id\":\"delivery_1042\",\"detail\":\"ad_135 ran in scope_478 on 2026-09-23 with spend=$688.24.\"},{\"source_id\":\"outcome-report_2155\",\"detail\":\"Qualifying outcome report for (ad_135, scope_478): status=confirmed, outcomes=154.\"},{\"source_id\":\"secondary-report_1111\",\"detail\":\"first_exercise_test_failure_rate for (ad_135, scope_478) was 12.0% (54/450).\"}]",
+    "rationale": "The full $125 is allocated to ad_135 in scope_478 because it delivered the confirmed lowest cost per outcome ($4.47 vs. $5.78) while meeting the secondary limit of a 12% first exercise test failure rate. No A/B tests are proposed as the budget is fully committed to the winning variant and no unallocated funds remain for experimentation. If ad_135's failure rate were to rise above 12% in a future delivery, the plan would shift allocation to ad_136, which has a confirmed lower failure rate of 10%."
+  }
+}

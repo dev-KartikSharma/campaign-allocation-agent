@@ -1,0 +1,91 @@
+{
+  "case_id": "case_313",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-01",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1403",
+      "scope_1404"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_530",
+      "ad-limit_531"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_1403"
+      },
+      "allocation_usd": 95
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_1404"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5680,
+      "output_tokens": 1750,
+      "cost_usd": 0.0,
+      "latency_ms": 6392,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] proposed arm='ad_81 new variant with ZIP availability check front-loaded before the basket example' is a generic placeholder; name a concrete ad_id, copy/CTA quote, visual detail, or timestamp.",
+        "Funded placement (ad_82,scope_1404) has no supporting delivery/report/scope cited in evidence_refs."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6039,
+      "output_tokens": 2099,
+      "cost_usd": 0.0,
+      "latency_ms": 31531,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_313",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1403\"},\"allocation_usd\":95},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1404\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1403\"},\"spend_usd\":1321.46,\"qualifying_outcomes\":322,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_84\",\"scope\":{\"scope_id\":\"scope_1403\"},\"spend_usd\":1321.46,\"qualifying_outcomes\":434,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":14.95,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1404\"},\"spend_usd\":1321.46,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_81\",\"element\":\"opening headline and visual hook\",\"proposed_change\":\"Keep ad_81's winning offer and CTA (Shop Now) and test a clearer eligibility/value opening line against the current headline (ad_81) in a controlled A/B test.\",\"reason\":\"ad_81 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_81\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_81 current headline (Shop Now)\",\"ad_81 front-loaded eligibility & outcome hook\"],\"varied\":[\"opening headline/copy cue on ad_81\"],\"held_fixed\":[\"Atlanta audience\",\"placement\",\"offer\",\"CTA (Shop Now)\",\"spend per arm\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost per qualifying outcome while keeping substitution_rate <= 10% after both arms settle.\",\"estimated_cost_usd\":160.0,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_313\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit substitution_rate <= 10.0%, cutoff=2026-07-01.\"},{\"source_id\":\"amazon.md\",\"detail\":\"Campaign brief for campaign_18 (Amazon · Win the first Amazon Grocery basket).\"},{\"source_id\":\"scope_1403\",\"detail\":\"Eligible placement in Atlanta ($160 cap).\"},{\"source_id\":\"scope_1404\",\"detail\":\"Eligible placement in Chicago ($100 cap).\"},{\"source_id\":\"ad-limit_530\",\"detail\":\"Active ad limit for (ad_81, scope_1403) effective 2026-06-30: max_spend_usd=$95.\"},{\"source_id\":\"ad-limit_531\",\"detail\":\"Active ad limit for (ad_82, scope_1404) effective 2026-06-30: max_spend_usd=$90.\"},{\"source_id\":\"delivery_2404\",\"detail\":\"ad_81 ran in scope_1403 on 2026-06-20 with spend=$1321.46.\"},{\"source_id\":\"outcome-report_5044\",\"detail\":\"Qualifying outcome report for (ad_81, scope_1403): status=confirmed, outcomes=322.\"},{\"source_id\":\"secondary-report_2415\",\"detail\":\"substitution_rate for (ad_81, scope_1403) was 6.67% (42/630).\"},{\"source_id\":\"delivery_2406\",\"detail\":\"ad_84 ran in scope_1403 on 2026-06-20 with spend=$1321.46.\"},{\"source_id\":\"outcome-report_5048\",\"detail\":\"Qualifying outcome report for (ad_84, scope_1403): status=confirmed, outcomes=434.\"},{\"source_id\":\"secondary-report_2417\",\"detail\":\"substitution_rate for (ad_84, scope_1403) was 14.95% (192/1284).\"},{\"source_id\":\"delivery_2405\",\"detail\":\"ad_82 ran in scope_1404 on 2026-06-20 with spend=$1321.46.\"},{\"source_id\":\"outcome-report_5046\",\"detail\":\"Qualifying outcome report for (ad_82, scope_1404): status=confirmed, outcomes=224.\"},{\"source_id\":\"secondary-report_2416\",\"detail\":\"substitution_rate for (ad_82, scope_1404) was 7.89% (75/950).\"},{\"source_id\":\"ad_81\",\"detail\":\"ad_81 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $95 to ad_81 in scope_1403, $65 to ad_82 in scope_1404 (leaving $0 of $160 unallocated) based on confirmed results by 2026-07-01 that satisfy substitution_rate <= 10%. The proposed test of front-loading eligibility in ad_81 is recommended to address the draft creative question without affecting today's spend."
+  }
+}

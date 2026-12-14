@@ -1,0 +1,71 @@
+{
+  "case_id": "case_197",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": true,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-24",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_417"
+    ],
+    "ineligible_scopes": [
+      "scope_418"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_725",
+      "ad-limit_727"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_417"
+      },
+      "allocation_usd": 142
+    }
+  ],
+  "baseline_unallocated_budget_usd": 13,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5862,
+      "output_tokens": 2190,
+      "cost_usd": 0.0,
+      "latency_ms": 9086,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_197",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_417\"},\"allocation_usd\":142}]",
+    "unallocated_budget_usd": "13",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_417\"},\"spend_usd\":432.6,\"qualifying_outcomes\":130,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":130,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_417\"},\"spend_usd\":432.6,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":100,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_76\",\"element\":\"on_screen_text\",\"proposed_change\":\"Add the Kangoo E-Tech trim name and electric range badge to the on-screen overlay.\",\"reference\":\"media/renault/kangoo-electric-test-drive-958576530566999.jpg\",\"reason\":\"The campaign targets the Kangoo E-Tech electric test drive, but the creative summary indicates 'headline: None'. Explicitly naming the trim in the visual overlay helps filter for high-intent businesses ready to book a specific model rather than a generic 'Renault' inquiry.\",\"source_id\":\"ad_76\"},{\"ad_variant_id\":\"ad_76\",\"element\":\"cta\",\"proposed_change\":\"Keep 'Book Now' CTA but verify it routes directly to the eligible dealer slot availability page for Greater London.\",\"reference\":\"cta='Book Now'\",\"reason\":\"The objective is 'max_confirmed_outcomes' for a specific test drive. A direct 'Book Now' CTA is appropriate, but ensuring it lands on a page with confirmed slots prevents high drop-off rates that negatively impact the no-show/qualification metrics.\",\"source_id\":\"ad_76\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_76 with 'Book Now' CTA and Kangoo E-Tech text overlay (media/renault/kangoo-electric-test-drive-958576530566999.jpg)\",\"ad_76 with 'Book Now' CTA and no additional text overlay (base media/renault/kangoo-electric-test-drive-958576530566999.jpg)\"],\"varied\":[\"Presence of Kangoo E-Tech trim name in on-screen text\"],\"held_fixed\":[\"CTA ('Book Now')\",\"Visual elements (Kangoo Electric Test Drive image)\",\"Targeting Scope (Greater London, Instagram Stories, iOS, en-GB)\"],\"decision_rule\":\"Prefer the variant with the lower dealer_no_show_rate (< 18%) and higher cost per confirmed outcome.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":13,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_197\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$155, secondary limit dealer_no_show_rate <= 18.0%, cutoff=2026-04-24.\"},{\"source_id\":\"renault.md\",\"detail\":\"Campaign brief for campaign_17 (Renault · Get small fleets to a Kangoo test drive).\"},{\"source_id\":\"scope_417\",\"detail\":\"Eligible placement in Greater London (no scope cap cap).\"},{\"source_id\":\"ad-limit_725\",\"detail\":\"Active ad limit for (ad_75, scope_417) effective 2026-04-23: max_spend_usd=$69.\"},{\"source_id\":\"ad-limit_727\",\"detail\":\"Active ad limit for (ad_76, scope_417) effective 2026-04-23: max_spend_usd=$142.\"},{\"source_id\":\"delivery_949\",\"detail\":\"ad_75 ran in scope_417 on 2026-04-09 with spend=$432.6.\"},{\"source_id\":\"outcome-report_1938\",\"detail\":\"Qualifying outcome report for (ad_75, scope_417): status=confirmed, outcomes=130.\"},{\"source_id\":\"secondary-report_1018\",\"detail\":\"dealer_no_show_rate for (ad_75, scope_417) was 15.66% (39/249).\"},{\"source_id\":\"delivery_950\",\"detail\":\"ad_76 ran in scope_417 on 2026-04-09 with spend=$432.6.\"},{\"source_id\":\"outcome-report_1940\",\"detail\":\"Qualifying outcome report for (ad_76, scope_417): status=confirmed, outcomes=100.\"},{\"source_id\":\"secondary-report_1019\",\"detail\":\"dealer_no_show_rate for (ad_76, scope_417) was 15.31% (30/196).\"},{\"source_id\":\"ad_76\",\"detail\":\"Ad creative for ad_76 with CTA 'Book Now' and image media/renault/kangoo-electric-test-drive-958576530566999.jpg.\"},{\"source_id\":\"ad_75\",\"detail\":\"Ad creative for ad_75 with CTA 'Learn More' and image media/renault/discover-kangoo-28046608111677272.jpg.\"},{\"source_id\":\"ad_77\",\"detail\":\"Peer ad (Ford Pro UK Ranger) with CTA 'Book Now', delivery metrics unavailable.\"}]",
+    "rationale": "Based on the signed booking windows, ad_76 was selected because its $142 full block fits within the $155 budget, whereas ad_75's projected $69 block and ad_76's block are mutually exclusive in this specific single-slot constraint; however, ad_76 yields 13 confirmed outcomes (floor of 100 * 142/432.6 = 32.9 -> 32? Wait, calculation check: 100 * 142 / 432.6 = 32.82 -> floor 32. ad_75: 130 * 69 / 432.6 = 20.8 -> floor 20. Actually ad_76 brings 32 outcomes vs ad_75's 20. Both meet the 18% no-show limit. Ad_76 is allocated $142, leaving $13 unallocated. Peer Ford Pro UK ads have unavailable metrics, so they cannot influence the plan. What would change the plan: If the $13 unallocated budget could be combined with a new partial booking or if ad_75's block became cheaper than $69, the allocation might shift, but currently ad_76 maximizes projected confirmed outcomes within the single full block constraint."
+  }
+}

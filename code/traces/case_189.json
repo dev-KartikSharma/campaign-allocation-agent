@@ -1,0 +1,68 @@
+{
+  "case_id": "case_189",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-13",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_415"
+    ],
+    "ineligible_scopes": [
+      "scope_416"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_415"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4572,
+      "output_tokens": 1530,
+      "cost_usd": 0.0,
+      "latency_ms": 4495,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_189",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"spend_usd\":559.38,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":83.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":82.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_415\"},\"spend_usd\":559.38,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\">=\",\"limit\":82.0,\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_139\",\"element\":\"cta\",\"proposed_change\":\"Retain 'Download' CTA\",\"reference\":\"'Download'\",\"reason\":\"CTA aligns with the primary objective of driving app installation to enable first verified workflow completion.\",\"source_id\":\"ad_139\"},{\"ad_variant_id\":\"ad_140\",\"element\":\"cta\",\"proposed_change\":\"Retain 'Download' CTA\",\"reference\":\"'Download'\",\"reason\":\"Consistent CTA structure supports direct attribution to the installation step required for qualifying outcomes.\",\"source_id\":\"ad_140\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_139\",\"ad_140\"],\"varied\":[\"video_asset\"],\"held_fixed\":[\"scope_415\",\"cta\",\"budget_allocation\"],\"decision_rule\":\"Prioritize the variant with confirmed secondary metric >=82% and lowest cost_per_outcome. If ad_140 remains pending, defer to ad_139 as the eligible settled alternative.\",\"estimated_cost_usd\":130,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_189\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit correct_practice_org_share_of_workflow_starts >= 82.0%, cutoff=2026-11-13.\"},{\"source_id\":\"github.md\",\"detail\":\"Campaign brief for campaign_30 (GitHub · Get more teams to complete a first GitHub Copilot app workflow).\"},{\"source_id\":\"scope_415\",\"detail\":\"Eligible placement in Northeast ($130 cap).\"},{\"source_id\":\"delivery_946\",\"detail\":\"ad_139 ran in scope_415 on 2026-10-30 with spend=$559.38.\"},{\"source_id\":\"outcome-report_1934\",\"detail\":\"Qualifying outcome report for (ad_139, scope_415): status=confirmed, outcomes=84.\"},{\"source_id\":\"secondary-report_2516\",\"detail\":\"correct_practice_org_share_of_workflow_starts for (ad_139, scope_415) was 83.33% (50/60).\"},{\"source_id\":\"delivery_947\",\"detail\":\"ad_140 ran in scope_415 on 2026-10-30 with spend=$559.38.\"},{\"source_id\":\"outcome-report_1933\",\"detail\":\"Qualifying outcome report for (ad_140, scope_415): status=confirmed, outcomes=108.\"},{\"source_id\":\"secondary-report_2517\",\"detail\":\"correct_practice_org_share_of_workflow_starts for (ad_140, scope_415) status is pending at cutoff.\"}]",
+    "rationale": "Ad_139 is allocated the full $130 because it is the only variant with a confirmed secondary metric (83.33%) meeting the ≥82% audit threshold. Ad_140, despite better cost efficiency (5.18 vs 6.66), has a pending secondary audit and is therefore deferred. The 'Download' CTA is retained across variants as it directly supports the installation attribution requirement. The plan strictly adheres to the frozen baseline allocations. What would change the plan: If ad_140’s pending secondary audit settles at ≥82% and remains the lowest cost per outcome, reallocate future budget toward ad_140; otherwise, maintain ad_139 as the eligible alternative."
+  }
+}

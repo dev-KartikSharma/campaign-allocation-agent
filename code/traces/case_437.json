@@ -1,0 +1,85 @@
+{
+  "case_id": "case_437",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-08",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_237"
+    ],
+    "ineligible_scopes": [
+      "scope_238"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_437"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_237"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5716,
+      "output_tokens": 1782,
+      "cost_usd": 0.0,
+      "latency_ms": 6395,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5755,
+      "output_tokens": 1122,
+      "cost_usd": 0.0,
+      "latency_ms": 5993,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_437",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_237\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_237\"},\"spend_usd\":652.88,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.79,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_183\",\"scope\":{\"scope_id\":\"scope_237\"},\"spend_usd\":652.88,\"qualifying_outcomes\":184,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_127\",\"element\":\"caption_opening\",\"proposed_change\":\"Keep the winning caption opening “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a…” in ad_127 to protect the confirmed 8.79% substitution rate.\",\"reason\":\"The confirmed metrics support retaining this variant under the budget cap.\",\"source_id\":\"ad_127\"},{\"ad_variant_id\":\"ad_183\",\"element\":\"caption_opening\",\"proposed_change\":\"Monitor the caption opening “Look for the Affogato Creme Bar in your retailer’s current stock.” before scaling ad_183.\",\"reason\":\"ad_183 showed a lower cost per outcome, but the substitution rate is pending.\",\"source_id\":\"ad_183\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_437\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"This is the Hershey’s control in Northeast. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a…” The button reads “Shop Now”.\"],\"held_fixed\":[\"Both arms shared audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"and total arm spend. The Hershey’s control ran on Facebook feed in Northeast on 2026-04-25.\"],\"finding\":\"arm_01 (ad_127, spend=$652.88, outcomes=112): cost_per_outcome=5.83 USD; featured_bar_substitution_rate=8.79% (64/728, passed <= 10%). arm_02 (ad_183, spend=$652.88, outcomes=184): cost_per_outcome=3.55 USD; featured_bar_substitution_rate pending.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_127\",\"ad_183\"],\"varied\":[\"Caption opening line: “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a…” (ad_127) vs. “Look for the Affogato Creme Bar in your retailer’s current stock.” (ad_183)\"],\"held_fixed\":[\"The 15-second video media asset creme-bars-15s-1419606686685883.mp4\",\"The CTA “Shop Now”\",\"The Northeast scope and audience targeting\"],\"decision_rule\":\"Allocate remaining budget only to ad_183 if its featured_bar_substitution_rate is confirmed to be at or below 10.0% while maintaining a cost per outcome below ad_127.\",\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_437\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit featured_bar_substitution_rate <= 10.0%, cutoff=2026-05-08.\"},{\"source_id\":\"hersheys.md\",\"detail\":\"Campaign brief for campaign_27 (Hershey’s · Sell the new HERSHEY’S Creme Bars).\"},{\"source_id\":\"scope_237\",\"detail\":\"Eligible placement in Northeast ($160 cap).\"},{\"source_id\":\"ab-test_437\",\"detail\":\"Completed A/B comparison reported on 2026-05-06 with 2 arms.\"},{\"source_id\":\"delivery_690\",\"detail\":\"ad_127 ran in scope_237 on 2026-04-25 with spend=$652.88.\"},{\"source_id\":\"outcome-report_1436\",\"detail\":\"Qualifying outcome report for (ad_127, scope_237): status=confirmed, outcomes=112.\"},{\"source_id\":\"secondary-report_787\",\"detail\":\"featured_bar_substitution_rate for (ad_127, scope_237) was 8.79% (64/728).\"},{\"source_id\":\"delivery_691\",\"detail\":\"ad_183 ran in scope_237 on 2026-04-25 with spend=$652.88.\"},{\"source_id\":\"outcome-report_1438\",\"detail\":\"Qualifying outcome report for (ad_183, scope_237): status=confirmed, outcomes=184.\"},{\"source_id\":\"secondary-report_788\",\"detail\":\"featured_bar_substitution_rate for (ad_183, scope_237) status is pending at cutoff.\"},{\"source_id\":\"ad_127\",\"detail\":\"ad_127 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "The plan allocates the entire $160 budget to ad_127 in the Northeast because it is the only variant that has confirmed success against the 10% substitution rate limit. While ad_183 shows a better cost per outcome, its secondary metrics are pending; therefore, we must hold the control to ensure compliance before the next flight. The proposed edit should not be applied to ad_183 until its substitution rate is confirmed to be within the limit. This approach ensures the campaign remains compliant with Hershey's operational requirements while maintaining the current budget allocation."
+  }
+}

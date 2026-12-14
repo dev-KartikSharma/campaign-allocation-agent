@@ -1,0 +1,84 @@
+{
+  "case_id": "case_205",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-15",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1392",
+      "scope_1393"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_510",
+      "ad-limit_511"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1392"
+      },
+      "allocation_usd": 85
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1393"
+      },
+      "allocation_usd": 55
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "guard_passed": false,
+      "guard_errors": [
+        "LLM call/parse exception: Model output did not contain a valid JSON object: '[\"ad_164 (CPA $2.37, rejection 9.57%)\", \"ad_63 (CPA $3.13, rejection 2.8%)\"]'"
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5446,
+      "output_tokens": 1798,
+      "cost_usd": 0.0,
+      "latency_ms": 5477,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_205",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1392\"},\"allocation_usd\":85},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1393\"},\"allocation_usd\":55}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_164\",\"scope\":{\"scope_id\":\"scope_1392\"},\"spend_usd\":860.97,\"qualifying_outcomes\":363,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.37,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":9.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1392\"},\"spend_usd\":860.97,\"qualifying_outcomes\":275,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1393\"},\"spend_usd\":860.97,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_63\",\"element\":\"visual and CTA alignment\",\"proposed_change\":\"Maintain the current 'Install Now' CTA on ad_63 while replacing the visual asset with the football-season-app-1321092556798997.jpg creative used in ad_64 to better align with the football-fan objective.\",\"reference\":\"media/draftkings/football-season-app-1321092556798997.jpg\",\"reason\":\"ad_64 utilizes a football-season-specific visual and outperforms ad_63 on primary outcome cost in its scope; ad_63 must remain compliant with the 5% secondary limit, which it currently satisfies.\",\"source_id\":\"ad_63\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_63 using battle-royale-app-1697032385453118.jpg and 'Install Now' CTA\",\"ad_63 using football-season-app-1321092556798997.jpg and 'Install Now' CTA\"],\"varied\":[\"Image visual: football-season-app-1321092556798997.jpg vs battle-royale-app-1697032385453118.jpg\"],\"held_fixed\":[\"CTA: 'Install Now'\",\"Audience: eligible adults viewing the lineup guide for a first contest in designated area A\",\"Device: iOS\"],\"decision_rule\":\"Select the visual that achieves a lower cost per eligible first app open while keeping the install_eligibility_rejection_rate at or below 5.0%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_205\",\"detail\":\"Campaign objective is cost_per_outcome for eligible first app opens in the DraftKings fantasy app with a total budget of $140.00.\"},{\"source_id\":\"ad_63\",\"detail\":\"ad_63 is the active ad for scope_1392 (iOS, Area A) with a $85 max spend limit, confirmed at 2.8% rejection rate.\"},{\"source_id\":\"ad_64\",\"detail\":\"ad_64 is the active ad for scope_1393 (Android, Area B) with a $80 max spend limit, confirmed at 2.65% rejection rate.\"},{\"source_id\":\"secondary-report_2403\",\"detail\":\"ad_164 in scope_1392 has a 9.57% install_eligibility_rejection_rate, which exceeds the 5.0% limit, leading to its exclusion from new allocation.\"},{\"source_id\":\"media/draftkings/football-season-app-1321092556798997.jpg\",\"detail\":\"Football-season visual asset used in ad_64, relevant to the target audience of adult football fans.\"},{\"source_id\":\"media/draftkings/battle-royale-app-1697032385453118.jpg\",\"detail\":\"Battle-royale visual asset used in ad_63, which is less specific to the football theme of the campaign brief.\"}]",
+    "rationale": "The $140 budget is split $85 to ad_63 and $55 to ad_64 based on active ad spend limits that prioritize the most efficient and compliant variants. ad_164 is excluded from the new allocation because its 9.57% rejection rate exceeds the 5.0% secondary limit. The proposed comparison validates whether a football-specific visual (currently in ad_64) improves ad_63's performance in Area A. Because the current unallocated budget is $0, the test cannot be funded without a budget revision; the plan will be reassessed if the client increases the total budget or relaxes the ad_164 rejection threshold."
+  }
+}

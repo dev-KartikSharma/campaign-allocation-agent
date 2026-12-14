@@ -1,0 +1,87 @@
+{
+  "case_id": "case_534",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-08-29",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1331"
+    ],
+    "ineligible_scopes": [
+      "scope_1330",
+      "scope_1332"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_1331"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3958,
+      "output_tokens": 1429,
+      "cost_usd": 0.0,
+      "latency_ms": 11647,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_131_vs_132'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1].varied must be a non-empty list of strings.",
+        "comparisons[1] unknown or post-cutoff comparison_id='comp_131_vs_132_fail_rate'.",
+        "comparisons[1] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4096,
+      "output_tokens": 1145,
+      "cost_usd": 0.0,
+      "latency_ms": 10094,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_534",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1331\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1331\"},\"spend_usd\":678.9,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1331\"},\"spend_usd\":678.9,\"qualifying_outcomes\":70,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_131\",\"element\":\"cta\",\"proposed_change\":\"Change CTA from 'Learn More' to 'Try the campaign exercise' to align with ad_132's proven messaging\",\"reason\":\"ad_132 achieved lower cost per outcome ($9.70 vs $7.54) with 'Try the campaign exercise' CTA, suggesting this action-oriented language may improve engagement for first-time sandbox users\",\"source_id\":\"ad_132\"},{\"ad_variant_id\":\"ad_132\",\"element\":\"cta\",\"proposed_change\":\"Change CTA from 'Try the campaign exercise' to 'Learn More' to match ad_131's proven messaging\",\"reason\":\"ad_131 achieved lower cost per outcome ($7.54 vs $9.70) with 'Learn More' CTA, indicating this simpler call-to-action may be more effective for cost-per-outcome optimization\",\"source_id\":\"ad_131\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_534\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit first_sandbox_publish_failure_rate <= 10.0%, cutoff=2026-08-29.\"},{\"source_id\":\"linkedin.md\",\"detail\":\"Campaign brief for campaign_28 (LinkedIn · Get B2B marketers to launch their first LinkedIn ad).\"},{\"source_id\":\"scope_1331\",\"detail\":\"Eligible placement in Texas ($120 cap).\"},{\"source_id\":\"delivery_2305\",\"detail\":\"ad_131 ran in scope_1331 on 2026-08-18 with spend=$678.9.\"},{\"source_id\":\"outcome-report_4842\",\"detail\":\"Qualifying outcome report for (ad_131, scope_1331): status=confirmed, outcomes=90.\"},{\"source_id\":\"secondary-report_2323\",\"detail\":\"first_sandbox_publish_failure_rate for (ad_131, scope_1331) was 8.33% (20/240).\"},{\"source_id\":\"delivery_2306\",\"detail\":\"ad_132 ran in scope_1331 on 2026-08-18 with spend=$678.9.\"},{\"source_id\":\"outcome-report_4844\",\"detail\":\"Qualifying outcome report for (ad_132, scope_1331): status=confirmed, outcomes=70.\"},{\"source_id\":\"secondary-report_2324\",\"detail\":\"first_sandbox_publish_failure_rate for (ad_132, scope_1331) was 7.69% (20/260).\"}]",
+    "rationale": "Allocated $120 to ad_131 in scope_1331 (leaving $0 of $120 unallocated) based on confirmed results by 2026-08-29 that satisfy first_sandbox_publish_failure_rate <= 10%. ad_131 achieved lower cost per outcome ($7.54) compared to ad_132 ($9.70), making it the optimal choice for cost efficiency. What would change the plan: If ad_132's 'Try the campaign exercise' CTA proves more effective in future testing, allocation should shift accordingly."
+  }
+}

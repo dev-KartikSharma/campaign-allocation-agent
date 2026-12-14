@@ -1,0 +1,109 @@
+{
+  "case_id": "case_426",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": 23.0,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": 46.0,
+    "start_date": "2026-12-11",
+    "deadline_date": "2026-12-13",
+    "fits_deadline": false,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_297",
+      "scope_298"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_25"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_297"
+      },
+      "allocation_usd": 58
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_298"
+      },
+      "allocation_usd": 77
+    }
+  ],
+  "baseline_unallocated_budget_usd": 46,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6596,
+      "output_tokens": 2093,
+      "cost_usd": 0.0,
+      "latency_ms": 20651,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0].held_fixed must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_2026-12-09_ad21_sc297'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1].varied must be a non-empty list of strings.",
+        "comparisons[1].held_fixed must be a non-empty list of strings.",
+        "comparisons[1] unknown or post-cutoff comparison_id='comp_2026-12-09_ad23_sc297'.",
+        "comparisons[1] analyzed comparison missing finding.",
+        "comparisons[2].varied must be a non-empty list of strings.",
+        "comparisons[2].held_fixed must be a non-empty list of strings.",
+        "comparisons[2] unknown or post-cutoff comparison_id='comp_2026-12-09_ad23_sc298'.",
+        "comparisons[2] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6862,
+      "output_tokens": 1981,
+      "cost_usd": 0.0,
+      "latency_ms": 21001,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_2026-12-09_ad21_sc297'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1].varied must be a non-empty list of strings.",
+        "comparisons[1] unknown or post-cutoff comparison_id='comp_2026-12-09_ad23_sc297'.",
+        "comparisons[1] analyzed comparison missing finding.",
+        "comparisons[2].varied must be a non-empty list of strings.",
+        "comparisons[2] unknown or post-cutoff comparison_id='comp_2026-12-09_ad23_sc298'.",
+        "comparisons[2] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_426",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_297\"},\"allocation_usd\":58},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_298\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": "46",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_297\"},\"spend_usd\":112.0,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_297\"},\"spend_usd\":112.0,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":10.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_298\"},\"spend_usd\":112.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"opening headline and visual hook\",\"proposed_change\":\"Keep ad_21's winning offer and CTA (Learn More) and test a clearer eligibility/value opening line against the current headline (ad_21) in a controlled A/B test.\",\"reason\":\"ad_21 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_21\"},{\"ad_variant_id\":\"ad_23\",\"element\":\"opening headline and visual hook\",\"proposed_change\":\"Replace ad_23's current opening with a front-loaded eligibility cue to address the 10.17% rejected rate in scope_297 while preserving the CTA (Learn More).\",\"reason\":\"ad_23 in scope_297 exceeded the secondary limit; a clearer eligibility hook may reduce rejected claims.\",\"source_id\":\"ad_23\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_21 current headline (Learn More)\",\"ad_21 front-loaded eligibility & outcome hook\"],\"varied\":[\"opening headline/copy cue on ad_21\"],\"held_fixed\":[\"Greater London audience\",\"placement\",\"offer\",\"CTA (Learn More)\",\"spend per arm\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost per qualifying outcome while keeping rejected_eligible_area_claim_rate <= 8% after both arms settle.\",\"estimated_cost_usd\":46,\"available_for_test_usd\":46,\"fits_budget\":true,\"fits_deadline\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_426\",\"detail\":\"Objective=cost_per_outcome, budget=$181, secondary limit rejected_eligible_area_claim_rate <= 8.0%, cutoff=2026-12-09.\"},{\"source_id\":\"cadbury.md\",\"detail\":\"Campaign brief for campaign_04 (Cadbury · Secret Santa Postal Service).\"},{\"source_id\":\"scope_297\",\"detail\":\"Eligible placement in Greater London ($76 cap).\"},{\"source_id\":\"scope_298\",\"detail\":\"Eligible placement in West Midlands ($77 cap).\"},{\"source_id\":\"ad-limit_25\",\"detail\":\"Active ad limit for (ad_21, scope_297) effective 2026-12-08: max_spend_usd=$58.\"},{\"source_id\":\"delivery_765\",\"detail\":\"ad_21 ran in scope_297 on 2026-11-28 with spend=$112.\"},{\"source_id\":\"outcome-report_1529\",\"detail\":\"Qualifying outcome report for (ad_21, scope_297): status=confirmed, outcomes=24.\"},{\"source_id\":\"secondary-report_834\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_21, scope_297) was 5.88% (3/51).\"},{\"source_id\":\"delivery_767\",\"detail\":\"ad_23 ran in scope_297 on 2026-11-28 with spend=$112.\"},{\"source_id\":\"outcome-report_1533\",\"detail\":\"Qualifying outcome report for (ad_23, scope_297): status=confirmed, outcomes=31.\"},{\"source_id\":\"secondary-report_836\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_23, scope_297) was 10.17% (6/59).\"},{\"source_id\":\"delivery_766\",\"detail\":\"ad_23 ran in scope_298 on 2026-11-28 with spend=$112.\"},{\"source_id\":\"outcome-report_1531\",\"detail\":\"Qualifying outcome report for (ad_23, scope_298): status=confirmed, outcomes=18.\"},{\"source_id\":\"secondary-report_835\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_23, scope_298) was 6.25% (3/48).\"},{\"source_id\":\"ad_21\",\"detail\":\"ad_21 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $58 to ad_21 in scope_297, $77 to ad_23 in scope_298 (leaving $46 of $181 unallocated) based on confirmed results by 2026-12-09 that satisfy rejected_eligible_area_claim_rate <= 8%. The proposed A/B test costs $46, which fits the $46 available after rollout but cannot settle by the stated deadline. ad_23 in scope_297 exceeded the secondary limit, warranting a creative revision to front-load eligibility messaging. What would change the plan: if ad_23's revised creative in scope_297 brings rejected_eligible_area_claim_rate under 8% and cost_per_outcome improves, reallocate budget accordingly."
+  }
+}

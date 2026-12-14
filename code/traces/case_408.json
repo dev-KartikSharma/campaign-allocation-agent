@@ -1,0 +1,68 @@
+{
+  "case_id": "case_408",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-02-08",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_536"
+    ],
+    "ineligible_scopes": [
+      "scope_537"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_536"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4694,
+      "output_tokens": 1394,
+      "cost_usd": 0.0,
+      "latency_ms": 8148,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_408",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_536\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_536\"},\"spend_usd\":518.4,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":11.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_536\"},\"spend_usd\":518.4,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_114\",\"element\":\"post_publish_verification_failure_rate\",\"proposed_change\":\"Maintain current creative and targeting; ad_114 meets the secondary constraint (8.0% <= 10.0%) while ad_113 fails it (11.0% > 10.0%).\",\"reference\":\"secondary-report_1200: post_publish_verification_failure_rate for (ad_114, scope_536) was 8.0%\",\"reason\":\"The client caps the post-publish verification failure rate at 10%. ad_113 violates this limit despite a lower primary cost ($4.55 vs $6.17). Since the objective is to optimize for verified projects within the secondary constraint, ad_114 is the only compliant and therefore eligible candidate for the next $145 allocation.\",\"source_id\":\"secondary-report_1200\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_408\",\"detail\":\"Objective=cost_per_outcome, budget=$145, secondary limit post_publish_verification_failure_rate <= 10.0%, cutoff=2026-02-08.\"},{\"source_id\":\"lovable.md\",\"detail\":\"Campaign brief for campaign_24 (Lovable · Get first-time builders to publish a working project).\"},{\"source_id\":\"scope_536\",\"detail\":\"Eligible placement in Northeast.\"},{\"source_id\":\"delivery_1130\",\"detail\":\"ad_113 ran in scope_536 on 2025-09-22 with spend=$518.4.\"},{\"source_id\":\"outcome-report_2356\",\"detail\":\"Qualifying outcome report for (ad_113, scope_536): status=confirmed, outcomes=114.\"},{\"source_id\":\"secondary-report_1199\",\"detail\":\"post_publish_verification_failure_rate for (ad_113, scope_536) was 11.0% (66/600).\"},{\"source_id\":\"delivery_1131\",\"detail\":\"ad_114 ran in scope_536 on 2025-09-22 with spend=$518.4.\"},{\"source_id\":\"outcome-report_2358\",\"detail\":\"Qualifying outcome report for (ad_114, scope_536): status=confirmed, outcomes=84.\"},{\"source_id\":\"secondary-report_1200\",\"detail\":\"post_publish_verification_failure_rate for (ad_114, scope_536) was 8.0% (40/500).\"}]",
+    "rationale": "The next $145 is allocated to ad_114 in scope_536 because it is the only candidate that satisfies the secondary constraint of a post-publish verification failure rate <= 10.0%. While ad_113 has a lower primary cost per outcome ($4.55 vs $6.17), its failure rate of 11.0% violates the client's limit, making it ineligible for this allocation. ad_114 meets the limit at 8.0% and is therefore the optimal choice under the stated constraints. No unallocated budget remains. What would change the plan: if a new ad variant or a revised version of ad_113 could achieve a failure rate <= 10.0% without a significant increase in cost per outcome, it might be tested or allocated instead."
+  }
+}

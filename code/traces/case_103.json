@@ -1,0 +1,84 @@
+{
+  "case_id": "case_103",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-15",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1115"
+    ],
+    "ineligible_scopes": [
+      "scope_1116"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_647",
+      "ad-limit_644"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_1115"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4618,
+      "output_tokens": 1065,
+      "cost_usd": 0.0,
+      "latency_ms": 3659,
+      "guard_passed": false,
+      "guard_errors": [
+        "evidence_refs must cite case_103 or the campaign brief (campaign_12)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4667,
+      "output_tokens": 1669,
+      "cost_usd": 0.0,
+      "latency_ms": 4187,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_103",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1115\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1115\"},\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1115\"},\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":16.98,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_55\",\"element\":\"cta\",\"proposed_change\":\"Keep ad_55 as the eligible candidate for the Northeast Ramp follow-up. It has max_spend_usd=$108.0 which is under the $130 scope cap, and its CTA 'Request a demo' matches the sign-off requirement. The artwork 'media/ramp/ai-spend-visibility-29895819873336825.jpg' must explicitly use provider and model as dimensions.\",\"reference\":\"ad_55 CTA 'Request a demo'\",\"reason\":\"ad_55 is the only ad that meets the sign-off requirements: CTA is 'Request a demo', max_spend_usd=$108.0, and the artwork file name suggests AI-spend visibility.\",\"source_id\":\"ad_55\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_103\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit qualified_demo_no_show_rate <= 20.0%, cutoff=2026-01-15.\"},{\"source_id\":\"campaign_12\",\"detail\":\"Campaign brief for campaign_12 (Ramp · Get finance teams to attend a Ramp AI-spend demo).\"},{\"source_id\":\"scope_1115\",\"detail\":\"Eligible placement in Northeast ($130 cap).\"},{\"source_id\":\"ad-limit_647\",\"detail\":\"Active ad limit for (ad_54, scope_1115) effective 2026-01-14: max_spend_usd=$130.\"},{\"source_id\":\"ad-limit_644\",\"detail\":\"Active ad limit for (ad_55, scope_1115) effective 2026-01-14: max_spend_usd=$108.\"},{\"source_id\":\"delivery_2008\",\"detail\":\"ad_54 ran in scope_1115 on 2025-07-22 with spend=$315.6.\"},{\"source_id\":\"outcome-report_4219\",\"detail\":\"Qualifying outcome report for (ad_54, scope_1115): status=confirmed, outcomes=24.\"},{\"source_id\":\"secondary-report_2071\",\"detail\":\"qualified_demo_no_show_rate for (ad_54, scope_1115) was 17.74% (11/62).\"},{\"source_id\":\"delivery_2009\",\"detail\":\"ad_55 ran in scope_1115 on 2025-07-22 with spend=$315.6.\"},{\"source_id\":\"outcome-report_4221\",\"detail\":\"Qualifying outcome report for (ad_55, scope_1115): status=confirmed, outcomes=24.\"},{\"source_id\":\"secondary-report_2072\",\"detail\":\"qualified_demo_no_show_rate for (ad_55, scope_1115) was 16.98% (18/106).\"},{\"source_id\":\"ad_55\",\"detail\":\"ad_55 has CTA 'Request a demo', matching the sign-off requirement.\"},{\"source_id\":\"media/ramp/ai-spend-visibility-29895819873336825.jpg\",\"detail\":\"Artwork for ad_55 must explicitly use provider and model as dimensions.\"}]",
+    "rationale": "Allocated $130 to ad_54 in scope_1115 (leaving $0 of $130 unallocated) based on confirmed results by 2026-01-15 that satisfy qualified_demo_no_show_rate <= 20%. ad_55 is eligible for the Northeast Ramp follow-up because its CTA 'Request a demo' matches the sign-off requirement and its max_spend_usd=$108.0 is under the $130 scope cap. The artwork 'media/ramp/ai-spend-visibility-29895819873336825.jpg' must explicitly use provider and model as dimensions for tracing AI spend. What would change the plan: If ad_55's artwork fails to explicitly use provider and model as dimensions, then ad_55 is not eligible and ad_54 (if it also fails the artwork requirement) would not be eligible either, requiring a new creative brief."
+  }
+}

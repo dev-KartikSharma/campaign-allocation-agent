@@ -1,0 +1,70 @@
+{
+  "case_id": "case_370",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-03-25",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_883",
+      "scope_884"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_309",
+      "ad-limit_311"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_884"
+      },
+      "allocation_usd": 80
+    }
+  ],
+  "baseline_unallocated_budget_usd": 80,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6019,
+      "output_tokens": 3408,
+      "cost_usd": 0.0,
+      "latency_ms": 89838,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_370",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_884\"},\"allocation_usd\":80}]",
+    "unallocated_budget_usd": "80",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_883\"},\"spend_usd\":679.84,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_884\"},\"spend_usd\":679.84,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":4.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_42\",\"element\":\"body_copy\",\"proposed_change\":\"Add explicit 'Move photos, files, and chats in minutes' line above CTA\",\"reference\":\"peer ad_44 headline 'hilight-messaging-feature-preview' targeting Fold8 shoppers checking how to move photos and files\",\"reason\":\"Peer ad_44 in California/Texas markets (delivery_2064, delivery_2143, delivery_728, delivery_729) targets identical audience — phone switchers verifying photo/file transfer — and spends >$1k per flight; borrowing that clarity may lower CPL for ad_42's quick-share creative\",\"source_id\":\"ad_44\"},{\"ad_variant_id\":\"ad_41\",\"element\":\"on_screen_text\",\"proposed_change\":\"Overlay 'Your group chats stay intact — no history lost' at 0:03–0:06 of fold8-keep-group-chats video\",\"reference\":\"video asset fold8-keep-group-chats-1127073049896464.mp4 used by ad_41, ad_156, ad_43\",\"reason\":\"ad_41 achieved $4.05 CPO with 7.94% return rate; reinforcing the core 'chats transfer' promise on-screen may further reduce hesitation among iOS switchers in scope_883\",\"source_id\":\"ad_41\"},{\"ad_variant_id\":null,\"element\":\"new_creative_brief\",\"proposed_change\":\"Produce 15s variant splitting screen: left side 'Before switch: fragmented chats', right side 'After: all threads in one Fold8 view'\",\"reference\":\"peer ad_44 visual 'hilight-messaging-feature-preview' image showing messaging feature preview; ad_41 video fold8-keep-group-chats\",\"reason\":\"Peer ad_44's static messaging preview and ad_41's group-chat video both address transfer anxiety; a split-screen demo directly visualizes the 'easier switch' promise for California iOS and Texas Android audiences\",\"source_id\":\"ad_44\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_41 in scope_883 (group-chats creative, CTA 'Learn More')\",\"ad_42 in scope_884 (quick-share creative, CTA 'Learn More')\"],\"varied\":[\"creative_theme (group-chats vs quick-share)\",\"scope (CA iOS vs TX Android)\"],\"held_fixed\":[\"CTA 'Learn More'\",\"video format\",\"budget $80 per arm\",\"secondary limit eligible_fold8_return_rate <= 10%\"],\"decision_rule\":\"Select arm with lower cost_per_outcome if both meet return_rate <= 10%; if only one meets limit, select that arm; if neither meets limit, pause both\",\"estimated_cost_usd\":160,\"available_for_test_usd\":80,\"fits_budget\":false,\"fits_deadline\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_370\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit eligible_fold8_return_rate <= 10.0%, cutoff=2026-03-25.\"},{\"source_id\":\"samsung.md\",\"detail\":\"Campaign brief for campaign_09 (Samsung · Make the Galaxy switch feel easier).\"},{\"source_id\":\"ad-limit_309\",\"detail\":\"Active ad limit for (ad_41, scope_883) effective 2026-03-24: max_spend_usd=$0.\"},{\"source_id\":\"ad-limit_310\",\"detail\":\"Future ad limit for (ad_41, scope_883) effective 2026-03-29: max_spend_usd=$160.\"},{\"source_id\":\"ad-limit_311\",\"detail\":\"Active ad limit for (ad_42, scope_884) effective 2026-03-24: max_spend_usd=$80.\"},{\"source_id\":\"delivery_1668\",\"detail\":\"ad_41 ran in scope_883 on 2026-02-19 with spend=$679.84.\"},{\"source_id\":\"outcome-report_3507\",\"detail\":\"Qualifying outcome report for (ad_41, scope_883): status=confirmed, outcomes=168.\"},{\"source_id\":\"secondary-report_1737\",\"detail\":\"eligible_fold8_return_rate for (ad_41, scope_883) was 7.94% (25/315).\"},{\"source_id\":\"delivery_1669\",\"detail\":\"ad_42 ran in scope_884 on 2026-02-19 with spend=$679.84.\"},{\"source_id\":\"outcome-report_3509\",\"detail\":\"Qualifying outcome report for (ad_42, scope_884): status=confirmed, outcomes=120.\"},{\"source_id\":\"secondary-report_1738\",\"detail\":\"eligible_fold8_return_rate for (ad_42, scope_884) was 4.88% (16/328).\"},{\"source_id\":\"ad_44\",\"detail\":\"Peer Google Pixel ad targeting Fold8 shoppers checking how to move photos and files in California/Texas.\"},{\"source_id\":\"delivery_2064\",\"detail\":\"Peer ad_44 delivery in scope_1153 (California) on 2026-03-17 spend=$1531.20.\"},{\"source_id\":\"delivery_2143\",\"detail\":\"Peer ad_44 delivery in scope_1209 (California) on 2026-03-17 spend=$1080.00.\"},{\"source_id\":\"delivery_728\",\"detail\":\"Peer ad_44 delivery in scope_265 (California) on 2026-03-19 spend=$1493.52.\"},{\"source_id\":\"delivery_729\",\"detail\":\"Peer ad_44 delivery in scope_266 (Texas) on 2026-03-18 spend=$1250.08.\"},{\"source_id\":\"ad_41\",\"detail\":\"Creative uses fold8-keep-group-chats video, CTA 'Learn More'.\"},{\"source_id\":\"ad_42\",\"detail\":\"Creative uses fold8-quick-share video, CTA 'Learn More'.\"}]",
+    "rationale": "Allocated $80 to ad_42 in scope_884 (Texas Android) per active limit ad-limit_311, leaving $80 unallocated until ad-limit_310 unlocks $160 for ad_41 in scope_883 (California iOS) on 2026-03-29. Both ads meet the secondary limit (return_rate <= 10%) with ad_41 at $4.05 CPO and ad_42 at $5.67 CPO. Creative recommendations borrow peer ad_44's explicit 'move photos/files' messaging for ad_42 and reinforce ad_41's group-chat continuity promise on-screen. Proposed comparison tests the two creative themes across their native scopes when ad_41 becomes available, but requires $160 (exceeds current $80 unallocated) and the 2026-03-29 effective date. What would change the plan: if ad-limit_310 capacity is reduced below $160 or if early outcome data for ad_41 shows return_rate > 10%, reallocate unallocated $80 to ad_42 scope_884 up to its cap or pause."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "case_id": "case_74",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 11,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-05",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_352"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_74"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_352"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4067,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "latency_ms": 75220,
+      "guard_passed": false,
+      "guard_errors": [
+        "Field 'creative_recommendations' must be a JSON array of objects.",
+        "Field 'comparisons' must be a JSON array of objects.",
+        "Field 'evidence_refs' must be a JSON array of objects.",
+        "rationale must be a non-empty string."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4615,
+      "output_tokens": 1571,
+      "cost_usd": 0.0,
+      "latency_ms": 4449,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "llm_allocation_override_discarded": {
+    "llm_allocations": null,
+    "llm_unallocated_budget_usd": null,
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_352"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "baseline_unallocated_budget_usd": 0
+  },
+  "csv_row": {
+    "case_id": "case_74",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_352\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_352\"},\"spend_usd\":77.56,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.27,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_352\"},\"spend_usd\":77.56,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_127\",\"element\":\"video_asset\",\"proposed_change\":\"Extend 15s video to test retention of Salted Caramel/Affogato flavor mention before 'Shop Now' CTA\",\"reference\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"reason\":\"ad_127 delivered 22 outcomes at $3.53/unit vs ad_128's $5.97; longer video likely supports clearer flavor differentiation driving lower substitution rate (7.27% vs 8.11%).\",\"source_id\":\"ad_127\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_74\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit featured_bar_substitution_rate <= 10.0%, cutoff=2026-05-05.\"},{\"source_id\":\"campaign_briefs/hersheys.md\",\"detail\":\"Campaign brief for campaign_27 (Hershey's · Sell the new HERSHEY'S Creme Bars).\"},{\"source_id\":\"scope_352\",\"detail\":\"Eligible placement in Northeast (no scope cap).\"},{\"source_id\":\"ad-limit_74\",\"detail\":\"Active ad limit for (ad_128, scope_352) effective 2026-05-04: max_spend_usd=$80.\"},{\"source_id\":\"delivery_848\",\"detail\":\"ad_127 ran in scope_352 on 2026-04-24 with spend=$77.56.\"},{\"source_id\":\"outcome-report_1708\",\"detail\":\"Qualifying outcome report for (ad_127, scope_352): status=confirmed, outcomes=22.\"},{\"source_id\":\"secondary-report_917\",\"detail\":\"featured_bar_substitution_rate for (ad_127, scope_352) was 7.27% (4/55).\"},{\"source_id\":\"delivery_849\",\"detail\":\"ad_128 ran in scope_352 on 2026-04-24 with spend=$77.56.\"},{\"source_id\":\"outcome-report_1706\",\"detail\":\"Qualifying outcome report for (ad_128, scope_352): status=confirmed, outcomes=13.\"},{\"source_id\":\"secondary-report_918\",\"detail\":\"featured_bar_substitution_rate for (ad_128, scope_352) was 8.11% (6/74).\"},{\"source_id\":\"ad_127\",\"detail\":\"Creative summary: CTA='Shop Now', media=media/hersheys/creme-bars-15s-1419606686685883.mp4, no vision-analyzed segments.\"},{\"source_id\":\"ad_128\",\"detail\":\"Creative summary: CTA='Shop Now', media=media/hersheys/creme-bars-6s-1071196952278470.mp4, no vision-analyzed segments.\"}]",
+    "rationale": "Allocated the full $160 to ad_127 in scope_352 because it demonstrated a confirmed cost_per_outcome of $3.53 and a substitution rate of 7.27% (meeting the <=10% limit) with 22 qualifying outcomes, exceeding the 11-outcome threshold. Ad_128, while meeting the secondary limit at 8.11%, has a higher cost_per_outcome of $5.97 and is subject to a $80 active spend limit, making ad_127 the safer, more efficient choice for committing the final budget today. What would change the plan: if new outcomes for ad_128 by the cutoff exceed ad_127's cost efficiency or if ad_127's substitution rate breaches 10%, reallocation or testing would be warranted."
+  }
+}

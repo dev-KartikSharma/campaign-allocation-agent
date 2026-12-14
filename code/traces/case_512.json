@@ -1,0 +1,100 @@
+{
+  "case_id": "case_512",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_980",
+      "scope_981"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_398",
+      "ad-limit_399"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_980"
+      },
+      "allocation_usd": 62
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_981"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 28,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6487,
+      "output_tokens": 2101,
+      "cost_usd": 0.0,
+      "latency_ms": 24044,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='comparison_09_vs_11_twin_cities'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1].varied must be a non-empty list of strings.",
+        "comparisons[1] unknown or post-cutoff comparison_id='ad_11_twin_cities_vs_chicago'.",
+        "comparisons[1] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6625,
+      "output_tokens": 2044,
+      "cost_usd": 0.0,
+      "latency_ms": 30191,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='ad_09_vs_ad_11_twin_cities'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1] unknown or post-cutoff comparison_id='ad_11_twin_cities_vs_chicago'.",
+        "comparisons[1] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_512",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_980\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_981\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "28",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_980\"},\"spend_usd\":1310.68,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":154,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_980\"},\"spend_usd\":1310.68,\"qualifying_outcomes\":238,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":238,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_981\"},\"spend_usd\":1392.58,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":112,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_11\",\"element\":\"visual_elements\",\"proposed_change\":\"Replace rainbow arch arrangement with focused AirPods Max 2 product close-up highlighting premium materials and build quality\",\"reason\":\"ad_11 achieved highest confirmed outcomes (238) in Twin Cities; visual refinement could improve conversion by emphasizing product premium attributes over color display\",\"source_id\":\"outcome-report_3802\"},{\"ad_variant_id\":\"ad_11\",\"element\":\"on_screen_text\",\"proposed_change\":\"Add 'Gift-ready packaging' or 'Free engraving' overlay text to emphasize holiday gifting appeal\",\"reason\":\"Peer ad_10 (Garmin) used 'Save $250' text for urgency; ad_11's current 'AirPods Max 2' lacks gifting-specific messaging despite strong performance\",\"source_id\":\"ad_10\"},{\"ad_variant_id\":\"ad_09\",\"element\":\"on_screen_text\",\"proposed_change\":\"Replace 'New' and 'The most accurate heart rate sensing' with 'Perfect gift for fitness lovers' to align with holiday gifting theme\",\"reason\":\"ad_09 underperformed (154 outcomes vs 238 for ad_11); messaging shift from technical specs to gifting benefit could improve performance\",\"source_id\":\"outcome-report_3800\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_512\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff=2026-12-17.\"},{\"source_id\":\"target.md\",\"detail\":\"Campaign brief for campaign_02 (Target · Sell more Apple gifts).\"},{\"source_id\":\"scope_980\",\"detail\":\"Eligible placement in Twin Cities ($62 cap).\"},{\"source_id\":\"scope_981\",\"detail\":\"Eligible placement in Chicago ($35 cap).\"},{\"source_id\":\"ad-limit_398\",\"detail\":\"Active ad limit for (ad_09, scope_980) effective 2026-12-16: max_spend_usd=$62.\"},{\"source_id\":\"ad-limit_399\",\"detail\":\"Active ad limit for (ad_11, scope_980) effective 2026-12-16: max_spend_usd=$62.\"},{\"source_id\":\"delivery_1809\",\"detail\":\"ad_09 ran in scope_980 on 2026-12-05 with spend=$1310.68.\"},{\"source_id\":\"outcome-report_3800\",\"detail\":\"Qualifying outcome report for (ad_09, scope_980): status=confirmed, outcomes=154.\"},{\"source_id\":\"secondary-report_1878\",\"detail\":\"late_gift_fulfillment_rate for (ad_09, scope_980) was 2.41% (18/747).\"},{\"source_id\":\"delivery_1810\",\"detail\":\"ad_11 ran in scope_980 on 2026-12-05 with spend=$1310.68.\"},{\"source_id\":\"outcome-report_3802\",\"detail\":\"Qualifying outcome report for (ad_11, scope_980): status=confirmed, outcomes=238.\"},{\"source_id\":\"secondary-report_1879\",\"detail\":\"late_gift_fulfillment_rate for (ad_11, scope_980) was 3.7% (32/864).\"},{\"source_id\":\"delivery_1811\",\"detail\":\"ad_11 ran in scope_981 on 2026-12-05 with spend=$1392.58.\"},{\"source_id\":\"outcome-report_3804\",\"detail\":\"Qualifying outcome report for (ad_11, scope_981): status=confirmed, outcomes=112.\"},{\"source_id\":\"secondary-report_1880\",\"detail\":\"late_gift_fulfillment_rate for (ad_11, scope_981) was 3.45% (28/812).\"}]",
+    "rationale": "Allocated $62 to ad_11 in scope_980 and $35 to ad_11 in scope_981 (leaving $28 of $125 unallocated) based on confirmed results by 2026-12-17 that satisfy late_gift_fulfillment_rate <= 6%. ad_11 delivered 238 outcomes in Twin Cities (54% higher than ad_09's 154) and 112 in Chicago, demonstrating consistent strong performance. What would change the plan: if post-cutoff data shows ad_11's secondary metric exceeds 6% in either market, reallocation to ad_09 would be required."
+  }
+}

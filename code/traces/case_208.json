@@ -1,0 +1,69 @@
+{
+  "case_id": "case_208",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-03-14",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_766",
+      "scope_767"
+    ],
+    "ineligible_scopes": [
+      "scope_768"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_766"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5684,
+      "output_tokens": 1404,
+      "cost_usd": 0.0,
+      "latency_ms": 3809,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_208",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_766\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_766\"},\"spend_usd\":737.16,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":5.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_766\"},\"spend_usd\":737.16,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_767\"},\"spend_usd\":737.16,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_767\"},\"spend_usd\":737.16,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_208\",\"detail\":\"Objective=cost_per_outcome, budget=$145, secondary limit number_transfer_failure_rate <= 10.0%, cutoff=2026-03-14.\"},{\"source_id\":\"att.md\",\"detail\":\"Campaign brief for campaign_06 (AT&T · Switch the whole household).\"},{\"source_id\":\"scope_766\",\"detail\":\"Eligible placement in Dallas–Fort Worth ($145 cap).\"},{\"source_id\":\"scope_767\",\"detail\":\"Eligible placement in Dallas–Fort Worth ($0 cap).\"},{\"source_id\":\"delivery_1484\",\"detail\":\"ad_28 ran in scope_766 on 2025-10-04 with spend=$737.16.\"},{\"source_id\":\"outcome-report_3123\",\"detail\":\"Qualifying outcome report for (ad_28, scope_766): status=confirmed, outcomes=132.\"},{\"source_id\":\"secondary-report_1553\",\"detail\":\"number_transfer_failure_rate for (ad_28, scope_766) was 5.71% (10/175).\"},{\"source_id\":\"delivery_1485\",\"detail\":\"ad_29 ran in scope_766 on 2025-10-04 with spend=$737.16.\"},{\"source_id\":\"outcome-report_3125\",\"detail\":\"Qualifying outcome report for (ad_29, scope_766): status=confirmed, outcomes=84.\"},{\"source_id\":\"secondary-report_1554\",\"detail\":\"number_transfer_failure_rate for (ad_29, scope_766) was 7.25% (25/345).\"},{\"source_id\":\"delivery_1486\",\"detail\":\"ad_28 ran in scope_767 on 2025-10-04 with spend=$737.16.\"},{\"source_id\":\"outcome-report_3127\",\"detail\":\"Qualifying outcome report for (ad_28, scope_767): status=confirmed, outcomes=78.\"},{\"source_id\":\"secondary-report_1555\",\"detail\":\"number_transfer_failure_rate for (ad_28, scope_767) was 6.67% (9/135).\"},{\"source_id\":\"delivery_1487\",\"detail\":\"ad_29 ran in scope_767 on 2025-10-04 with spend=$737.16.\"},{\"source_id\":\"outcome-report_3129\",\"detail\":\"Qualifying outcome report for (ad_29, scope_767): status=confirmed, outcomes=156.\"},{\"source_id\":\"secondary-report_1556\",\"detail\":\"number_transfer_failure_rate for (ad_29, scope_767) was 7.47% (39/522).\"}]",
+    "rationale": "Allocated $145 to ad_28 in scope_766 (leaving $0 of $145 unallocated) based on confirmed results by 2026-03-14 that satisfy number_transfer_failure_rate <= 10%."
+  }
+}

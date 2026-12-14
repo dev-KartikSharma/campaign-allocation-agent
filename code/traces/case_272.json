@@ -1,0 +1,68 @@
+{
+  "case_id": "case_272",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-18",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_463"
+    ],
+    "ineligible_scopes": [
+      "scope_464"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_463"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5963,
+      "output_tokens": 1844,
+      "cost_usd": 0.0,
+      "latency_ms": 4772,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_272",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_463\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_463\"},\"spend_usd\":1718.73,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":143,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_463\"},\"spend_usd\":1718.73,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":195,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_11\",\"element\":\"visual_elements\",\"proposed_change\":\"Maintain the nested rainbow arrangement of pastel colored AirPods Max as seen in media/target/airpods-max-sound-waves-3648227128660176.jpg to drive high conversion volume.\",\"reference\":\"media/target/airpods-max-sound-waves-3648227128660176.jpg\",\"reason\":\"ad_11 yielded 195 confirmed outcomes compared to 143 for ad_09 while maintaining late gift fulfillment at 4.17% (below the 6.0% ceiling).\",\"source_id\":\"delivery_1020\"},{\"ad_variant_id\":\"ad_09\",\"element\":\"on_screen_text\",\"proposed_change\":\"Incorporate explicit promotional savings tags or urgency triggers inspired by peer ad_10 (\\\"Save $250\\\" text over yellow holiday ornament background in media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg) to bridge intent and final checkout confirmation.\",\"reference\":\"media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg\",\"reason\":\"Discrepancies between initial checkout starts and final settled fulfillment often stem from hesitation around final price or local pickup windows; visible savings cues clarify terms before cart initiation.\",\"source_id\":\"delivery_2024\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_11\",\"ad_09\"],\"varied\":[\"visual_elements: nested pastel AirPods Max rainbow arrangement vs Apple Watch Series 12 heart rate interface\"],\"held_fixed\":[\"scope_463\",\"platform: Instagram\",\"channel: instagram_feed\",\"budget: $125\"],\"decision_rule\":\"Allocate the next budget increment to the creative variant generating higher net fulfilled units of featured Apple products while keeping late_gift_fulfillment_rate <= 6.0%.\",\"estimated_cost_usd\":125.0,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_272\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff=2026-12-18.\"},{\"source_id\":\"target.md\",\"detail\":\"Campaign brief for campaign_02 (Target · Sell more Apple gifts).\"},{\"source_id\":\"scope_463\",\"detail\":\"Eligible placement in Twin Cities ($125 cap).\"},{\"source_id\":\"delivery_1019\",\"detail\":\"ad_09 ran in scope_463 on 2026-12-04 with spend=$1718.73.\"},{\"source_id\":\"outcome-report_2105\",\"detail\":\"Qualifying outcome report for (ad_09, scope_463): status=confirmed, outcomes=143.\"},{\"source_id\":\"secondary-report_1088\",\"detail\":\"late_gift_fulfillment_rate for (ad_09, scope_463) was 3.85% (24/624).\"},{\"source_id\":\"delivery_1020\",\"detail\":\"ad_11 ran in scope_463 on 2026-12-04 with spend=$1718.73.\"},{\"source_id\":\"outcome-report_2104\",\"detail\":\"Qualifying outcome report for (ad_11, scope_463): status=confirmed, outcomes=195.\"},{\"source_id\":\"secondary-report_1089\",\"detail\":\"late_gift_fulfillment_rate for (ad_11, scope_463) was 4.17% (39/936).\"},{\"source_id\":\"delivery_2024\",\"detail\":\"Peer delivery for ad_10 in Twin Cities showcasing promotional formatting.\"}]",
+    "rationale": "Discrepancies between checkout starts, gross orders, and final confirmed results are driven by cancellations, returns, and fulfillment cutoff constraints settled post-reporting window. Based on confirmed performance in scope_463, ad_11 delivered 195 net fulfilled units compared to 143 for ad_09 while safely meeting the late gift fulfillment ceiling of 4.17% versus the 6.0% limit. Consequently, the entire $125 budget is allocated to ad_11. What would change the plan: If subsequent order reconciliations show an increase in late gift fulfillment rates above 6.0% for ad_11, allocation would shift back to ad_09."
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "case_id": "case_632",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-25",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_194"
+    ],
+    "ineligible_scopes": [
+      "scope_195"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_632"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_168",
+      "scope": {
+        "scope_id": "scope_194"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6522,
+      "output_tokens": 1900,
+      "cost_usd": 0.0,
+      "latency_ms": 26869,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0].held_fixed must be a non-empty list of strings.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1].varied must be a non-empty list of strings.",
+        "comparisons[1].held_fixed must be a non-empty list of strings.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7020,
+      "output_tokens": 1715,
+      "cost_usd": 0.0,
+      "latency_ms": 32182,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_632",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":17.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_168\",\"element\":\"opening headline\",\"reference\":\"ad_168 copy/CTA (Learn More)\",\"proposed_change\":\"Retain ad_168's winning opening line 'Ask a participating dealer to book a Kangoo E-Tech electric test drive.' and apply it to future creatives targeting small fleet buyers in scope_194.\",\"reason\":\"ad_168's opening line drove 104 confirmed outcomes at $4.44 CPO, outperforming ad_75's 48 outcomes at $9.61 CPO.\",\"source_id\":\"ad_168\"},{\"ad_variant_id\":null,\"element\":\"opening headline\",\"reference\":\"ad_168 copy: 'Ask a participating dealer to book a Kangoo E-Tech electric test drive.'\",\"proposed_change\":\"Test this opening line on ad_80 (Book Now CTA) to validate transferability across CTA variants.\",\"reason\":\"The opening line is credited with the improvement in attended eligible Kangoo E-Tech test drives.\",\"source_id\":\"ab-test_632\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_632\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"This is the Renault control in Greater London. The caption opens with “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy.\"],\"held_fixed\":[\"Both arms shared audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"and total arm spend. The Renault control ran on Instagram feed in Greater London on 2025-08-01.\"],\"finding\":\"arm_01 (ad_75, spend=$461.32, outcomes=48): cost_per_outcome=9.61 USD; dealer_no_show_rate=16.67% (63/378, passed <= 18%). arm_02 (ad_168, spend=$461.32, outcomes=104): cost_per_outcome=4.44 USD; dealer_no_show_rate=17.14% (72/420, passed <= 18%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_168\",\"ad_80\"],\"varied\":[\"Opening caption line: ad_168='Ask a participating dealer to book a Kangoo E-Tech electric test drive.' vs ad_80='Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book…'\"],\"held_fixed\":[\"Media asset: kangoo-electric-test-drive-958576530566999.jpg\",\"CTA: Book Now\",\"Audience: Small fleet buyers planning a van replacement\",\"Platform: Instagram feed\",\"Placement: mobile iOS\"],\"decision_rule\":\"Select arm with lower cost_per_outcome and dealer_no_show_rate <= 18%\",\"estimated_cost_usd\":155,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_632\",\"detail\":\"Objective=cost_per_outcome, budget=$155, secondary limit dealer_no_show_rate <= 18.0%, cutoff=2026-04-25.\"},{\"source_id\":\"renault.md\",\"detail\":\"Campaign brief for campaign_17 (Renault · Get small fleets to a Kangoo test drive).\"},{\"source_id\":\"scope_194\",\"detail\":\"Eligible placement in Greater London ($155 cap).\"},{\"source_id\":\"ab-test_632\",\"detail\":\"Completed A/B comparison reported on 2025-08-10 with 2 arms.\"},{\"source_id\":\"delivery_626\",\"detail\":\"ad_168 ran in scope_194 on 2025-08-01 with spend=$461.32.\"},{\"source_id\":\"outcome-report_1308\",\"detail\":\"Qualifying outcome report for (ad_168, scope_194): status=confirmed, outcomes=104.\"},{\"source_id\":\"secondary-report_719\",\"detail\":\"dealer_no_show_rate for (ad_168, scope_194) was 17.14% (72/420).\"},{\"source_id\":\"delivery_625\",\"detail\":\"ad_75 ran in scope_194 on 2025-08-01 with spend=$461.32.\"},{\"source_id\":\"outcome-report_1306\",\"detail\":\"Qualifying outcome report for (ad_75, scope_194): status=confirmed, outcomes=48.\"},{\"source_id\":\"secondary-report_718\",\"detail\":\"dealer_no_show_rate for (ad_75, scope_194) was 16.67% (63/378).\"},{\"source_id\":\"ad_168\",\"detail\":\"ad_168 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $155 to ad_168 in scope_194 (leaving $0 of $155 unallocated) based on confirmed results by 2026-04-25 that satisfy dealer_no_show_rate <= 18%. The A/B test at ab-test_632 identified the opening line 'Ask a participating dealer to book a Kangoo E-Tech electric test drive.' as the key differentiator, driving 104 outcomes at $4.44 CPO versus 48 outcomes at $9.61 CPO. What would change the plan: if future testing with ad_80 (Book Now CTA) shows comparable or better performance, the opening line should be retained across CTA variants."
+  }
+}

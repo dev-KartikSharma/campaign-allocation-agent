@@ -1,0 +1,68 @@
+{
+  "case_id": "case_238",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 9,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-14",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_444"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_95"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_444"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3857,
+      "output_tokens": 1370,
+      "cost_usd": 0.0,
+      "latency_ms": 77309,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_238",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_444\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_444\"},\"spend_usd\":120.13,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_444\"},\"spend_usd\":120.13,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.95,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_97\",\"element\":\"creative\",\"proposed_change\":\"Maintain current creative 'Install Now' CTA with 'app-early-access' visual to sustain confirmed cost-per-outcome of $6.01 and uninstall rate of 7.25%.\",\"reference\":\"media/puma/app-early-access-1829335934289583.jpg\",\"reason\":\"ad_97 is the superior variant with 20 confirmed outcomes vs 11 for ad_98, and meets the secondary limit of <=10.0% uninstalls.\",\"source_id\":\"outcome-report_2035\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_97 with 'Install Now' CTA and 'app-early-access' image\",\"ad_98 with 'Install Now' CTA and 'app-exclusive-drops' image\"],\"varied\":[\"visual_element\"],\"held_fixed\":[\"cta\",\"scope_444\"],\"decision_rule\":\"Allocate full budget to the arm with lower confirmed cost_per_outcome that meets the 10% uninstall limit and >=9 outcomes.\",\"estimated_cost_usd\":130,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_238\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit <=10% uninstalls, as_of 2026-10-14.\"},{\"source_id\":\"puma.md\",\"detail\":\"Campaign_21 brief for PUMA first app order conversion.\"},{\"source_id\":\"outcome-report_2035\",\"detail\":\"ad_97 confirmed 20 outcomes with $120.13 spend.\"},{\"source_id\":\"outcome-report_2033\",\"detail\":\"ad_98 confirmed 11 outcomes with $120.13 spend.\"},{\"source_id\":\"secondary-report_1058\",\"detail\":\"ad_97 7-day uninstall rate 7.25% (5/69).\"},{\"source_id\":\"secondary-report_1059\",\"detail\":\"ad_98 7-day uninstall rate 7.95% (7/88).\"},{\"source_id\":\"ad-limit_95\",\"detail\":\"Active limit caps ad_98 spend at $65 in scope_444, but ad_97 has no such cap, justifying full allocation.\"}]",
+    "rationale": "The plan commits the full $130 to ad_97 because it meets the 9-outcome threshold with 20 confirmed outcomes, achieving a lower cost-per-outcome ($6.01 vs $10.92) and better uninstall rate (7.25% vs 7.95%) compared to ad_98. ad_98 is constrained by an active ad limit capping spend at $65, further supporting the allocation to ad_97. What would change the plan: if ad_98's cost-per-outcome improved to below $6.01 or its uninstall rate dropped below 7.25% in new data, the allocation would be reconsidered for a split test."
+  }
+}

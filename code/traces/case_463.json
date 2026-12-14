@@ -1,0 +1,95 @@
+{
+  "case_id": "case_463",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-24",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_940",
+      "scope_941"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_358",
+      "ad-limit_359"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_940"
+      },
+      "allocation_usd": 62
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_941"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 28,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5946,
+      "output_tokens": 1964,
+      "cost_usd": 0.0,
+      "latency_ms": 26649,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='ad_92_vs_ad_93_scope_940'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6032,
+      "output_tokens": 1813,
+      "cost_usd": 0.0,
+      "latency_ms": 22430,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='ad_92_vs_ad_93_scope_940'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_463",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_940\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_941\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "28",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_940\"},\"spend_usd\":662.3,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_940\"},\"spend_usd\":662.3,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_941\"},\"spend_usd\":703.7,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_92\",\"element\":\"cta\",\"proposed_change\":\"Maintain 'Shop Now' CTA\",\"reason\":\"ad_92 achieved lowest cost per outcome ($3.31) in scope_940 with 200 qualifying outcomes\",\"source_id\":\"outcome-report_3684\"},{\"ad_variant_id\":\"ad_93\",\"element\":\"cta\",\"proposed_change\":\"Change CTA from 'See available sizes' to 'Shop Now' to match ad_92's successful creative\",\"reason\":\"ad_93's 'See available sizes' CTA underperformed in scope_940 ($4.73 CPO) compared to ad_92's 'Shop Now'\",\"source_id\":\"outcome-report_3686\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_463\",\"detail\":\"Objective=cost_per_outcome, budget=$125, secondary limit eligible_air_monarch_iv_return_rate <= 10.0%, cutoff=2026-09-24.\"},{\"source_id\":\"nike.md\",\"detail\":\"Campaign brief for campaign_20 (Nike · Sell the Air Monarch IV on and off the field).\"},{\"source_id\":\"scope_940\",\"detail\":\"Eligible placement in California ($62 cap).\"},{\"source_id\":\"scope_941\",\"detail\":\"Eligible placement in New York ($35 cap).\"},{\"source_id\":\"ad-limit_358\",\"detail\":\"Active ad limit for (ad_92, scope_940) effective 2026-09-23: max_spend_usd=$62.\"},{\"source_id\":\"ad-limit_359\",\"detail\":\"Active ad limit for (ad_93, scope_940) effective 2026-09-23: max_spend_usd=$62.\"},{\"source_id\":\"delivery_1753\",\"detail\":\"ad_92 ran in scope_940 on 2025-12-16 with spend=$662.3.\"},{\"source_id\":\"outcome-report_3684\",\"detail\":\"Qualifying outcome report for (ad_92, scope_940): status=confirmed, outcomes=200.\"},{\"source_id\":\"secondary-report_1822\",\"detail\":\"eligible_air_monarch_iv_return_rate for (ad_92, scope_940) was 6.67% (16/240).\"},{\"source_id\":\"delivery_1754\",\"detail\":\"ad_93 ran in scope_940 on 2025-12-16 with spend=$662.3.\"},{\"source_id\":\"outcome-report_3686\",\"detail\":\"Qualifying outcome report for (ad_93, scope_940): status=confirmed, outcomes=140.\"},{\"source_id\":\"secondary-report_1823\",\"detail\":\"eligible_air_monarch_iv_return_rate for (ad_93, scope_940) was 7.5% (33/440).\"},{\"source_id\":\"delivery_1755\",\"detail\":\"ad_93 ran in scope_941 on 2025-12-16 with spend=$703.7.\"},{\"source_id\":\"outcome-report_3688\",\"detail\":\"Qualifying outcome report for (ad_93, scope_941): status=confirmed, outcomes=110.\"},{\"source_id\":\"secondary-report_1824\",\"detail\":\"eligible_air_monarch_iv_return_rate for (ad_93, scope_941) was 4.76% (9/189).\"}]",
+    "rationale": "Allocated $62 to ad_92 in scope_940 and $35 to ad_93 in scope_941 (leaving $28 of $125 unallocated) based on confirmed results by 2026-09-24. ad_92 achieved the lowest cost per outcome ($3.31) with 200 qualifying outcomes in California, while ad_93's New York performance ($6.40 CPO) was higher but still within secondary return rate limits. What would change the plan: If ad_93's CTA is changed to 'Shop Now' and performs comparably to ad_92 in future tests, additional budget could be reallocated."
+  }
+}

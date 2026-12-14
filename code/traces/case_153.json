@@ -1,0 +1,76 @@
+{
+  "case_id": "case_153",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": 24.0,
+    "one_time_fee_usd": 12.0,
+    "estimated_test_cost_usd": 60.0,
+    "start_date": "2026-01-13",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_309",
+      "scope_310"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_43"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_309"
+      },
+      "allocation_usd": 80
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_310"
+      },
+      "allocation_usd": 73
+    }
+  ],
+  "baseline_unallocated_budget_usd": 43,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5055,
+      "output_tokens": 1877,
+      "cost_usd": 0.0,
+      "latency_ms": 5760,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_153",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_309\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_310\"},\"allocation_usd\":73}]",
+    "unallocated_budget_usd": "43",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_309\"},\"spend_usd\":102.0,\"qualifying_outcomes\":25,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_309\"},\"spend_usd\":102.0,\"qualifying_outcomes\":32,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":23.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_310\"},\"spend_usd\":102.0,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_54\",\"element\":\"Cost-ownership value proposition\",\"reference\":\"Media visual 'ai-cost-ownership' + CTA 'Learn More'\",\"proposed_change\":\"Replace the generic 'Learn More' CTA with 'See Your AI Cost Owner' and add on-screen text: 'See who owns your AI costs. See what you pay.' to make the concrete cost-ownership example the primary hook.\",\"reason\":\"ad_54 has the best confirmed cost-per-outcome ($4.08) in the Northeast and meets the secondary limit. Making the specific 'who owns the cost' example clearer in the copy and CTA directly addresses the client's goal to make the offer clearer to finance teams.\",\"source_id\":\"ad_54\"},{\"ad_variant_id\":\"ad_54\",\"element\":\"Visual emphasis\",\"reference\":\"Visual 'ai-cost-ownership-2699190287187759.jpg'\",\"proposed_change\":\"Ensure the visual clearly depicts a dashboard or UI element showing a 'Cost Owner' field next to a line item to concretize the 'ownership' concept.\",\"reason\":\"The current media description notes vision_analyzed=false, so explicit visual instructions are needed to guarantee the 'concrete cost-ownership example' is visible and not just abstract.\",\"source_id\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_54 Control: CTA 'Learn More' with current 'ai-cost-ownership' visual\",\"ad_54 Variant: CTA 'See Your AI Cost Owner' with on-screen text 'See who owns your AI costs'\"],\"varied\":[\"CTA copy\",\"On-screen text/Value proposition specificity\"],\"held_fixed\":[\"Northeast audience (scope_309)\",\"Ad creative visual base (ai-cost-ownership)\",\"Offer (Token Spend Management demo)\"],\"decision_rule\":\"Switch to the Variant if it achieves a lower cost_per_outcome than the $4.08 baseline AND maintains qualified_demo_no_show_rate <= 20.0%.\",\"estimated_cost_usd\":60,\"available_for_test_usd\":43,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_153\",\"detail\":\"Client question asks to test a concrete cost-ownership example and assess a separate Northeast test slot using the budget balance.\"},{\"source_id\":\"ad_54\",\"detail\":\"Control arm identified. Uses 'ai-cost-ownership' visual and 'Learn More' CTA. Best confirmed cost_per_outcome ($4.08) in Northeast.\"},{\"source_id\":\"secondary-report_852\",\"detail\":\"ad_54 in scope_309 has a 17.31% no-show rate, which is within the 20% limit.\"},{\"source_id\":\"outcome-report_1565\",\"detail\":\"ad_54 in scope_309 generated 25 qualifying outcomes.\"},{\"source_id\":\"scope_309\",\"detail\":\"Northeast scope has a max spend cap of $98.00.\"},{\"source_id\":\"scope_310\",\"detail\":\"West Coast scope has a max spend cap of $73.00.\"},{\"source_id\":\"ad-limit_43\",\"detail\":\"Ad limit for ad_54 in scope_309 is $80.00, which is under the scope cap.\"},{\"source_id\":\"ramp.md\",\"detail\":\"Campaign objective is cost_per_outcome with a secondary limit on no-show rate.\"}]",
+    "rationale": "The plan allocates $80 to ad_54 in the Northeast and $73 to ad_55 on the West Coast, respecting the active ad limit of $80 and scope caps. This leaves $43 unallocated. The proposed A/B test in the Northeast to validate a clearer cost-ownership value proposition requires $60 ($24 x 2 arms + $12 setup), which exceeds the available $43, so it does not fit the budget. The test deadline of four days is feasible. What would change the plan: If the budget balance was >= $60, the test slot would be activated to validate the clearer 'Cost Owner' CTA before scaling."
+  }
+}

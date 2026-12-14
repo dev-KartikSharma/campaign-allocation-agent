@@ -1,0 +1,69 @@
+{
+  "case_id": "case_36",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {
+      "ad_09": 22.0,
+      "ad_11": 25.0
+    },
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1379"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_1379"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5640,
+      "output_tokens": 1477,
+      "cost_usd": 0.0,
+      "latency_ms": 7105,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_36",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"},\"spend_usd\":1340.64,\"qualifying_outcomes\":280,\"primary\":{\"name\":\"net_value\",\"value\":4819.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1379\"},\"spend_usd\":1340.64,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"net_value\",\"value\":4259.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"on_screen_text\",\"proposed_change\":\"Maintain the current hero text 'The most accurate heart rate sensing in a wearable.' as the primary value prop for the additional block, given its superior net contribution.\",\"reference\":\"'The most accurate heart rate sensing in a wearable.' (on_screen_text)\",\"reason\":\"ad_09 has a confirmed net value of $4819.36, which is higher than ad_11 ($4259.36). The $22/unit contribution for ad_09 combined with 280 qualifying outcomes outperforms ad_11's $25/unit combined with 224 outcomes. Maintaining the creative that drives the highest volume of qualifying units maximizes total contribution while staying within the service limit.\",\"source_id\":\"case_36\"},{\"ad_variant_id\":\"ad_11\",\"element\":\"visual_elements\",\"proposed_change\":\"Do not allocate budget to the 'AirPods Max 2' rainbow arch visual for this $125 block.\",\"reference\":\"'AirPods Max 2' (on_screen_text), 'Nested rainbow arrangement of headphones' (visual_elements)\",\"reason\":\"ad_11 yields a lower total net value ($4259.36) than ad_09 ($4819.36). Although the per-unit contribution is higher ($25 vs $22), the volume of qualifying outcomes (224) is insufficient to offset the per-unit difference compared to ad_09's 280 outcomes.\",\"source_id\":\"case_36\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_36\",\"detail\":\"Objective=net_value, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff=2026-12-16. Signed contributions: ad_09=$22, ad_11=$25.\"},{\"source_id\":\"outcome-report_4980\",\"detail\":\"ad_09 in scope_1379 confirmed 280 qualifying outcomes.\"},{\"source_id\":\"outcome-report_4982\",\"detail\":\"ad_11 in scope_1379 confirmed 224 qualifying outcomes.\"},{\"source_id\":\"secondary-report_2383\",\"detail\":\"ad_09 late_gift_fulfillment_rate is 3.61% (42/1162), which meets the <= 6.0% limit.\"},{\"source_id\":\"secondary-report_2384\",\"detail\":\"ad_11 late_gift_fulfillment_rate is 3.85% (28/728), which meets the <= 6.0% limit.\"},{\"source_id\":\"ad_09\",\"detail\":\"Creative summary for ad_09 (Apple Watch Series 12) confirms visual focus on heart rate sensing.\"},{\"source_id\":\"ad_11\",\"detail\":\"Creative summary for ad_11 (AirPods Max 2) confirms visual focus on pastel color options.\"}]",
+    "rationale": "The plan allocates the full $125 budget to ad_09 because it generates a higher total net value ($4819.36) compared to ad_11 ($4259.36) within scope_1379. Although ad_11 has a higher per-unit contribution ($25 vs $22), ad_09's superior volume of qualifying outcomes (280 vs 224) results in a greater overall contribution. Both variants meet the secondary service limit of <= 6.0% late gift fulfillment. What would change the plan: If the secondary limit for late gift fulfillment were tightened to below 3.61% or if the contribution rate for ad_11 increased such that its total net value surpassed ad_09's, the allocation would shift to ad_11."
+  }
+}

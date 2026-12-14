@@ -1,0 +1,88 @@
+{
+  "case_id": "case_460",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_935",
+      "scope_936"
+    ],
+    "ineligible_scopes": [
+      "scope_937"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_935"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5020,
+      "output_tokens": 2140,
+      "cost_usd": 0.0,
+      "latency_ms": 22447,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='cmp_123_vs_124_scope935'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1].varied must be a non-empty list of strings.",
+        "comparisons[1] unknown or post-cutoff comparison_id='cmp_123_vs_124_scope936'.",
+        "comparisons[1] analyzed comparison missing finding.",
+        "comparisons[2].varied must be a non-empty list of strings."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5180,
+      "output_tokens": 1566,
+      "cost_usd": 0.0,
+      "latency_ms": 18489,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_460",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_935\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_935\"},\"spend_usd\":1253.98,\"qualifying_outcomes\":286,\"primary\":{\"name\":\"net_value\",\"value\":10758.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_935\"},\"spend_usd\":1253.98,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"net_value\",\"value\":6390.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_936\"},\"spend_usd\":1253.98,\"qualifying_outcomes\":169,\"primary\":{\"name\":\"net_value\",\"value\":5844.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_936\"},\"spend_usd\":1253.98,\"qualifying_outcomes\":338,\"primary\":{\"name\":\"net_value\",\"value\":12942.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_460\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-20.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 (Bose · Sell the Bose Coastal Collection before it sells out).\"},{\"source_id\":\"scope_935\",\"detail\":\"Eligible placement in New York ($155 cap).\"},{\"source_id\":\"scope_936\",\"detail\":\"Eligible placement in New York ($0 cap).\"},{\"source_id\":\"delivery_1745\",\"detail\":\"ad_123 ran in scope_935 on 2026-06-03 with spend=$1253.98.\"},{\"source_id\":\"outcome-report_3668\",\"detail\":\"Qualifying outcome report for (ad_123, scope_935): status=confirmed, outcomes=286.\"},{\"source_id\":\"secondary-report_1814\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_935) was 5.77% (63/1092).\"},{\"source_id\":\"delivery_1746\",\"detail\":\"ad_124 ran in scope_935 on 2026-06-03 with spend=$1253.98.\"},{\"source_id\":\"outcome-report_3670\",\"detail\":\"Qualifying outcome report for (ad_124, scope_935): status=confirmed, outcomes=182.\"},{\"source_id\":\"secondary-report_1815\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_935) was 4.41% (36/816).\"},{\"source_id\":\"delivery_1747\",\"detail\":\"ad_123 ran in scope_936 on 2026-06-03 with spend=$1253.98.\"},{\"source_id\":\"outcome-report_3672\",\"detail\":\"Qualifying outcome report for (ad_123, scope_936): status=confirmed, outcomes=169.\"},{\"source_id\":\"secondary-report_1816\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_936) was 5.76% (48/834).\"},{\"source_id\":\"delivery_1748\",\"detail\":\"ad_124 ran in scope_936 on 2026-06-03 with spend=$1253.98.\"},{\"source_id\":\"outcome-report_3674\",\"detail\":\"Qualifying outcome report for (ad_124, scope_936): status=confirmed, outcomes=338.\"},{\"source_id\":\"secondary-report_1817\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_936) was 5.0% (24/480).\"}]",
+    "rationale": "Allocated $155 to ad_123 in scope_935 (leaving $0 of $155 unallocated) based on confirmed results by 2026-06-20 that satisfy coastal_collection_return_rate <= 8%. The next spend should target ad_124 in scope_936, which delivered $12,942 net value from 338 paid orders with a 5.0% return rate, yielding $38.29 net contribution per order—higher efficiency than ad_123's $37.63 per order. What would change the plan: if ad_124's return rate exceeds 8% or net contribution per order falls below ad_123's threshold."
+  }
+}

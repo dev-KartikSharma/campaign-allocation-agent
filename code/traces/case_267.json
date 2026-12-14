@@ -1,0 +1,82 @@
+{
+  "case_id": "case_267",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-21",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-08-21",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1194"
+    ],
+    "ineligible_scopes": [
+      "scope_1195"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1194"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4030,
+      "output_tokens": 1388,
+      "cost_usd": 0.0,
+      "latency_ms": 4983,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id=None.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4280,
+      "output_tokens": 1361,
+      "cost_usd": 0.0,
+      "latency_ms": 3559,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_267",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1194\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1194\"},\"spend_usd\":174.39,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1194\"},\"spend_usd\":174.39,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_46\",\"element\":\"CTA and Sizing Guide Messaging\",\"proposed_change\":\"Fund ad_46 which features the 'Learn more' CTA and media path media/nvidia/ai-factory-build-1713723466935127.jpg, while ensuring the required cost and capacity sizing guide message is prominently displayed.\",\"reference\":\"media/nvidia/ai-factory-build-1713723466935127.jpg\",\"reason\":\"ad_46 meets the secondary failed guide delivery rate limit (5.0% <= 8.0%) and placement requirements under scope_1194.\",\"source_id\":\"ad_46\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_267\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff=2026-08-21.\"},{\"source_id\":\"nvidia.md\",\"detail\":\"Campaign brief for campaign_10 (NVIDIA · Get infrastructure teams to download the AI factory guide).\"},{\"source_id\":\"scope_1194\",\"detail\":\"Eligible placement in Northeast ($120 cap).\"},{\"source_id\":\"delivery_2119\",\"detail\":\"ad_46 ran in scope_1194 on 2026-03-25 with spend=$174.39.\"},{\"source_id\":\"outcome-report_4451\",\"detail\":\"Qualifying outcome report for (ad_46, scope_1194): status=confirmed, outcomes=45.\"},{\"source_id\":\"secondary-report_2167\",\"detail\":\"failed_guide_delivery_rate for (ad_46, scope_1194) was 5.0% (9/180).\"},{\"source_id\":\"delivery_2120\",\"detail\":\"ad_47 ran in scope_1194 on 2026-03-25 with spend=$174.39.\"},{\"source_id\":\"outcome-report_4453\",\"detail\":\"Qualifying outcome report for (ad_47, scope_1194): status=confirmed, outcomes=45.\"},{\"source_id\":\"secondary-report_2168\",\"detail\":\"failed_guide_delivery_rate for (ad_47, scope_1194) was 6.12% (9/147).\"}]",
+    "rationale": "Allocated $120 to ad_46 in scope_1194 (leaving $0 unallocated) based on confirmed results satisfying the failed guide delivery rate limit <= 8.0% and cost per outcome targets. ad_46 is funded for placement review with its 'Learn more' CTA and image asset media/nvidia/ai-factory-build-1713723466935127.jpg. What would change the plan: If secondary delivery failure rates for ad_46 degraded above the 8.0% threshold prior to final disbursement, allocation would shift to alternative compliant variants."
+  }
+}

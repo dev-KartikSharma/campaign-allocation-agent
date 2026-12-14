@@ -1,0 +1,73 @@
+{
+  "case_id": "case_305",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-29",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1229"
+    ],
+    "ineligible_scopes": [
+      "scope_1230"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_305"
+    ],
+    "active_ad_limits": [
+      "ad-limit_892",
+      "ad-limit_891"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_213",
+      "scope": {
+        "scope_id": "scope_1229"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7017,
+      "output_tokens": 2257,
+      "cost_usd": 0.0,
+      "latency_ms": 6989,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_305",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1229\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_212\",\"scope\":{\"scope_id\":\"scope_1229\"},\"spend_usd\":689.43,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1229\"},\"spend_usd\":689.43,\"qualifying_outcomes\":49,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.82,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_213\",\"element\":\"Visual & Copy Compliance Check\",\"reference\":\"On-screen text: \\\"Anchoring furniture\\\" / \\\"keeps homes safer\\\"\",\"proposed_change\":\"No creative change required for go-live. The ad_213 asset (media/ikea/free-kit-family-context-1336231831609815.jpg) and CTA \\\"Learn More\\\" satisfy the trafficking requirement for the written safety headline and model-check context. Verify the served creative matches this preview master before launch.\",\"reason\":\"The ad-limit_891 mandates the written anchoring safety headline and explicitly prohibits the demonstration-only tilt visual (found in ad_212). ad_213 uses the compliant informational visual with a woman holding a power drill, not a tipping dresser.\",\"source_id\":\"ad_213\"},{\"ad_variant_id\":\"ad_212\",\"element\":\"Visual Exclusion\",\"reference\":\"Visual element: \\\"White dresser tipping forward with open drawers\\\"\",\"proposed_change\":\"Do not ship ad_212 in scope_1229. The creative uses a demonstration-only tilt visual which violates the active ad-limit_892.\",\"reason\":\"ad-limit_892 states: \\\"Do not ship the demonstration-only tilt visual in this slot.\\\" Despite ad_212 having a worse cost-per-outcome ($19.15 vs $14.07), it is ineligible for this specific trafficking slot due to creative compliance, not just performance.\",\"source_id\":\"ad_212\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_305\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Presentation creative: arm_01 served ad_213 (Informational/Drill), arm_02 served ad_212 (Instructional/Tipping Dresser).\"],\"held_fixed\":[\"Audience (NYC iOS, 45-54)\",\"Placement (scope_1229)\",\"Offer (Free wall-anchoring kit)\",\"CTA (Learn More)\"],\"finding\":\"ad_213 (arm_01) achieved a lower cost_per_outcome ($14.07 vs $19.15) and a lower rejection rate (8.82% vs 9.8%). Both arms met the <= 12.0% secondary limit. ad_213 is the superior performer and compliant variant.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_213_current\",\"ad_213_eligibility_hook\"],\"varied\":[\"On-screen text/Copy emphasis: Current ad_213 uses generic \\\"Anchoring furniture keeps homes safer\\\". Proposed variant uses a model-specific eligibility check line, e.g., \\\"Check if your dresser model qualifies for free anchors\\\" overlaid on the same drill visual.\"],\"held_fixed\":[\"Visual: media/ikea/free-kit-family-context-1336231831609815.jpg\",\"Audience: scope_1229\",\"CTA: Learn More\",\"Destination URL\"],\"decision_rule\":\"Select the variant with the lower cost_per_outcome provided the kit_eligibility_rejection_rate remains <= 12.0%. If the proposed variant improves CTR without increasing rejection rate, it wins. If rejection rate exceeds 12.0%, reject the variant and retain current ad_213.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_305\",\"detail\":\"Case definition with as_of 2026-01-29, objective cost_per_outcome, and secondary limit kit_eligibility_rejection_rate <= 12.0%.\"},{\"source_id\":\"ikea.md\",\"detail\":\"Campaign brief for campaign_01 confirming the offer is a free wall-anchoring kit for eligible chest of drawers/dressers.\"},{\"source_id\":\"ad-limit_891\",\"detail\":\"Trafficking note for ad_213 in scope_1229: Requires written anchoring safety headline, prohibits demonstration-only tilt visual.\"},{\"source_id\":\"ad-limit_892\",\"detail\":\"Trafficking note for ad_212 in scope_1229: Prohibits demonstration-only tilt visual in this slot.\"},{\"source_id\":\"ad_213\",\"detail\":\"Creative summary: On-screen text \\\"Anchoring furniture\\\" / \\\"keeps homes safer\\\", visual of woman holding power drill. Compliant with ad-limit_891.\"},{\"source_id\":\"ad_212\",\"detail\":\"Creative summary: Visual of tipping white dresser. Non-compliant with ad-limit_892.\"},{\"source_id\":\"ab-test_305\",\"detail\":\"Comparison data showing ad_213 (arm_01) outperformed ad_212 (arm_02) on cost_per_outcome ($14.07 vs $19.15) and secondary metric (8.82% vs 9.8%).\"},{\"source_id\":\"secondary-report_2206\",\"detail\":\"Confirmed kit_eligibility_rejection_rate for ad_213 was 8.82% (42/476), meeting the <= 12.0% limit.\"},{\"source_id\":\"secondary-report_2207\",\"detail\":\"Confirmed kit_eligibility_rejection_rate for ad_212 was 9.8% (35/357), meeting the <= 12.0% limit.\"}]",
+    "rationale": "The plan allocates the full $120 budget to ad_213 because it is the only variant compliant with the active trafficking limit ad-limit_891 (which prohibits the tilt visual used in ad_212) and it demonstrates superior performance in the completed ab-test_305 (lower cost_per_outcome of $14.07 vs $19.15). Both arms met the secondary limit, but ad_213 has a better rejection rate (8.82% vs 9.8%). The proposed follow-up test focuses on a single copy change (adding an eligibility-check line) to the compliant ad_213 creative, holding the visual, CTA, and audience fixed to isolate the impact of the message on outcome quality. No additional budget is available for this test, so it will rely on existing traffic or a future budget cycle; however, the decision to ship ad_213 today is confirmed by the current evidence. What would change the plan: if ad-limit_891 were waived for the tilt visual, ad_212 might be re-evaluated, but it is currently blocked by compliance."
+  }
+}

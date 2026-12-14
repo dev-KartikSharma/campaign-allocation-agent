@@ -1,0 +1,69 @@
+{
+  "case_id": "case_452",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-21",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1296",
+      "scope_1297"
+    ],
+    "ineligible_scopes": [
+      "scope_1298"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1296"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4390,
+      "output_tokens": 1007,
+      "cost_usd": 0.0,
+      "latency_ms": 3166,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_452",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1296\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1296\"},\"spend_usd\":488.52,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1297\"},\"spend_usd\":488.52,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"element\":\"headline/visual_elements\",\"proposed_change\":\"Add 'Amul Parbhani' as the primary on-screen text and display the storefront creative 'media/amul/parbhani-parlour-1705825387657865.jpg' to comply with placement review requirements.\",\"reason\":\"Placement approval mandates the use of Parbhani participating parlour wording and storefront creative to reduce location errors.\",\"source_id\":\"amul\"},{\"ad_variant_id\":\"ad_72\",\"element\":\"visual_elements\",\"proposed_change\":\"Retain current storefront creative 'media/amul/parbhani-parlour-1705825387657865.jpg' and ensure 'Amul Parbhani Parlour' is the first piece of text visible.\",\"reason\":\"Ensures compliance with the client's placement review requirement for Parbhani wording.\",\"source_id\":\"ad_72\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_452\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit invalid_campaign_code_rate <= 10.0%, cutoff=2026-05-21.\"},{\"source_id\":\"amul.md\",\"detail\":\"Campaign brief for campaign_16 (Amul · Bring people to a new Amul parlour).\"},{\"source_id\":\"scope_1296\",\"detail\":\"Eligible placement in Nashik ($150 cap).\"},{\"source_id\":\"delivery_2259\",\"detail\":\"ad_71 ran in scope_1296 on 2026-02-26 with spend=$488.52.\"},{\"source_id\":\"outcome-report_4747\",\"detail\":\"Qualifying outcome report for (ad_71, scope_1296): status=confirmed, outcomes=96.\"},{\"source_id\":\"secondary-report_2284\",\"detail\":\"invalid_campaign_code_rate for (ad_71, scope_1296) was 7.69% (24/312).\"},{\"source_id\":\"ad_71\",\"detail\":\"ad_71 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $150 to ad_71 in scope_1296 based on confirmed results by 2026-05-21 that satisfy invalid_campaign_code_rate <= 10%. The plan addresses the client's placement review by recommending explicit 'Amul Parbhani' wording and the use of the storefront creative 'media/amul/parbhani-parlour-1705825387657865.jpg' to mitigate location errors. No A/B tests were included as the baseline plan was frozen and the creative update is a compliance requirement rather than a performance test."
+  }
+}

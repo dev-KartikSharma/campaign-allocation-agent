@@ -1,0 +1,86 @@
+{
+  "case_id": "case_143",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_113",
+          "ad_114"
+        ],
+        "effective_on": "2026-02-03",
+        "max_spend_usd": 145.0
+      }
+    ],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-02-04",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1385",
+      "scope_1386"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_498",
+      "ad-limit_499"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_1385"
+      },
+      "allocation_usd": 82
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_1386"
+      },
+      "allocation_usd": 63
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5661,
+      "output_tokens": 1937,
+      "cost_usd": 0.0,
+      "latency_ms": 6390,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_143",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1385\"},\"allocation_usd\":82},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1386\"},\"allocation_usd\":63}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1385\"},\"spend_usd\":516.95,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1386\"},\"spend_usd\":516.95,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_114\",\"element\":\"video_workflow_visualization\",\"proposed_change\":\"Shift the workflow visualization to appear at 00:00 in ad_114's video to directly address the client's question about when the workflow check should appear.\",\"reason\":\"The shared cap covers ad_113 and ad_114 together, and ad_114 has a higher cost_per_outcome ($9.40 vs $6.08), so optimizing its creative efficiency directly impacts the joint budget pool. The test is awaiting approval, and this change targets the specific creative question raised.\",\"source_id\":\"ad_114\"},{\"ad_variant_id\":\"ad_114\",\"element\":\"cta\",\"proposed_change\":\"Retain the 'Learn More' CTA in ad_114 to maintain consistency with the current winning variant, as no specific CTA change was flagged in the creative question.\",\"reason\":\"ad_114 currently uses a 'Learn More' CTA, and the focus of the question is on workflow timing, not CTA phrasing. Keeping it fixed ensures the test isolates the workflow timing variable.\",\"source_id\":\"ad_114\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_114 with workflow check at 00:00\",\"ad_114 with workflow check at current timing (00:02)\"],\"varied\":[\"timing of workflow check in ad_114 video\"],\"held_fixed\":[\"ad_114 CTA ('Learn More')\",\"ad_114 audience (West Coast Android)\",\"ad_114 placement (YouTube in-feed)\",\"shared cap of $145.00 covering ad_113 and ad_114\"],\"decision_rule\":\"Switch to the 00:00 workflow check if it reduces cost_per_outcome by >10% while keeping post_publish_verification_failure_rate <= 10.0%. If no significant change, retain current timing.\",\"estimated_cost_usd\":0.0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_143\",\"detail\":\"Objective=cost_per_outcome, budget=$145.00, secondary limit post_publish_verification_failure_rate <= 10.0%, cutoff=2026-02-04.\"},{\"source_id\":\"campaign_24\",\"detail\":\"Campaign 24 (Lovable · Get first-time builders to publish a working project) with total budget $600.00 and testing allowance up to $300.00.\"},{\"source_id\":\"ad_114\",\"detail\":\"Ad 114 in scope_1386 has 'Learn More' CTA and uses video asset tools-that-fit-15s-2671352843267916.mp4.\"},{\"source_id\":\"ad_113\",\"detail\":\"Ad 113 in scope_1385 uses video asset tools-that-fit-15s-2671352843267916.mp4 and has confirmed cost_per_outcome of $6.08.\"},{\"source_id\":\"ad-limit_498\",\"detail\":\"Active ad limit for ad_113 in scope_1385: max_spend_usd=$82.00 effective 2026-02-03.\"},{\"source_id\":\"ad-limit_499\",\"detail\":\"Active ad limit for ad_114 in scope_1386: max_spend_usd=$63.00 effective 2026-02-03.\"},{\"source_id\":\"case_143\",\"detail\":\"Shared cap covering ad_113 and ad_114 was $153.00 on 2026-01-28 and is $145.00 on 2026-02-03.\"},{\"source_id\":\"outcome-report_5000\",\"detail\":\"Ad 114 in scope_1386: 55 qualifying outcomes, cost_per_outcome=$9.40, post_publish_verification_failure_rate=7.45%.\"},{\"source_id\":\"outcome-report_4998\",\"detail\":\"Ad 113 in scope_1385: 85 qualifying outcomes, cost_per_outcome=$6.08, post_publish_verification_failure_rate=7.69%.\"}]",
+    "rationale": "The current rollout allocates $82 to ad_113 and $63 to ad_114, fully utilizing the $145 shared cap effective 2026-02-03, with both ads meeting the secondary limit. The proposed test isolates the workflow check timing in ad_114 to address the client's creative question, holding CTA and audience fixed. No additional budget is required for the test since it uses the existing allocation. What would change the plan: if the 00:00 workflow check reduces cost_per_outcome by >10% without violating the 10% failure rate limit, the test should be scaled; if not, retain current timing and revisit creative elements."
+  }
+}

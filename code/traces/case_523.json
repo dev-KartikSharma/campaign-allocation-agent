@@ -1,0 +1,86 @@
+{
+  "case_id": "case_523",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_85",
+          "ad_86"
+        ],
+        "effective_on": "2026-11-16",
+        "max_spend_usd": 105.0
+      }
+    ],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1439",
+      "scope_1440"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_602",
+      "ad-limit_603"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_1439"
+      },
+      "allocation_usd": 70
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope": {
+        "scope_id": "scope_1440"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 15,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7398,
+      "output_tokens": 1869,
+      "cost_usd": 0.0,
+      "latency_ms": 20798,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_523",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1439\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1440\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "15",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1439\"},\"spend_usd\":591.4,\"qualifying_outcomes\":270,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.97,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1440\"},\"spend_usd\":591.4,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.79,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_85\",\"element\":\"opening headline\",\"proposed_change\":\"Add explicit PIN-code eligibility statement at the opening line to reduce mismatched clicks\",\"reason\":\"The draft creative question asks whether stating PIN-code eligibility reduces mismatched clicks; testing this on ad_85's winning creative (CTA: 'Shop Now') in Hyderabad scope addresses this hypothesis.\",\"source_id\":\"ad_85\"},{\"ad_variant_id\":\"ad_86\",\"element\":\"opening headline\",\"proposed_change\":\"Add explicit PIN-code eligibility statement at the opening line to reduce mismatched clicks\",\"reason\":\"The draft creative question asks whether stating PIN-code eligibility reduces mismatched clicks; testing this on ad_86's winning creative (CTA: 'Shop Now') in Pune scope addresses this hypothesis.\",\"source_id\":\"ad_86\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_85 current (headline=None, CTA='Shop Now')\",\"ad_85 with 'Eligible in your PIN code' opening headline (CTA='Shop Now')\"],\"varied\":[\"opening headline\"],\"held_fixed\":[\"Hyderabad audience\",\"placement\",\"offer\",\"CTA 'Shop Now'\",\"spend per arm\"],\"decision_rule\":\"Switch to the eligibility-stated arm if it lowers cost per qualifying outcome while keeping first_order_delivery_failure_rate <= 10% after both arms settle.\",\"estimated_cost_usd\":30,\"available_for_test_usd\":15,\"fits_budget\":false,\"fits_deadline\":true},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_86 current (headline=None, CTA='Shop Now')\",\"ad_86 with 'Eligible in your PIN code' opening headline (CTA='Shop Now')\"],\"varied\":[\"opening headline\"],\"held_fixed\":[\"Pune audience\",\"placement\",\"offer\",\"CTA 'Shop Now'\",\"spend per arm\"],\"decision_rule\":\"Switch to the eligibility-stated arm if it lowers cost per qualifying outcome while keeping first_order_delivery_failure_rate <= 10% after both arms settle.\",\"estimated_cost_usd\":30,\"available_for_test_usd\":15,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_523\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit first_order_delivery_failure_rate <= 10.0%, cutoff=2026-11-17.\"},{\"source_id\":\"flipkart.md\",\"detail\":\"Campaign brief for campaign_19 (Flipkart · Turn a Flipkart app visit into a first order).\"},{\"source_id\":\"scope_1439\",\"detail\":\"Eligible placement in Hyderabad ($120 cap).\"},{\"source_id\":\"scope_1440\",\"detail\":\"Eligible placement in Pune ($120 cap).\"},{\"source_id\":\"ad-limit_602\",\"detail\":\"Active ad limit for (ad_85, scope_1439) effective 2026-11-16: max_spend_usd=$70.\"},{\"source_id\":\"ad-limit_603\",\"detail\":\"Active ad limit for (ad_86, scope_1440) effective 2026-11-16: max_spend_usd=$50.\"},{\"source_id\":\"delivery_2447\",\"detail\":\"ad_85 ran in scope_1439 on 2026-03-26 with spend=$591.4.\"},{\"source_id\":\"outcome-report_5130\",\"detail\":\"Qualifying outcome report for (ad_85, scope_1439): status=confirmed, outcomes=270.\"},{\"source_id\":\"secondary-report_2458\",\"detail\":\"first_order_delivery_failure_rate for (ad_85, scope_1439) was 7.97% (140/1757).\"},{\"source_id\":\"delivery_2448\",\"detail\":\"ad_86 ran in scope_1440 on 2026-03-26 with spend=$591.4.\"},{\"source_id\":\"outcome-report_5132\",\"detail\":\"Qualifying outcome report for (ad_86, scope_1440): status=confirmed, outcomes=210.\"},{\"source_id\":\"secondary-report_2459\",\"detail\":\"first_order_delivery_failure_rate for (ad_86, scope_1440) was 7.79% (60/770).\"},{\"source_id\":\"ad_85\",\"detail\":\"ad_85 creative: headline=None, CTA='Shop Now', image 600x600.\"},{\"source_id\":\"ad_86\",\"detail\":\"ad_86 creative: headline=None, CTA='Shop Now', image 600x396.\"}]",
+    "rationale": "Allocated $70 to ad_85 in scope_1439 (Hyderabad) and $35 to ad_86 in scope_1440 (Pune), leaving $15 of $120 unallocated, based on confirmed results by 2026-11-17 that satisfy first_order_delivery_failure_rate <= 10%. The active shared cap of $105 (effective 2026-11-16) is enforced across ad_85 and ad_86. The proposed A/B tests address the draft creative question about PIN-code eligibility reducing mismatched clicks, but require $30 per arm (total $60) and only $15 is currently unallocated. What would change the plan: if additional budget becomes available or the test is approved with reduced spend allocation."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "case_id": "case_513",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-24",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1323"
+    ],
+    "ineligible_scopes": [
+      "scope_1324"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_656",
+      "ad-limit_659"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_1323"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6433,
+      "output_tokens": 1281,
+      "cost_usd": 0.0,
+      "latency_ms": 17928,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_513",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1323\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1323\"},\"spend_usd\":736.08,\"qualifying_outcomes\":138,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":8.91,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1323\"},\"spend_usd\":736.08,\"qualifying_outcomes\":138,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"image creative\",\"reference\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"proposed_change\":\"Preserve this image for the CHAGEE pickup slot; it shows the matcha tiramisu presentation required by ad-limit_659 and ad-limit_656 for the green-topped cup matcha presentation.\",\"reason\":\"ad_102's image is the only creative that satisfies the placement requirement for both matcha presentations together with the green-topped cup, as mandated by active ad limits.\",\"source_id\":\"ad_102\"},{\"ad_variant_id\":\"ad_102\",\"element\":\"CTA\",\"reference\":\"ad_102 copy/CTA (current CTA)\",\"proposed_change\":\"Keep ad_102's current CTA unchanged for the pickup slot placement.\",\"reason\":\"ad_102 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_102\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_513\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit paid_pickup_cancellation_rate <= 8.0%, cutoff=2026-07-24.\"},{\"source_id\":\"chagee.md\",\"detail\":\"Campaign brief for campaign_22 (CHAGEE · Sell the new tiramisu teas).\"},{\"source_id\":\"scope_1323\",\"detail\":\"Eligible placement in Los Angeles ($135 cap).\"},{\"source_id\":\"ad-limit_656\",\"detail\":\"Active ad limit for (ad_101, scope_1323) effective 2026-07-23: max_spend_usd=$135, requires both matcha presentations together including green-topped cup.\"},{\"source_id\":\"ad-limit_659\",\"detail\":\"Active ad limit for (ad_102, scope_1323) effective 2026-07-23: max_spend_usd=$135, requires both matcha presentations together including green-topped cup.\"},{\"source_id\":\"delivery_2295\",\"detail\":\"ad_102 ran in scope_1323 on 2026-07-09 with spend=$736.08.\"},{\"source_id\":\"outcome-report_4821\",\"detail\":\"Qualifying outcome report for (ad_102, scope_1323): status=confirmed, outcomes=138.\"},{\"source_id\":\"secondary-report_2314\",\"detail\":\"paid_pickup_cancellation_rate for (ad_102, scope_1323) was 5.88% (18/306).\"},{\"source_id\":\"ad_102\",\"detail\":\"ad_102's image media/chagee/tiramisu-teas-1-1714832280077078-01.jpg is the only creative that satisfies the placement requirement for both matcha presentations together with the green-topped cup.\"}]",
+    "rationale": "Allocated $135 to ad_102 in scope_1323 (leaving $0 of $135 unallocated) based on confirmed results by 2026-07-24 that satisfy paid_pickup_cancellation_rate <= 8%. The image in ad_102 (tiramisu-teas-1-1714832280077078-01.jpg) is the only creative that meets the CHAGEE pickup slot requirement for both matcha presentations together with the green-topped cup. What would change the plan: if the image is rejected or the placement is blocked, ad_103 or ad_104 would need to be tested with a new image set that includes both matcha presentations together."
+  }
+}

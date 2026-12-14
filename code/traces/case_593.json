@@ -1,0 +1,84 @@
+{
+  "case_id": "case_593",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-14",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1041"
+    ],
+    "ineligible_scopes": [
+      "scope_1042",
+      "scope_1043"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_1041"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4567,
+      "output_tokens": 1227,
+      "cost_usd": 0.0,
+      "latency_ms": 15902,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='cpo_comparison_139_vs_140'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4732,
+      "output_tokens": 1962,
+      "cost_usd": 0.0,
+      "latency_ms": 6668,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_593",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1041\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1041\"},\"spend_usd\":248.28,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.22,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1041\"},\"spend_usd\":248.28,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_140\",\"element\":\"headline\",\"proposed_change\":\"Insert outcome proof: \\\"66 devs completed their first Copilot workflow this week\\\" above the \\\"Download\\\" CTA.\",\"reference\":\"Video asset media/github/one-patch-every-repo-1029248403561261.mp4 currently uses generic \\\"Download\\\" CTA without outcome anchoring.\",\"reason\":\"ad_139 outperforms ad_140 on cost_per_outcome ($3.76 vs $5.91) by 36%, suggesting clearer expectation-setting drives workflow completion. ad_140 uses the same generic CTA but lacks the specific release-notes automation framing that may be lowering intent for first-runners.\",\"source_id\":\"outcome-report_3982\"},{\"ad_variant_id\":\"ad_139\",\"element\":\"body_copy\",\"proposed_change\":\"Append a single-line verification guardrail: \\\"Passes if your output matches the expected release-notes diff.\\\" to the existing copy adjacent to the \\\"Download\\\" CTA.\",\"reference\":\"ad_139 CTA is \\\"Download\\\"; secondary-report_1962 shows 10.22% failure rate (42/411) despite meeting the <=12% limit.\",\"reason\":\"Workflow verification failure rate is the binding secondary limit. Making the pass/fail criterion explicit in copy can reduce ambiguous submissions and further lower the 10.22% failure rate, protecting cost_per_outcome efficiency at $3.76.\",\"source_id\":\"secondary-report_1962\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_139 with CTA \\\"Download\\\" and added copy \\\"Passes if your output matches the expected release-notes diff.\\\"\",\"ad_139 with current CTA \\\"Download\\\" and no verification copy\"],\"varied\":[\"Inclusion of explicit verification criterion copy adjacent to the \\\"Download\\\" CTA in ad_139\"],\"held_fixed\":[\"Video asset media/github/automate-release-notes-1123269653856922.mp4\",\"Scope scope_1041 (US Northeast, iOS, Facebook, app_acquisition, 25-34)\",\"CTA label \\\"Download\\\"\"],\"decision_rule\":\"If the verification-copy arm reduces workflow_verification_failure_rate below 8.5% without raising cost_per_outcome above $4.20, lock the copy change and reallocate ad_140 spend to the winner.\",\"estimated_cost_usd\":null,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_593\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit workflow_verification_failure_rate <= 12.0%, as_of=2026-11-14.\"},{\"source_id\":\"github.md\",\"detail\":\"Campaign brief for campaign_30 (GitHub · Get more teams to complete a first GitHub Copilot app workflow). Qualifying outcome is first completed starter workflow after attributed new install.\"},{\"source_id\":\"scope_1041\",\"detail\":\"Eligible placement in Northeast iOS ($130 cap). ad_139 is the only funded and confirmed delivery in scope.\"},{\"source_id\":\"outcome-report_3982\",\"detail\":\"ad_139 delivered 66 qualifying outcomes at $248.28 spend (cost_per_outcome $3.76, confirmed).\"},{\"source_id\":\"secondary-report_1962\",\"detail\":\"ad_139 workflow_verification_failure_rate = 10.22% (42/411), within <=12.0% limit.\"},{\"source_id\":\"outcome-report_3984\",\"detail\":\"ad_140 delivered 42 qualifying outcomes at $248.28 spend (cost_per_outcome $5.91, confirmed).\"},{\"source_id\":\"secondary-report_1963\",\"detail\":\"ad_140 workflow_verification_failure_rate = 9.7% (39/402), within <=12.0% limit.\"},{\"source_id\":\"media/github/automate-release-notes-1123269653856922.mp4\",\"detail\":\"Shared video asset used by ad_139, ad_142, ad_187, ad_202, ad_203. No on-screen text or video segments currently carry outcome proof.\"}]",
+    "rationale": "The next $130 should fully back ad_139 in scope_1041 because it is the only confirmed, funded delivery meeting the primary cost_per_outcome target ($3.76) while staying under the 12% workflow_verification_failure_rate secondary limit (10.22%). ad_140, though also compliant, lags on efficiency by 36%, and all other campaign creatives (ad_141, ad_142, ad_187, ad_202, ad_203) have no confirmed outcome reports as of 2026-11-14, making them unbacked by qualified delivery. The breakdown that matters is scope-level confirmed outcomes vs. spend: ad_139's 66 confirmed first-verified-workflow outcomes justify the entire allocation. What would change the plan: if the proposed verification-copy test on ad_139 fails to reduce failure rate below 8.5% or if ad_140's cost_per_outcome drops below $3.76 in a new delivery window, reallocation to ad_140 or a split test would be required."
+  }
+}

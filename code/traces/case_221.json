@@ -1,0 +1,86 @@
+{
+  "case_id": "case_221",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_139",
+          "ad_140"
+        ],
+        "effective_on": "2026-11-10",
+        "max_spend_usd": 115.0
+      }
+    ],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-11",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1396",
+      "scope_1397"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_518",
+      "ad-limit_519"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_1396"
+      },
+      "allocation_usd": 75
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_1397"
+      },
+      "allocation_usd": 40
+    }
+  ],
+  "baseline_unallocated_budget_usd": 15,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5362,
+      "output_tokens": 2975,
+      "cost_usd": 0.0,
+      "latency_ms": 8284,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_221",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1396\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1397\"},\"allocation_usd\":40}]",
+    "unallocated_budget_usd": "15",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1396\"},\"spend_usd\":717.0,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.15,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1397\"},\"spend_usd\":717.0,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.93,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_140\",\"element\":\"verification success cue\",\"reference\":\"CTA 'Download' on media/github/one-patch-every-repo-1029248403561261.mp4\",\"proposed_change\":\"Add a short result-verification cue before the 'Download' CTA, e.g., on-screen text 'Run it once: output must match expected', to support the draft creative question of whether a result verification cue improves completed practice runs.\",\"reason\":\"ad_140’s confirmed secondary metric (workflow_verification_failure_rate 8.93%) is under the 12% limit, but a clearer verification cue may further reduce failures and stabilize cost per first verified workflow.\",\"source_id\":\"ad_140\"},{\"ad_variant_id\":\"ad_139\",\"element\":\"verification success cue\",\"reference\":\"CTA 'Download' on media/github/automate-release-notes-1123269653856922.mp4\",\"proposed_change\":\"Keep ad_139’s confirmed-performing CTA ('Download') and add a parallel result-verification cue on-screen (e.g., 'Check: output matches expected') so the verification prompt is isolated as the only varied element across a paired A/B on ad_139 and ad_140.\",\"reason\":\"ad_139 has the strongest confirmed primary ($5.97/outcome) and secondary (9.15%) by as_of, making it the safest anchor for a verification-cue test.\",\"source_id\":\"ad_139\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_139 arm-A: CTA 'Download' only on media/github/automate-release-notes-1123269653856922.mp4 (current)\",\"ad_139 arm-B: CTA 'Download' + on-screen verification cue 'Run it once: output must match expected' on media/github/automate-release-notes-1123269653856922.mp4\"],\"varied\":[\"result-verification cue presence (on-screen text) on ad_139\"],\"held_fixed\":[\"CTA 'Download'\",\"video asset media/github/automate-release-notes-1123269653856922.mp4\",\"Northeast audience / scope_1396\",\"spend per arm\"],\"decision_rule\":\"Adopt the verification-cue arm if cost_per_outcome (first verified assigned workflow after install) is lower while workflow_verification_failure_rate remains <= 12.0% at workflow verification close; otherwise retain the current 'Download'-only cue. Run after ad_139’s 2026-11-10 cap expires and ad-limit_520 ($130, scope_1396, effective 2026-11-15) takes effect, using the $15 unallocated test allowance; confirm it fits within the campaign brief’s 3-day decision deadline after workflow verification closes.\",\"estimated_cost_usd\":15,\"available_for_test_usd\":15,\"fits_budget\":true,\"fits_deadline\":true},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_140 arm-A: CTA 'Download' only on media/github/one-patch-every-repo-1029248403561261.mp4 (current)\",\"ad_140 arm-B: CTA 'Download' + on-screen verification cue 'Run it once: output must match expected' on media/github/one-patch-every-repo-1029248403561261.mp4\"],\"varied\":[\"result-verification cue presence (on-screen text) on ad_140\"],\"held_fixed\":[\"CTA 'Download'\",\"video asset media/github/one-patch-every-repo-1029248403561261.mp4\",\"West Coast audience / scope_1397\"],\"decision_rule\":\"Use ad_140 as a cross-placement replication arm: if the verification-cue arm on ad_139 shows a lower cost_per_outcome at failure rate <= 12.0%, apply the same cue to ad_140 on 2026-11-15 and keep it; if ad_140’s cost_per_outcome rises, roll back to 'Download'-only. This directly answers the client’s 'how would you test the second variant later?' while preserving the frozen budget split.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":15,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_221\",\"detail\":\"client question (verification-cue test, second-variant test) and objective=cost_per_outcome (first verified assigned workflow after install), secondary limit 12.0%, as_of 2026-11-11.\"},{\"source_id\":\"github.md\",\"detail\":\"Campaign_30 brief: $530 total budget, $260 test allowance, decision within 3 days after workflow verification closes; qualifying outcome defined as one first completed starter workflow matching expected output.\"},{\"source_id\":\"scope_1396\",\"detail\":\"Northeast / iOS / YouTube In-Feed eligible scope, max_spend_usd=$90.\"},{\"source_id\":\"scope_1397\",\"detail\":\"West Coast / Android / YouTube In-Feed eligible scope, max_spend_usd=$75.\"},{\"source_id\":\"ad-limit_518\",\"detail\":\"Active ad limit for ad_139 in scope_1396 effective 2026-11-10: max_spend_usd=$75.\"},{\"source_id\":\"ad-limit_519\",\"detail\":\"Active ad limit for ad_140 in scope_1397 effective 2026-11-10: max_spend_usd=$55.\"},{\"source_id\":\"ad-limit_520\",\"detail\":\"Future ad limit for ad_139 in scope_1396, effective 2026-11-15, max_spend_usd=$130 (next allocation window).\"},{\"source_id\":\"delivery_2395\",\"detail\":\"ad_139 delivery on 2026-10-26 in scope_1396, spend=$717.\"},{\"source_id\":\"delivery_2396\",\"detail\":\"ad_140 delivery on 2026-10-26 in scope_1397, spend=$717.\"},{\"source_id\":\"outcome-report_5026\",\"detail\":\"ad_139 confirmed outcomes=120 (scope_1396).\"},{\"source_id\":\"outcome-report_5028\",\"detail\":\"ad_140 confirmed outcomes=90 (scope_1397).\"},{\"source_id\":\"secondary-report_2406\",\"detail\":\"ad_139 workflow_verification_failure_rate=9.15% (70/765), meets 12% limit.\"},{\"source_id\":\"secondary-report_2407\",\"detail\":\"ad_140 workflow_verification_failure_rate=8.93% (25/280), meets 12% limit.\"},{\"source_id\":\"ad_139\",\"detail\":\"Creative summary: CTA 'Download', video media/github/automate-release-notes-1123269653856922.mp4.\"},{\"source_id\":\"ad_140\",\"detail\":\"Creative summary: CTA 'Download', video media/github/one-patch-every-repo-1029248403561261.mp4.\"}]",
+    "rationale": "The frozen plan allocates $75 to ad_139 (scope_1396) and $40 to ad_140 (scope_1397), leaving $15 unallocated. Both ads meet the 12% workflow_verification_failure_rate limit with confirmed cost_per_outcome values of $5.97 (ad_139) and $7.97 (ad_140) as of 2026-11-11. The $15 unallocated funds a verification-cue A/B test on ad_139 once ad-limit_520 ($130, 2026-11-15) unlocks the next allocation window, fitting within the campaign brief’s $260 test allowance and 3-day decision deadline. The second-variant test on ad_140 is a no-cost replication arm, isolating the same on-screen verification cue against the shared 'Download' CTA. What would change the plan: if the verification-cue arm on ad_139 raises cost_per_outcome above $5.97 or pushes failure rate above 12% at workflow verification close, the cue is dropped and the $15 returns to unallocated; if ad_140’s cost_per_outcome worsens on the cue, ad_140 rolls back to 'Download'-only while ad_139 may retain the cue if it passes its own decision rule."
+  }
+}

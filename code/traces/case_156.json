@@ -1,0 +1,77 @@
+{
+  "case_id": "case_156",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_725",
+      "scope_726"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_186",
+      "ad-limit_187"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_725"
+      },
+      "allocation_usd": 62
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_726"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 28,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6530,
+      "output_tokens": 1474,
+      "cost_usd": 0.0,
+      "latency_ms": 5504,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_156",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_725\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_726\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "28",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_725\"},\"spend_usd\":1090.65,\"qualifying_outcomes\":187,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":187,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_725\"},\"spend_usd\":1090.65,\"qualifying_outcomes\":121,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":121,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_726\"},\"spend_usd\":1158.85,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":88,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"new_brief_twin_cities_test\",\"proposed_change\":\"Use the $28 unallocated budget to fund a new $28 Instagram Stories delivery of ad_145 (Apple Watch Series 12 creative, on-screen text \\\"The most accurate heart rate sensing in a wearable.\\\") in scope_725 to validate if this secondary variant outperforms ad_09.\",\"reference\":\"on-screen text: \\\"The most accurate heart rate sensing in a wearable.\\\"\",\"reason\":\"ad_145 is a distinct ad ID sharing the same creative asset as ad_09. Funding ad_145 in scope_725 allows an isolated A/B test of the Apple Watch feature vs. ad_09 without changing the frozen $62/$35 allocation path, utilizing the $28 remaining.\",\"source_id\":\"ad_145\"},{\"ad_variant_id\":null,\"element\":\"peer_validation\",\"proposed_change\":\"Hold off on borrowing ad_10's \\\"Save $250\\\" discount mechanic because Best Buy's audience window (2026-12-08/09) has no confirmed outcome data.\",\"reference\":\"on-screen text: \\\"Save $250\\\"\",\"reason\":\"Peer audience/window comparability does not hold as delivery_2024, delivery_2290, delivery_722, and delivery_723 all have outcome_status=\\\"unavailable\\\", making the peer performance unquantifiable against the 6% secondary limit.\",\"source_id\":\"ad_10\"}]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"ad_09 in scope_725 ($62)\",\"ad_145 in scope_725 ($28)\"],\"varied\":[\"ad_variant_id\"],\"held_fixed\":[\"scope_725\",\"instagram_stories placement\",\"Twin Cities mobile audience\"],\"decision_rule\":\"Fund ad_145 if its 24h proxy CTR exceeds ad_09; otherwise retain ad_09 as the primary and reallocate the $28 to ad_11 in scope_726.\",\"estimated_cost_usd\":28,\"available_for_test_usd\":28,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_156\",\"detail\":\"Objective max_confirmed_outcomes; $125 budget; secondary limit late_gift_fulfillment_rate <= 6.0%.\"},{\"source_id\":\"campaign_02\",\"detail\":\"Target Apple gift campaign focusing on featured SKUs.\"},{\"source_id\":\"scope_725\",\"detail\":\"Twin Cities cap of $62; eligible iOS 25-44 holiday shoppers.\"},{\"source_id\":\"scope_726\",\"detail\":\"Chicago cap of $35; eligible Android 25-44 holiday shoppers.\"},{\"source_id\":\"ad_09\",\"detail\":\"Apple Watch Series 12 ad; delivered 187 confirmed outcomes at 2.41% late rate.\"},{\"source_id\":\"ad_11\",\"detail\":\"AirPods Max 2 ad; delivered 121 confirmed outcomes in scope_725 and 88 in scope_726.\"},{\"source_id\":\"delivery_1417\",\"detail\":\"Historical spend of $1090.65 for ad_09 in scope_725.\"},{\"source_id\":\"outcome-report_2984\",\"detail\":\"Confirmed 187 net fulfilled featured Apple units for ad_09.\"},{\"source_id\":\"secondary-report_1486\",\"detail\":\"Confirmed 2.41% late fulfillment rate (22/913) for ad_09.\"},{\"source_id\":\"ad_145\",\"detail\":\"Alternate ad ID using the same Apple Watch Series 12 asset; identified for the $28 A/B test slot.\"},{\"source_id\":\"ad_10\",\"detail\":\"Best Buy peer ad with \\\"Save $250\\\" on-screen text; all associated deliveries have unavailable outcomes.\"}]",
+    "rationale": "We allocate $62 to ad_09 in scope_725 and $35 to ad_11 in scope_726 to maximize net fulfilled units within their specific regional caps, leaving $28 unallocated. ad_09 remains the top performer with 187 confirmed outcomes and a 2.41% late rate, comfortably below the 6% limit. We propose using the $28 for an A/B test with ad_145 in scope_725 to isolate creative performance. Peer ad_10 cannot be validated for borrowing due to missing outcome data. What would change the plan: if ad_145's proxy CTR in the $28 test exceeds ad_09, we would reallocate the remaining $28 to ad_11 in scope_726; if late fulfillment rates exceed 6.0%, we would pull scope_725 funding."
+  }
+}

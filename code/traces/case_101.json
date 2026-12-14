@@ -1,0 +1,104 @@
+{
+  "case_id": "case_101",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-24",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1113"
+    ],
+    "ineligible_scopes": [
+      "scope_1114"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_653",
+      "ad-limit_650"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_1113"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5668,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "latency_ms": 62002,
+      "guard_passed": false,
+      "guard_errors": [
+        "Field 'creative_recommendations' must be a JSON array of objects.",
+        "Field 'comparisons' must be a JSON array of objects.",
+        "Field 'evidence_refs' must be a JSON array of objects.",
+        "rationale must be a non-empty string."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6550,
+      "output_tokens": 1929,
+      "cost_usd": 0.0,
+      "latency_ms": 6031,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id=None.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "llm_allocation_override_discarded": {
+    "llm_allocations": null,
+    "llm_unallocated_budget_usd": null,
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1113"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "baseline_unallocated_budget_usd": 0
+  },
+  "csv_row": {
+    "case_id": "case_101",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1113\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1113\"},\"spend_usd\":709.17,\"qualifying_outcomes\":161,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1113\"},\"spend_usd\":709.17,\"qualifying_outcomes\":161,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_101\",\"element\":\"visual_elements\",\"proposed_change\":\"Use image file 'media/chagee/tiramisu-teas-1-1714832280077078-02.jpg' as the placement creative. This visual features a single served cocoa-topped cup with an ingredient inset, which is compliant. Do not use any two-drink compositions or matcha hero shots, as these violate the LA store ops constraint.\",\"reference\":\"ad_101 visual: media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\",\"reason\":\"The active ad limit (ad-limit_653) requires the creative to show only the Da Hong Pao with Cap, using a single cocoa-topped cup. The chosen image is the only available asset that aligns with this single-cup, cocoa-topped constraint, ensuring compliance while maintaining the winning cost-per-outcome metrics ($4.40).\",\"source_id\":\"ad_101\"},{\"ad_variant_id\":\"ad_101\",\"element\":\"on_screen_text\",\"proposed_change\":\"Carry over a concise on-screen text overlay that specifically highlights 'Da Hong Pao Oolong Tiramisu' and includes a pickup availability indicator (e.g., 'Pickup Today'). Avoid referencing matcha drinks or 'both' drinks.\",\"reference\":\"LA Store Ops Availability Note Constraint\",\"reason\":\"Reinforcing the specific drink name and availability status in the on-screen text helps drive the 'fulfilled_paid_featured_tiramisu_drink_order' outcome while strictly adhering to the 'Da Hong Pao with Cap only' visual mandate.\",\"source_id\":\"campaign_briefs/chagee.md\"},{\"ad_variant_id\":\"ad_102\",\"element\":\"secondary_metric\",\"proposed_change\":\"Monitor cancellation rates closely. While ad_101 has a 5.17% cancellation rate, ad_102 is slightly higher at 5.88%. Given the 8.0% limit, maintain ad_101 as the primary focus to ensure secondary metric health.\",\"reference\":\"secondary-report_2068 (ad_102: 5.88%) vs secondary-report_2069 (ad_101: 5.17%)\",\"reason\":\"Both variants meet the <8% cancellation limit, but ad_101's lower 5.17% rate indicates slightly better pickup fulfillment integrity compared to ad_102's 5.88%.\",\"source_id\":\"secondary-report_2069\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_101\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit paid_pickup_cancellation_rate <= 8.0%, cutoff=2026-07-24.\"},{\"source_id\":\"chagee.md\",\"detail\":\"Campaign brief for campaign_22 (CHAGEE · Sell the new tiramisu teas).\"},{\"source_id\":\"scope_1113\",\"detail\":\"Eligible placement in Los Angeles ($135 cap).\"},{\"source_id\":\"ad-limit_653\",\"detail\":\"Active ad limit for (ad_101, scope_1113) effective 2026-07-23: max_spend_usd=$135.\"},{\"source_id\":\"ad-limit_650\",\"detail\":\"Active ad limit for (ad_102, scope_1113) effective 2026-07-23: max_spend_usd=$135.\"},{\"source_id\":\"delivery_2006\",\"detail\":\"ad_101 ran in scope_1113 on 2026-07-09 with spend=$709.17.\"},{\"source_id\":\"outcome-report_4215\",\"detail\":\"Qualifying outcome report for (ad_101, scope_1113): status=confirmed, outcomes=161.\"},{\"source_id\":\"secondary-report_2069\",\"detail\":\"paid_pickup_cancellation_rate for (ad_101, scope_1113) was 5.17% (21/406).\"},{\"source_id\":\"delivery_2005\",\"detail\":\"ad_102 ran in scope_1113 on 2026-07-09 with spend=$709.17.\"},{\"source_id\":\"outcome-report_4213\",\"detail\":\"Qualifying outcome report for (ad_102, scope_1113): status=confirmed, outcomes=161.\"},{\"source_id\":\"secondary-report_2068\",\"detail\":\"paid_pickup_cancellation_rate for (ad_102, scope_1113) was 5.88% (21/357).\"},{\"source_id\":\"ad_101\",\"detail\":\"ad_101 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "The plan allocates $135 to ad_101 in scope_1113, as it is the only variant with confirmed metrics meeting both the $4.40 cost-per-outcome target and the 5.17% cancellation limit. ad_101 uses the compliant 'single cocoa-topped cup' visual (media/chagee/tiramisu-teas-1-1714832280077078-02.jpg), which strictly follows the LA store ops constraint to feature only the Da Hong Pao with Cap and exclude matcha. The 0.71 point difference in cancellation rates between ad_101 (5.17%) and ad_102 (5.88%) favors maintaining ad_101 for better fulfillment integrity. If the cancellation rate for ad_101 were to exceed 8.0% in the next reporting window, the plan would need to pivot to a non-featured drink creative or adjust the pickup radius to improve fulfillment rates."
+  }
+}

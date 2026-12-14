@@ -1,0 +1,98 @@
+{
+  "case_id": "case_72",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-21",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1097"
+    ],
+    "ineligible_scopes": [
+      "scope_1098"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_1097"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6080,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "latency_ms": 66008,
+      "guard_passed": false,
+      "guard_errors": [
+        "Field 'creative_recommendations' must be a JSON array of objects.",
+        "Field 'comparisons' must be a JSON array of objects.",
+        "Field 'evidence_refs' must be a JSON array of objects.",
+        "rationale must be a non-empty string."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6828,
+      "output_tokens": 3646,
+      "cost_usd": 0.0,
+      "latency_ms": 11188,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "llm_allocation_override_discarded": {
+    "llm_allocations": null,
+    "llm_unallocated_budget_usd": null,
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "baseline_unallocated_budget_usd": 0
+  },
+  "csv_row": {
+    "case_id": "case_72",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"spend_usd\":768.74,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1097\"},\"spend_usd\":768.74,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":6.9,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_85\",\"element\":\"CTA\",\"proposed_change\":\"A/B test the current CTA \\\"Shop Now\\\" against a more descriptive, offer-forward CTA such as \\\"Claim First-Order Offer\\\".\",\"reference\":\"media/flipkart/apparel-first-order-2747340085716616.jpg, ad_85, CTA='Shop Now'\",\"reason\":\"ad_85 currently has a generic 'Shop Now' CTA; the campaign brief centers on a 'first-order offer' in serviceable pin codes, so a more specific CTA is likely to better align the clicker's expectation with the qualifying outcome (first paid, delivered, eligible app order). ad_85 is already the best performer (cost_per_outcome=5.23, delivery_failure=6.25%), so the next test should try to improve it further.\",\"source_id\":\"ad_85\"},{\"ad_variant_id\":\"ad_85\",\"element\":\"Offer framing borrowed from peer Meesho\",\"proposed_change\":\"Adapt the visual framing of peer Meesho ad_91 (first-order offer creative, image 'media/meesho/first-order-offer-953573607005202.jpg') onto ad_85's 600x600 apparel image, keeping ad_85's audience, placement (facebook_feed, Hyderabad iOS), and 'Shop Now' CTA held fixed.\",\"reference\":\"Peer ad_91, media/meesho/first-order-offer-953573607005202.jpg, cta='Shop Now'; reference extract delivery_1984 (ad_91, scope_1096, Hyderabad, 2026-11-10, spend=1387.82, 154 outcomes, cpa≈9.01).\",\"reason\":\"The question asks whether Meesho can set an engagement target for the next creative test. delivery_1984 shows ad_91 achieving 154 first-order outcomes in the same Hyderabad first-time-app-shopper audience; peer audience/market comparability holds for scope_1096 vs scope_1097 (both Hyderabad, first-time app shoppers, clothes with welcome offer), but the secondary delivery-failure metric for ad_91 is 'unavailable' in delivery_1984, so peer CPA (~9.01) should be treated as directional only, not a hard engagement target. Borrowing the first-order offer visual framing from ad_91 is a concrete, testable creative change that aligns with the client's first-order objective.\",\"source_id\":\"ad_91\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_85 baseline: CTA='Shop Now', image media/flipkart/apparel-first-order-2747340085716616.jpg (600x600), scope_1097 Hyderabad iOS\",\"ad_85 variant: CTA='Claim First-Order Offer', same image media/flipkart/apparel-first-order-2747340085716616.jpg, scope_1097 Hyderabad iOS\"],\"varied\":[\"CTA copy ('Shop Now' vs 'Claim First-Order Offer')\"],\"held_fixed\":[\"ad_id ad_85\",\"image asset media/flipkart/apparel-first-order-2747340085716616.jpg\",\"scope_1097 (Hyderabad, first-time app shoppers, clothes with welcome offer, Facebook feed, mobile, iOS, en-IN, 18+)\",\"landing experience and first-order offer mechanics\"],\"decision_rule\":\"Declare a winner if the variant CTA 'Claim First-Order Offer' achieves a lower confirmed cost_per_outcome than ad_85 baseline (5.23 USD) while keeping first_order_delivery_failure_rate <= 10.0% (currently 6.25% for baseline). Otherwise retain the baseline CTA.\",\"estimated_cost_usd\":null,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_85 baseline: apparel image media/flipkart/apparel-first-order-2747340085716616.jpg (600x600), CTA='Shop Now', scope_1097\",\"ad_85 variant with peer-borrowed framing: Meesho ad_91 first-order offer visual style applied to the same apparel image, CTA='Shop Now', scope_1097\"],\"varied\":[\"Visual framing of the first-order offer (Flipkart apparel 600x600 vs Meesho ad_91 first-order offer creative style from media/meesho/first-order-offer-953573607005202.jpg)\"],\"held_fixed\":[\"ad_id ad_85\",\"audience scope_1097 (Hyderabad first-time app shoppers, clothes with welcome offer, Facebook feed, iOS, en-IN, 18+)\",\"CTA 'Shop Now'\",\"first-order offer and qualifying outcome definition\"],\"decision_rule\":\"Use delivery_1984 directional CPA (~9.01 USD, ad_91 in scope_1096 Hyderabad) as a benchmark, not a hard target. Declare the peer-framed variant a win if it beats ad_85 baseline cost_per_outcome of 5.23 USD on confirmed first-order outcomes within the secondary limit (first_order_delivery_failure_rate <= 10%). Since ad_85 already outperforms the peer benchmark, the bar is higher.\",\"estimated_cost_usd\":null,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_72\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit first_order_delivery_failure_rate <= 10.0%, as_of=2026-11-21.\"},{\"source_id\":\"flipkart.md\",\"detail\":\"Campaign brief for campaign_19: Flipkart first app order for eligible new shoppers in Hyderabad/Pune, total budget $670, testing allowance up to $330.\"},{\"source_id\":\"scope_1097\",\"detail\":\"Eligible placement: Hyderabad, first-time app shoppers browsing clothes with welcome offer, Facebook feed, mobile, iOS, en-IN, 18+, max_spend=$120.\"},{\"source_id\":\"delivery_1981\",\"detail\":\"ad_85 delivered in scope_1097 on 2026-11-10, spend=$768.74.\"},{\"source_id\":\"outcome-report_4163\",\"detail\":\"ad_85 / scope_1097 confirmed 147 qualifying outcomes (first paid, delivered, eligible app orders after attributed ad click).\"},{\"source_id\":\"secondary-report_2047\",\"detail\":\"ad_85 / scope_1097 first_order_delivery_failure_rate=6.25% (14/224), within <=10% limit.\"},{\"source_id\":\"delivery_1982\",\"detail\":\"ad_86 delivered in scope_1097 on 2026-11-10, spend=$768.74.\"},{\"source_id\":\"outcome-report_4165\",\"detail\":\"ad_86 / scope_1097 confirmed 119 qualifying outcomes.\"},{\"source_id\":\"secondary-report_2048\",\"detail\":\"ad_86 / scope_1097 first_order_delivery_failure_rate=6.9% (28/406), within <=10% limit.\"},{\"source_id\":\"ad_85\",\"detail\":\"Campaign creative ad_85: image media/flipkart/apparel-first-order-2747340085716616.jpg (600x600), CTA='Shop Now', headline/body_copy not captured.\"},{\"source_id\":\"ad_86\",\"detail\":\"Campaign creative ad_86: image media/flipkart/pet-accessory-first-order-4829636330599991.jpg (600x396), CTA='Shop Now'.\"},{\"source_id\":\"ad_91\",\"detail\":\"Peer Meesho creative ad_91: image media/meesho/first-order-offer-953573607005202.jpg (512x386), CTA='Shop Now', source=peer.\"},{\"source_id\":\"ad_88\",\"detail\":\"Peer Meesho creative ad_88: image media/meesho/returning-shopper-offer-1452758810354364.jpg (512x452), CTA='Shop Now', source=peer.\"},{\"source_id\":\"delivery_1984\",\"detail\":\"Reference extract: ad_91 (Meesho peer) in scope_1096, Hyderabad, 2026-11-10, spend=$1387.82, 154 confirmed qualifying outcomes (directional CPA≈$9.01), secondary_status=unavailable.\"},{\"source_id\":\"delivery_736\",\"detail\":\"ad_91 in scope_273 (Hyderabad, eligible first-time app shoppers), 2026-11-12, spend=$68.00, 13 confirmed outcomes (CPA≈$5.23).\"},{\"source_id\":\"delivery_737\",\"detail\":\"ad_91 in scope_274 (Pune, eligible first-time app shoppers), 2026-11-10, spend=$913.95, 45 confirmed outcomes (CPA≈$20.31).\"},{\"source_id\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"detail\":\"Shared Flipkart apparel first-order image asset (600x600) used across ad_85, ad_87, ad_89, ad_171, ad_189, ad_216, ad_217.\"},{\"source_id\":\"media/meesho/first-order-offer-953573607005202.jpg\",\"detail\":\"Peer Meesho first-order offer image (512x386) used by ad_91.\"}]",
+    "rationale": "We keep the frozen deterministic allocation of $120 to ad_85 in scope_1097 because ad_85 is the confirmed best performer (cost_per_outcome=5.23, delivery_failure_rate=6.25%, both within the <=10% secondary limit) and the full $120 budget is already allocated, leaving $0 unallocated. Meesho's delivery_1984 (ad_91, scope_1096, Hyderabad) provides a directional engagement benchmark of ~$9.01 CPA with 154 first-order outcomes, but its secondary delivery-failure metric is unavailable, so we treat it as directional only and do not set a hard engagement target from it; peer audience comparability holds for the Hyderabad first-time-app-shopper segment. The concrete client spend that still makes sense is the full $120 on ad_85, which already beats the peer benchmark. We borrow one peer idea: adapting the Meesho ad_91 first-order offer visual framing (media/meesho/first-order-offer-953573607005202.jpg) onto ad_85's apparel creative, while also testing a more descriptive CTA ('Claim First-Order Offer' vs 'Shop Now'). What would change the plan: if the next creative test shows ad_85's cost_per_outcome rising above $6.46 (ad_86's confirmed level) or its delivery_failure_rate exceeding 10%, we would reallocate spend to ad_86; if the peer-framed variant or the new CTA beats 5.23 at the same secondary limit, we would adopt the winning variant and re-baseline."
+  }
+}

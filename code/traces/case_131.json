@@ -1,0 +1,68 @@
+{
+  "case_id": "case_131",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1125"
+    ],
+    "ineligible_scopes": [
+      "scope_1126"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_1125"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5878,
+      "output_tokens": 1762,
+      "cost_usd": 0.0,
+      "latency_ms": 5562,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_131",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"spend_usd\":815.2,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":200,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1125\"},\"spend_usd\":815.2,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":160,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"On-screen text / Offer framing\",\"proposed_change\":\"Adapt peer ad_10's bold price-reduction cue \\\"Save $250\\\" as a secondary on-screen text overlay on ad_09's Apple Watch Series 12 creative, while keeping the primary message \\\"The most accurate heart rate sensing in a wearable.\\\" and CTA \\\"Shop Now\\\" fixed.\",\"reference\":\"Peer ad_10 on-screen text: \\\"Save $250\\\"\",\"reason\":\"The question asks to use Best Buy (peer) to set an engagement target/idea. Peer ad_10 uses a concrete, high-salience price-saving hook. Although peer ad_10's outcome metrics are currently unavailable, the creative tactic of pairing a product feature with a clear monetary savings figure is a testable engagement lever that can be validated against ad_09's confirmed 200 net fulfilled units.\",\"source_id\":\"ad_10\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_09 (control: Apple Watch Series 12 creative with \\\"The most accurate heart rate sensing in a wearable.\\\" on-screen text, CTA \\\"Shop Now\\\")\",\"ad_09_v2 (test: ad_09 visual base with added on-screen text \\\"Save $250\\\" inspired by peer ad_10)\"],\"varied\":[\"On-screen text overlay (presence of \\\"Save $250\\\" savings cue)\"],\"held_fixed\":[\"Visual base (media/target/apple-watch-series-12-1413050974101019.jpg)\",\"Audience (Gift buyers checking local pickup dates for Apple products)\",\"Placement (facebook_feed, mobile, iOS)\",\"CTA (Shop Now)\"],\"decision_rule\":\"If ad_09_v2 achieves >= 205 net fulfilled featured Apple units and maintains late_gift_fulfillment_rate <= 4.0% (stricter than the 6.0% limit but above ad_09's 2.7% for safety), adopt the \\\"Save $250\\\" framing. If outcomes drop below 180 or late rate exceeds 6.0%, revert to control.\",\"estimated_cost_usd\":0.0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_131\",\"detail\":\"Objective=max_confirmed_outcomes (net fulfilled featured Apple units), budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%.\"},{\"source_id\":\"delivery_2024\",\"detail\":\"Reference extract requested: Peer ad_10 delivery in Twin Cities (scope_1124) on 2026-12-09, spend=$618.31, outcome_status=unavailable.\"},{\"source_id\":\"ad_09\",\"detail\":\"Campaign creative ad_09: Apple Watch Series 12 image with on-screen text \\\"The most accurate heart rate sensing in a wearable.\\\", CTA \\\"Shop Now\\\".\"},{\"source_id\":\"ad_10\",\"detail\":\"Peer creative ad_10 (Best Buy): Garmin smartwatch with on-screen text \\\"Save $250\\\" and CTA \\\"Shop Now\\\".\"},{\"source_id\":\"outcome-report_4246\",\"detail\":\"Confirmed qualifying outcomes for ad_09 in scope_1125: 200 net fulfilled units.\"},{\"source_id\":\"secondary-report_2083\",\"detail\":\"late_gift_fulfillment_rate for ad_09 in scope_1125: 2.7% (within 6.0% limit).\"},{\"source_id\":\"outcome-report_4248\",\"detail\":\"Confirmed qualifying outcomes for ad_11 in scope_1125: 160 net fulfilled units.\"},{\"source_id\":\"scope_1125\",\"detail\":\"Eligible scope: Twin Cities, Gift buyers checking local pickup dates for Apple products, Facebook/iOS, max_spend_usd=$125.\"}]",
+    "rationale": "The plan allocates the full $125 budget to ad_09 in scope_1125, which delivered the highest confirmed net fulfilled outcomes (200 units) and met the secondary limit (2.7% late fulfillment rate). While peer ad_10 (Best Buy) has unavailable outcome metrics, its \"Save $250\" on-screen text provides a concrete, testable creative adaptation for ad_09 to potentially boost engagement without changing the base visual or CTA. Client spend on ad_09 remains justified by its confirmed performance relative to ad_11 (160 units). What would change the plan: if the proposed test of adding \"Save $250\" to ad_09 yields <180 outcomes or a late fulfillment rate >6.0%, the budget should be re-allocated to ad_11 or a static hold on ad_09."
+  }
+}

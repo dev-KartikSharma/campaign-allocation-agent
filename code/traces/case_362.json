@@ -1,0 +1,69 @@
+{
+  "case_id": "case_362",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-07",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-07",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_874"
+    ],
+    "ineligible_scopes": [
+      "scope_875",
+      "scope_876"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_37",
+      "scope": {
+        "scope_id": "scope_874"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4897,
+      "output_tokens": 1353,
+      "cost_usd": 0.0,
+      "latency_ms": 3297,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_362",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_874\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_874\"},\"spend_usd\":684.08,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_874\"},\"spend_usd\":684.08,\"qualifying_outcomes\":56,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.13,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_37\",\"element\":\"cta\",\"proposed_change\":\"Maintain CTA 'Check trade-in value' which aligns with efficient qualifying trade-in estimate delivery.\",\"reference\":\"cta='Check trade-in value'\",\"reason\":\"ad_37 achieves a superior cost per completed eligible trade-in estimate ($5.70 vs $12.22 for ad_38) while keeping the invalid estimate rate at 5.67%, safely under the 8.0% secondary limit.\",\"source_id\":\"delivery_1656\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_362\",\"detail\":\"Objective=cost_per_outcome, budget=$155, secondary limit invalid_estimate_rate <= 8.0%, cutoff=2026-11-07.\"},{\"source_id\":\"apple.md\",\"detail\":\"Campaign brief for campaign_08 (Apple · Get more shoppers to price a phone trade-in).\"},{\"source_id\":\"scope_874\",\"detail\":\"Eligible placement in California ($155 cap).\"},{\"source_id\":\"delivery_1656\",\"detail\":\"ad_37 ran in scope_874 on 2026-10-23 with spend=$684.08.\"},{\"source_id\":\"outcome-report_3483\",\"detail\":\"Qualifying outcome report for (ad_37, scope_874): status=confirmed, outcomes=120.\"},{\"source_id\":\"secondary-report_1725\",\"detail\":\"invalid_estimate_rate for (ad_37, scope_874) was 5.67% (40/705).\"},{\"source_id\":\"delivery_1657\",\"detail\":\"ad_38 ran in scope_874 on 2026-10-23 with spend=$684.08.\"},{\"source_id\":\"outcome-report_3485\",\"detail\":\"Qualifying outcome report for (ad_38, scope_874): status=confirmed, outcomes=56.\"},{\"source_id\":\"secondary-report_1726\",\"detail\":\"invalid_estimate_rate for (ad_38, scope_874) was 5.13% (28/546).\"}]",
+    "rationale": "Allocated the entire $155 budget to ad_37 in scope_874 (California mobile iOS Facebook feed) because it delivers the most efficient qualified delivery for first completed eligible trade-in estimates at $5.70 per outcome, comfortably satisfying the invalid estimate rate limit of 5.67% <= 8.0%. The primary breakdown that matters is across ad variants within the eligible California scope, where ad_37 outperforms ad_38 ($12.22 per outcome) by more than 50% in cost efficiency. What would change the plan: If updated post-cutoff performance reports or budget reallocations show a shift in trade-in quote completion rates or invalid estimate rates exceeding the 8.0% threshold, budget proportions across ad variants would be re-evaluated."
+  }
+}

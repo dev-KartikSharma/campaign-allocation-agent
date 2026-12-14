@@ -1,0 +1,84 @@
+{
+  "case_id": "case_471",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_152"
+    ],
+    "ineligible_scopes": [
+      "scope_153"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_471"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_153",
+      "scope": {
+        "scope_id": "scope_152"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8308,
+      "output_tokens": 1286,
+      "cost_usd": 0.0,
+      "latency_ms": 11814,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0].held_fixed must be a non-empty list of strings."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8371,
+      "output_tokens": 1349,
+      "cost_usd": 0.0,
+      "latency_ms": 15109,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_471",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_153\",\"scope\":{\"scope_id\":\"scope_152\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_153\",\"scope\":{\"scope_id\":\"scope_152\"},\"spend_usd\":981.6,\"qualifying_outcomes\":184,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":9.2,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_152\"},\"spend_usd\":981.6,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":8.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_153\",\"element\":\"opening headline and visual hook\",\"reference\":\"ad_153 copy/CTA (current CTA)\",\"proposed_change\":\"Keep ad_153's winning offer and CTA (current CTA) and test a clearer eligibility/value opening line against the current headline (ad_153) in a controlled A/B test.\",\"reason\":\"ad_153 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_153\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_471\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Arm B added an opening line: \\\"Check your iPhone model before choosing a Stack Leatherette color.\\\" (ad_153) vs. control with no opening line (ad_33)\"],\"held_fixed\":[\"Audience eligibility: iPhone owners browsing Stack Leatherette colors\",\"Platform and placement: Instagram feed\",\"Delivery dates: 2025-12-14\",\"Media asset: same image carousel\",\"Offer: same product offer\",\"Original body copy: unchanged\",\"CTA label: none in both arms\",\"Total arm spend: $981.6 each\"],\"finding\":\"arm_01 (ad_33, spend=$981.6, outcomes=112): cost_per_outcome=8.76 USD; eligible_case_return_rate=8.74% (72/824, passed <= 10%). arm_02 (ad_153, spend=$981.6, outcomes=184): cost_per_outcome=5.33 USD; eligible_case_return_rate=9.2% (64/696, passed <= 10%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_471\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit eligible_case_return_rate <= 10.0%, cutoff=2026-05-16.\"},{\"source_id\":\"dailyobjects.md\",\"detail\":\"Campaign brief for campaign_07 (DailyObjects · Sell the Stack Leatherette case).\"},{\"source_id\":\"scope_152\",\"detail\":\"Eligible placement in Mumbai ($150 cap).\"},{\"source_id\":\"ab-test_471\",\"detail\":\"Completed A/B comparison reported on 2025-12-23 with 2 arms.\"},{\"source_id\":\"delivery_562\",\"detail\":\"ad_153 ran in scope_152 on 2025-12-14 with spend=$981.6.\"},{\"source_id\":\"outcome-report_1180\",\"detail\":\"Qualifying outcome report for (ad_153, scope_152): status=confirmed, outcomes=184.\"},{\"source_id\":\"secondary-report_652\",\"detail\":\"eligible_case_return_rate for (ad_153, scope_152) was 9.2% (64/696).\"},{\"source_id\":\"delivery_561\",\"detail\":\"ad_33 ran in scope_152 on 2025-12-14 with spend=$981.6.\"},{\"source_id\":\"outcome-report_1178\",\"detail\":\"Qualifying outcome report for (ad_33, scope_152): status=confirmed, outcomes=112.\"},{\"source_id\":\"secondary-report_651\",\"detail\":\"eligible_case_return_rate for (ad_33, scope_152) was 8.74% (72/824).\"},{\"source_id\":\"ad_153\",\"detail\":\"ad_153 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $150 to ad_153 in scope_152 (leaving $0 of $150 unallocated) based on confirmed results by 2026-05-16 that satisfy eligible_case_return_rate <= 10%. The A/B test showed ad_153 achieved cost_per_outcome of $5.33 vs $8.76 for ad_33, making it the clear winner for the next flight in Mumbai."
+  }
+}

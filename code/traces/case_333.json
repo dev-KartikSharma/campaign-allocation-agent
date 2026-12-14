@@ -1,0 +1,86 @@
+{
+  "case_id": "case_333",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_71",
+          "ad_72"
+        ],
+        "effective_on": "2026-05-18",
+        "max_spend_usd": 135.0
+      }
+    ],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1413",
+      "scope_1414"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_550",
+      "ad-limit_551"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1413"
+      },
+      "allocation_usd": 85
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1414"
+      },
+      "allocation_usd": 50
+    }
+  ],
+  "baseline_unallocated_budget_usd": 15,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5282,
+      "output_tokens": 1476,
+      "cost_usd": 0.0,
+      "latency_ms": 27325,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_333",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1413\"},\"allocation_usd\":85},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1414\"},\"allocation_usd\":50}]",
+    "unallocated_budget_usd": "15",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1413\"},\"spend_usd\":677.65,\"qualifying_outcomes\":130,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1414\"},\"spend_usd\":677.65,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_72\",\"element\":\"headline\",\"proposed_change\":\"Test a headline that explicitly names the parlour location first (e.g., 'Visit Amul Parlour in Parbhani') to address the client's question about reducing location errors.\",\"reference\":\"ad_72 (current headline is null/unspecified)\",\"reason\":\"The client specifically asked if showing the correct parlour name first would reduce location errors, which is a valid hypothesis to test given the current invalid_campaign_code_rate is 8.0%.\",\"source_id\":\"ad_72\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_72 current headline (null)\",\"ad_72 headline with parlour name first (e.g., 'Amul Parlour Parbhani')\"],\"varied\":[\"headline text\"],\"held_fixed\":[\"Parbhani audience (scope_1413)\",\"placement\",\"offer\",\"CTA (Learn more)\",\"spend per arm\"],\"decision_rule\":\"Switch to the variant that reduces invalid_campaign_code_rate below 8.0% while maintaining or improving cost_per_outcome.\",\"estimated_cost_usd\":15.0,\"available_for_test_usd\":15,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_333\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit invalid_campaign_code_rate <= 10.0%, cutoff=2026-05-19.\"},{\"source_id\":\"ad-limit_550\",\"detail\":\"Active ad limit for (ad_72, scope_1413) effective 2026-05-18: max_spend_usd=$85.\"},{\"source_id\":\"ad-limit_551\",\"detail\":\"Active ad limit for (ad_71, scope_1414) effective 2026-05-18: max_spend_usd=$65.\"},{\"source_id\":\"secondary-report_2429\",\"detail\":\"invalid_campaign_code_rate for (ad_72, scope_1413) was 8.0% (30/375).\"},{\"source_id\":\"secondary-report_2430\",\"detail\":\"invalid_campaign_code_rate for (ad_71, scope_1414) was 9.09% (15/165).\"},{\"source_id\":\"ad_72\",\"detail\":\"ad_72 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $85 to ad_72 in scope_1413 and $50 to ad_71 in scope_1414, respecting the active shared cap of $135 (effective 2026-05-18) and leaving $15 unallocated. The proposed test uses the remaining $15 to test a headline that front-loads the parlour name to address the client's hypothesis about reducing location errors. What would change the plan: If the test shows a significant reduction in invalid_campaign_code_rate without increasing cost_per_outcome, the unallocated $15 should be fully committed to the winning variant."
+  }
+}

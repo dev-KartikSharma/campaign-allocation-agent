@@ -1,0 +1,69 @@
+{
+  "case_id": "case_255",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-10",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_798"
+    ],
+    "ineligible_scopes": [
+      "scope_797",
+      "scope_799"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_798"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3567,
+      "output_tokens": 1381,
+      "cost_usd": 0.0,
+      "latency_ms": 8453,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_255",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_798\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_798\"},\"spend_usd\":256.68,\"qualifying_outcomes\":40,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_798\"},\"spend_usd\":256.68,\"qualifying_outcomes\":92,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_61\",\"element\":\"cta\",\"proposed_change\":\"Retain the CTA 'Schedule a test post' for the next $135 spend in scope_798, as it has the highest confirmed outcome volume (92 cross-posts) and lowest cost per outcome ($2.79).\",\"reason\":\"ad_61's CTA 'Schedule a test post' directly aligns with the success criterion of a scheduled post reaching publication on two channels, and has outperformed ad_58's identical CTA in volume despite similar failure rates.\",\"source_id\":\"ad_61\"},{\"ad_variant_id\":\"ad_58\",\"element\":\"cta\",\"proposed_change\":\"Do not reallocate spend to ad_58's 'Schedule a test post' CTA without a creative lift, as its cost per outcome ($6.42) is 2.3x higher than ad_61's.\",\"reason\":\"While ad_58 meets the secondary limit with a 9.38% failure rate, its lower outcome count (40 vs 92) makes it less efficient for the primary objective of minimizing cost per first verified two-channel cross-post.\",\"source_id\":\"ad_58\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_255\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit two_channel_publication_failure_rate <= 12.0%, cutoff=2026-04-10.\"},{\"source_id\":\"campaign_briefs/fanout.md\",\"detail\":\"Campaign brief for campaign_13: Success is a scheduled launch post confirmed live on both assigned test channels, counted once per workspace.\"},{\"source_id\":\"scope_798\",\"detail\":\"Eligible placement in US Eastern for small teams with a launch post saved, channel=dashboard_before_channel_connection, $135 cap.\"},{\"source_id\":\"outcome-report_3242\",\"detail\":\"ad_61 generated 92 confirmed first_confirmed_two_channel_cross_post outcomes in scope_798.\"},{\"source_id\":\"secondary-report_1611\",\"detail\":\"ad_61 two_channel_publication_failure_rate was 9.88% (32/324), meeting the <=12% limit.\"},{\"source_id\":\"ad_61\",\"detail\":\"Creative ad_61 uses CTA 'Schedule a test post' to drive the cross-post verification workflow.\"}]",
+    "rationale": "The next $135 should go to ad_61 in scope_798 because it delivered 92 confirmed two-channel cross-posts at $2.79 per outcome, far more efficient than ad_58's 40 outcomes at $6.42, while keeping the publication failure rate at 9.88% within the 12% limit. The breakdown that matters is confirmed outcome volume versus spend: ad_61 generated 2.3x more verified workspaces per dollar than ad_58, indicating its creative and audience combination is more effective at driving the full two-channel confirmation. No new spend is available for testing since the $135 budget is fully allocated to the proven variant. What would change the plan: if ad_61's failure rate were to exceed 12% in the next delivery window, or if a new variant introduced a clearer channel-connection visual (like a 'Both Channels Live' badge) that reduces the 9.88% failure rate, that variant would need to match ad_61's cost-per-outcome benchmark to justify reallocation."
+  }
+}

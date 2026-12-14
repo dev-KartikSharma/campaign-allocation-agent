@@ -1,0 +1,68 @@
+{
+  "case_id": "case_568",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 10,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_627"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_122"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_627"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5704,
+      "output_tokens": 1688,
+      "cost_usd": 0.0,
+      "latency_ms": 5414,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_568",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_627\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_627\"},\"spend_usd\":95.06,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":21,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_627\"},\"spend_usd\":95.06,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":12,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"cta\",\"proposed_change\":\"Replace generic 'Shop Now' CTA with 'Reserve Your Gift Now' to emphasize the promised date constraint and reduce late fulfillment risk.\",\"reference\":\"on-screen text: 'The most accurate heart rate sensing in a wearable.'\",\"reason\":\"While ad_09 shows strong outcomes (21 units), the secondary metric (2.96% late fulfillment) is close to the 6% limit. A more urgent, deadline-aware CTA aligns with the holiday gifting window and targets shoppers who need their order by the promised date.\",\"source_id\":\"ad_09\"},{\"ad_variant_id\":\"ad_09\",\"element\":\"visual_elements\",\"proposed_change\":\"Highlight the brown Milanese loop band and add a small 'In-Stock at Target' badge to reduce cognitive load and confirm availability for the promised date.\",\"reference\":\"on-screen text: 'WATCH SERIES 12'\",\"reason\":\"The minimalist visual is clean but lacks immediate stock/fulfillment reassurance. Adding a subtle availability cue helps convert 'Target Circle members who saved an Apple item for later' without cluttering the creative.\",\"source_id\":\"ad_09\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_09 with CTA 'Shop Now'\",\"ad_09 with CTA 'Reserve Your Gift Now'\"],\"varied\":[\"cta_text\"],\"held_fixed\":[\"creative_image (Apple Watch Series 12 with brown Milanese loop)\",\"scope_627\",\"budget allocation\"],\"decision_rule\":\"Select the arm with higher net fulfilled featured Apple units while maintaining late_gift_fulfillment_rate <= 6.0%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_568\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff=2026-12-16.\"},{\"source_id\":\"target.md\",\"detail\":\"Campaign brief for campaign_02 (Target · Sell more Apple gifts). Decision deadline within 72 hours.\"},{\"source_id\":\"scope_627\",\"detail\":\"Eligible placement in Twin Cities ($125 cap). Audience: Target Circle members who saved an Apple item for later.\"},{\"source_id\":\"ad-limit_122\",\"detail\":\"Active ad limit for (ad_11, scope_627) effective 2026-12-15: max_spend_usd=$62.\"},{\"source_id\":\"delivery_1270\",\"detail\":\"ad_09 ran in scope_627 on 2026-12-05 with spend=$95.06.\"},{\"source_id\":\"outcome-report_2669\",\"detail\":\"Qualifying outcome report for (ad_09, scope_627): status=confirmed, outcomes=21.\"},{\"source_id\":\"secondary-report_1339\",\"detail\":\"late_gift_fulfillment_rate for (ad_09, scope_627) was 2.96% (4/135).\"},{\"source_id\":\"ad_09\",\"detail\":\"Creative summary: Apple Watch Series 12 with brown Milanese loop bands, on-screen text 'The most accurate heart rate sensing in a wearable.'\"},{\"source_id\":\"ad_10\",\"detail\":\"Peer ad: Best Buy Garmin holiday smartwatch with 'Save $250' on-screen text. Audience comparability: Limited (different retailer, different product).\"}]",
+    "rationale": "We commit the full $125 to ad_09 in scope_627 because it has 21 confirmed outcomes (exceeding the 10-unit minimum) and a secondary late fulfillment rate of 2.96% (well within the 6% limit). ad_11 is constrained by a $62 active limit, making it impossible to fund sufficiently under the current budget. The peer ad_10 (Best Buy Garmin) is not directly comparable due to different retailer and product focus. We propose a zero-cost CTA A/B test on ad_09 to further optimize for deadline-aware conversions. What would change the plan: If late_gift_fulfillment_rate for ad_09 exceeds 6% in the next reporting window, we would reallocate to ad_08 (if eligible) or halt funding."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "case_id": "case_43",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 9,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-03-24",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_333"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_71"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_333"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5372,
+      "output_tokens": 1451,
+      "cost_usd": 0.0,
+      "latency_ms": 6919,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_43",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_333\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_333\"},\"spend_usd\":82.98,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_333\"},\"spend_usd\":82.98,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_41\",\"element\":\"cta\",\"proposed_change\":\"Replace 'Learn More' with 'Start Your Switch'\",\"reference\":\"'Learn More'\",\"reason\":\"The 'Learn More' CTA is passive for a campaign focused on reducing friction in switching from another phone brand. A stronger call to action aligns with the campaign goal of making the switch feel easier.\",\"source_id\":\"ad_41\"},{\"ad_variant_id\":\"ad_42\",\"element\":\"cta\",\"proposed_change\":\"Replace 'Learn More' with 'Try Quick Share'\",\"reference\":\"'Learn More'\",\"reason\":\"Since ad_42 features the Quick Share video, a CTA referencing the specific feature will likely drive more relevant clicks from users interested in file sharing.\",\"source_id\":\"ad_42\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_43\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit eligible_fold8_return_rate <= 10.0%, cutoff=2026-03-24.\"},{\"source_id\":\"samsung.md\",\"detail\":\"Campaign brief for campaign_09 (Samsung · Make the Galaxy switch feel easier).\"},{\"source_id\":\"scope_333\",\"detail\":\"Eligible placement in California ($160 cap).\"},{\"source_id\":\"ad-limit_71\",\"detail\":\"Active ad limit for (ad_42, scope_333) effective 2026-03-23: max_spend_usd=$80.\"},{\"source_id\":\"delivery_820\",\"detail\":\"ad_41 ran in scope_333 on 2026-03-13 with spend=$82.98.\"},{\"source_id\":\"outcome-report_1643\",\"detail\":\"Qualifying outcome report for (ad_41, scope_333): status=confirmed, outcomes=20.\"},{\"source_id\":\"secondary-report_889\",\"detail\":\"eligible_fold8_return_rate for (ad_41, scope_333) was 7.14% (4/56).\"},{\"source_id\":\"delivery_821\",\"detail\":\"ad_42 ran in scope_333 on 2026-03-13 with spend=$82.98.\"},{\"source_id\":\"outcome-report_1641\",\"detail\":\"Qualifying outcome report for (ad_42, scope_333): status=confirmed, outcomes=11.\"},{\"source_id\":\"secondary-report_890\",\"detail\":\"eligible_fold8_return_rate for (ad_42, scope_333) was 7.41% (6/81).\"},{\"source_id\":\"delivery_2064\",\"detail\":\"Peer ad_44 ran in scope_1153 with outcome_status=unavailable.\"}]",
+    "rationale": "The plan allocates the entire $160 budget to ad_41 because it has confirmed 20 outcomes and a return rate of 7.14%, both of which satisfy the campaign's minimum outcome and secondary metric limits. ad_42 also meets the secondary limit but is subject to a spend cap, making ad_41 the safer and more efficient choice for the remaining budget. The peer creative from ad_44 has unavailable metrics, so it cannot be validated against the primary goal. What would change the plan: if ad_41's return rate exceeded the 10% limit or if its outcomes were insufficient, the budget would shift to ad_42 or a new test."
+  }
+}

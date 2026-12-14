@@ -1,0 +1,86 @@
+{
+  "case_id": "case_582",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-23",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1347",
+      "scope_1348"
+    ],
+    "ineligible_scopes": [
+      "scope_1346",
+      "scope_1349"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1347"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4331,
+      "output_tokens": 1424,
+      "cost_usd": 0.0,
+      "latency_ms": 17614,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='cmp_001'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1].varied must be a non-empty list of strings."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4426,
+      "output_tokens": 1140,
+      "cost_usd": 0.0,
+      "latency_ms": 10871,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_582",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1347\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1347\"},\"spend_usd\":337.76,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1348\"},\"spend_usd\":337.76,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_72\",\"element\":\"on_screen_text\",\"proposed_change\":\"Add region-specific on-screen text 'Parbhani Parlour' to image to reinforce local relevance\",\"reason\":\"Current creative lacks location-specific messaging; delivery_2328 shows ad_72 performed well in Parbhani scope\",\"source_id\":\"delivery_2328\"},{\"ad_variant_id\":\"ad_71\",\"element\":\"on_screen_text\",\"proposed_change\":\"Add region-specific on-screen text 'Nashik Parlour' to image to reinforce local relevance\",\"reason\":\"Current creative lacks location-specific messaging; delivery_2329 shows ad_71 performed in Nashik scope\",\"source_id\":\"delivery_2329\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_582\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit invalid_campaign_code_rate <= 10.0%, cutoff=2026-05-23.\"},{\"source_id\":\"amul.md\",\"detail\":\"Campaign brief for campaign_16 (Amul · Bring people to a new Amul parlour).\"},{\"source_id\":\"scope_1347\",\"detail\":\"Eligible placement in Parbhani ($150 cap).\"},{\"source_id\":\"scope_1348\",\"detail\":\"Eligible placement in Nashik ($150 cap).\"},{\"source_id\":\"delivery_2328\",\"detail\":\"ad_72 ran in scope_1347 on 2026-05-12 with spend=$337.76.\"},{\"source_id\":\"outcome-report_4889\",\"detail\":\"Qualifying outcome report for (ad_72, scope_1347): status=confirmed, outcomes=60.\"},{\"source_id\":\"secondary-report_2344\",\"detail\":\"invalid_campaign_code_rate for (ad_72, scope_1347) was 7.5% (12/160).\"},{\"source_id\":\"delivery_2329\",\"detail\":\"ad_71 ran in scope_1348 on 2026-05-12 with spend=$337.76.\"},{\"source_id\":\"outcome-report_4891\",\"detail\":\"Qualifying outcome report for (ad_71, scope_1348): status=confirmed, outcomes=44.\"},{\"source_id\":\"secondary-report_2345\",\"detail\":\"invalid_campaign_code_rate for (ad_71, scope_1348) was 7.69% (20/260).\"},{\"source_id\":\"delivery_2331\",\"detail\":\"Reference extract for review as requested in question.\"}]",
+    "rationale": "Allocated $150 to ad_72 in scope_1347 (Parbhani) based on confirmed results by 2026-05-23 showing $5.63 cost per outcome and 7.5% invalid code rate, both within limits. Delivery_2331 serves as the reference benchmark showing ad_72's superior performance in Parbhani versus ad_71's $7.68 cost in Nashik. What would change the plan: if delivery_2331 reveals different performance patterns or if new peer creative insights suggest alternative messaging approaches."
+  }
+}

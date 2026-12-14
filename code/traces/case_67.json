@@ -1,0 +1,82 @@
+{
+  "case_id": "case_67",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_349"
+    ],
+    "ineligible_scopes": [
+      "scope_350"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_349"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3940,
+      "output_tokens": 1340,
+      "cost_usd": 0.0,
+      "latency_ms": 71459,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id=None.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3994,
+      "output_tokens": 1101,
+      "cost_usd": 0.0,
+      "latency_ms": 3341,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_67",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_349\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_349\"},\"spend_usd\":958.08,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"net_value\",\"value\":2401.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_349\"},\"spend_usd\":958.08,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"value\":3745.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_67\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-19.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 (Bose · Sell the Bose Coastal Collection before it sells out).\"},{\"source_id\":\"scope_349\",\"detail\":\"Eligible placement in New York ($155 cap).\"},{\"source_id\":\"delivery_843\",\"detail\":\"ad_123 ran in scope_349 on 2026-05-31 with spend=$958.08.\"},{\"source_id\":\"outcome-report_1696\",\"detail\":\"Qualifying outcome report for (ad_123, scope_349): status=confirmed, outcomes=80.\"},{\"source_id\":\"secondary-report_912\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_349) was 5.74% (28/488).\"},{\"source_id\":\"delivery_844\",\"detail\":\"ad_124 ran in scope_349 on 2026-05-31 with spend=$958.08.\"},{\"source_id\":\"outcome-report_1695\",\"detail\":\"Qualifying outcome report for (ad_124, scope_349): status=confirmed, outcomes=112.\"},{\"source_id\":\"secondary-report_913\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_349) was 6.32% (12/190).\"}]",
+    "rationale": "The $155 is allocated to ad_124 in scope_349 because it generated the highest confirmed net value ($3,745.92) among eligible placements while keeping the return rate at 6.32%, safely under the 8% limit. This directly addresses the client's concern by focusing spend on the variant that delivers the most paid, fulfilled orders after returns. No new tests are proposed as the deterministic baseline provides a clear winner with no unallocated budget."
+  }
+}

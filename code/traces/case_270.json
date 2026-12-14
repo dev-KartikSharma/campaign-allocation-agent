@@ -1,0 +1,69 @@
+{
+  "case_id": "case_270",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-25",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_812",
+      "scope_813"
+    ],
+    "ineligible_scopes": [
+      "scope_814"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_812"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7409,
+      "output_tokens": 1944,
+      "cost_usd": 0.0,
+      "latency_ms": 4885,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_270",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_812\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_812\"},\"spend_usd\":936.88,\"qualifying_outcomes\":49,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_812\"},\"spend_usd\":936.88,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_813\"},\"spend_usd\":936.88,\"qualifying_outcomes\":133,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.58,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_813\"},\"spend_usd\":936.88,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":22.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"visual_elements\",\"proposed_change\":\"Maintain visual layout from media/chagee/tiramisu-teas-1-1714832280077078-01.jpg as it yielded superior efficiency in scope_812.\",\"reference\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"reason\":\"ad_102 achieved a cost per fulfilled order of $8.92 in scope_812 compared to $19.12 for ad_101.\",\"source_id\":\"outcome-report_3290\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_102 with media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"ad_106 with CTA 'Learn More' and media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\"],\"varied\":[\"CTA button ('Learn More')\",\"Creative asset variant\"],\"held_fixed\":[\"Target audience (scope_812)\",\"Daily budget cap\",\"Optimization objective (cost_per_outcome)\"],\"decision_rule\":\"Select the variant achieving the lower cost per fulfilled paid featured-drink order while maintaining paid_pickup_cancellation_rate <= 8.0%.\",\"estimated_cost_usd\":135.0,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_270\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit paid_pickup_cancellation_rate <= 8.0%, cutoff=2026-07-25.\"},{\"source_id\":\"chagee.md\",\"detail\":\"Campaign brief for campaign_22 (CHAGEE · Sell the new tiramisu teas).\"},{\"source_id\":\"scope_812\",\"detail\":\"Eligible placement in Los Angeles mobile iOS ($135 cap).\"},{\"source_id\":\"scope_813\",\"detail\":\"Ineligible/zero-cap desktop placement in Los Angeles ($0 cap).\"},{\"source_id\":\"delivery_1563\",\"detail\":\"ad_102 ran in scope_812 with spend=$936.88.\"},{\"source_id\":\"outcome-report_3290\",\"detail\":\"Qualifying outcome report for (ad_102, scope_812): 105 outcomes at $8.92 cost per outcome.\"},{\"source_id\":\"secondary-report_1632\",\"detail\":\"paid_pickup_cancellation_rate for (ad_102, scope_812) was 5.08%.\"}]",
+    "rationale": "The allocation fully backs ad_102 in scope_812 ($135.0) because it delivers the most efficient qualified cost per fulfilled paid featured-drink order ($8.92) while comfortably meeting the secondary cancellation limit of 5.08% <= 8.0%. The breakdown by placement and device (scope_812 mobile vs. scope_813 desktop) is decisive, as scope_813 enforces a $0 spend cap despite ad_101 showing lower cost there. What would change the plan: If the $0 cap on scope_813 were lifted or additional testing budget allocated, spend could be re-evaluated across device scopes."
+  }
+}

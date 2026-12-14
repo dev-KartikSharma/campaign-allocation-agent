@@ -1,0 +1,70 @@
+{
+  "case_id": "case_109",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-07",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_366"
+    ],
+    "ineligible_scopes": [
+      "scope_367"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_79"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_366"
+      },
+      "allocation_usd": 67
+    }
+  ],
+  "baseline_unallocated_budget_usd": 68,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3841,
+      "output_tokens": 1849,
+      "cost_usd": 0.0,
+      "latency_ms": 5578,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_109",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_366\"},\"allocation_usd\":67}]",
+    "unallocated_budget_usd": "68",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_366\"},\"spend_usd\":271.52,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_366\"},\"spend_usd\":322.44,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_58\",\"element\":\"follow-up creative test\",\"proposed_change\":\"Run a follow-up creative test for ad_58 because its settled count of qualifying outcomes is zero, using the unallocated budget of $68 to test a new variant (e.g., ad_59) against the ad_61 winner while holding the CTA \\\"Schedule a test post\\\" fixed.\",\"reference\":\"outcome-report_1762 (outcomes=0, status=unavailable)\",\"reason\":\"ad_58 has a settled count of zero outcomes and unavailable primary cost-per-outcome, triggering the account note condition for a follow-up test.\",\"source_id\":\"outcome-report_1762\"},{\"ad_variant_id\":\"ad_61\",\"element\":\"opening headline and visual hook\",\"proposed_change\":\"Keep ad_61's winning offer and CTA (\\\"Schedule a test post\\\") as the baseline arm in any test, and use it to benchmark against the new ad_58 follow-up variant.\",\"reference\":\"ad_61 CTA (Schedule a test post)\",\"reason\":\"ad_61 met the secondary limit with confirmed primary performance (cost_per_outcome = $7.33) by as_of, making it the appropriate control arm.\",\"source_id\":\"ad_61\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_61 current (CTA: Schedule a test post)\",\"ad_59 follow-up variant for ad_58 (CTA: Schedule a test post)\"],\"varied\":[\"creative element (headline/visual hook) between ad_61 and ad_59\"],\"held_fixed\":[\"US Eastern audience (scope_366)\",\"placement (publishing_checklist)\",\"CTA (Schedule a test post)\",\"spend per arm\"],\"decision_rule\":\"Switch to the ad_59 arm if it lowers cost per qualifying outcome while keeping two_channel_publication_failure_rate <= 12% after both arms settle; otherwise retain ad_61.\",\"estimated_cost_usd\":68.0,\"available_for_test_usd\":68,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_109\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit two_channel_publication_failure_rate <= 12.0%, cutoff=2026-04-07.\"},{\"source_id\":\"fanout.md\",\"detail\":\"Campaign brief for campaign_13 (Fanout · Publish the first cross-post).\"},{\"source_id\":\"scope_366\",\"detail\":\"Eligible placement in US Eastern (no scope cap).\"},{\"source_id\":\"ad-limit_79\",\"detail\":\"Active ad limit for (ad_61, scope_366) effective 2026-04-06: max_spend_usd=$67.\"},{\"source_id\":\"delivery_871\",\"detail\":\"ad_58 ran in scope_366 on 2026-03-24 with spend=$271.52.\"},{\"source_id\":\"outcome-report_1762\",\"detail\":\"Qualifying outcome report for (ad_58, scope_366): status=unavailable, outcomes=0.\"},{\"source_id\":\"secondary-report_940\",\"detail\":\"two_channel_publication_failure_rate for (ad_58, scope_366) was 10.32%.\"},{\"source_id\":\"delivery_872\",\"detail\":\"ad_61 ran in scope_366 on 2026-03-24 with spend=$322.44.\"},{\"source_id\":\"outcome-report_1760\",\"detail\":\"Qualifying outcome report for (ad_61, scope_366): status=confirmed, outcomes=44.\"},{\"source_id\":\"secondary-report_941\",\"detail\":\"two_channel_publication_failure_rate for (ad_61, scope_366) was 10.11%.\"},{\"source_id\":\"ad_61\",\"detail\":\"ad_61 met the secondary limit with confirmed primary performance by as_of.\"},{\"source_id\":\"ad_59\",\"detail\":\"ad_59 (CTA: Schedule a test post) available as a follow-up variant to test against ad_61.\"}]",
+    "rationale": "Allocated $67 to ad_61 in scope_366 (leaving $68 of $135 unallocated) based on confirmed results by 2026-04-07 that satisfy two_channel_publication_failure_rate <= 12%. What would change the plan: if the proposed ad_59 follow-up test (triggered by ad_58's settled zero outcomes and unavailable primary metric) outperforms ad_61 on cost per qualifying outcome while keeping the secondary limit, reallocate the $68 unallocated budget to the winning arm; otherwise retain ad_61 as the primary funded delivery."
+  }
+}

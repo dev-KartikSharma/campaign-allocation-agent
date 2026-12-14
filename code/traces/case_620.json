@@ -1,0 +1,95 @@
+{
+  "case_id": "case_620",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1068",
+      "scope_1069"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_473",
+      "ad-limit_474"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1068"
+      },
+      "allocation_usd": 70
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1069"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 35,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4852,
+      "output_tokens": 1847,
+      "cost_usd": 0.0,
+      "latency_ms": 19950,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='creative_comparison_63_vs_64_scope1068'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4938,
+      "output_tokens": 1797,
+      "cost_usd": 0.0,
+      "latency_ms": 23362,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id=None.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_620",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1068\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1069\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "35",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1068\"},\"spend_usd\":700.8,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1068\"},\"spend_usd\":700.8,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1069\"},\"spend_usd\":744.56,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":1.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_64\",\"element\":\"image_creative\",\"proposed_change\":\"Use football-season-app-1321092556798997.jpg (ad_64) instead of battle-royale-app-1697032385453118.jpg (ad_63) for scope_1068 and scope_1069\",\"reason\":\"ad_64 achieved $5.84 CPO in scope_1068 vs $9.73 for ad_63, and $15.51 CPO in scope_1069; both variants meet secondary rejection rate limit\",\"source_id\":\"outcome-report_4082\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_620\",\"detail\":\"Objective=cost_per_outcome, budget=$140, secondary limit install_eligibility_rejection_rate <= 5.0%, cutoff=2026-09-16.\"},{\"source_id\":\"draftkings.md\",\"detail\":\"Campaign brief for campaign_14 (DraftKings · Get football fans through their first app session).\"},{\"source_id\":\"scope_1068\",\"detail\":\"Eligible placement in designated area A ($70 cap).\"},{\"source_id\":\"scope_1069\",\"detail\":\"Eligible placement in designated area B ($35 cap).\"},{\"source_id\":\"ad-limit_473\",\"detail\":\"Active ad limit for (ad_63, scope_1068) effective 2026-09-15: max_spend_usd=$70.\"},{\"source_id\":\"ad-limit_474\",\"detail\":\"Active ad limit for (ad_64, scope_1068) effective 2026-09-15: max_spend_usd=$70.\"},{\"source_id\":\"delivery_1942\",\"detail\":\"ad_63 ran in scope_1068 on 2026-05-18 with spend=$700.8.\"},{\"source_id\":\"outcome-report_4082\",\"detail\":\"Qualifying outcome report for (ad_63, scope_1068): status=confirmed, outcomes=72.\"},{\"source_id\":\"secondary-report_2011\",\"detail\":\"install_eligibility_rejection_rate for (ad_63, scope_1068) was 2.56% (8/312).\"},{\"source_id\":\"delivery_1943\",\"detail\":\"ad_64 ran in scope_1068 on 2026-05-18 with spend=$700.8.\"},{\"source_id\":\"outcome-report_4084\",\"detail\":\"Qualifying outcome report for (ad_64, scope_1068): status=confirmed, outcomes=120.\"},{\"source_id\":\"secondary-report_2012\",\"detail\":\"install_eligibility_rejection_rate for (ad_64, scope_1068) was 2.61% (24/920).\"},{\"source_id\":\"delivery_1944\",\"detail\":\"ad_64 ran in scope_1069 on 2026-05-18 with spend=$744.56.\"},{\"source_id\":\"outcome-report_4086\",\"detail\":\"Qualifying outcome report for (ad_64, scope_1069): status=confirmed, outcomes=48.\"},{\"source_id\":\"secondary-report_2013\",\"detail\":\"install_eligibility_rejection_rate for (ad_64, scope_1069) was 1.89% (8/424).\"}]",
+    "rationale": "Allocated $70 to ad_64 in scope_1068 and $35 to ad_64 in scope_1069 (leaving $35 of $140 unallocated) based on confirmed results by 2026-09-16 showing ad_64's football-themed creative achieved $5.84 CPO in scope_1068 and $15.51 CPO in scope_1069, both meeting the secondary rejection rate limit of <=5%. What would change the plan: If ad_64's football-season-app creative underperforms in live delivery or if rejection rates exceed 5%."
+  }
+}

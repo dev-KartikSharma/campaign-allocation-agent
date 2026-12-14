@@ -1,0 +1,87 @@
+{
+  "case_id": "case_521",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-26",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_598"
+    ],
+    "ineligible_scopes": [
+      "scope_599"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_598"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5350,
+      "output_tokens": 1605,
+      "cost_usd": 0.0,
+      "latency_ms": 24317,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0].held_fixed must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='cpn_75_vs_76'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5448,
+      "output_tokens": 1478,
+      "cost_usd": 0.0,
+      "latency_ms": 13194,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='cpn_75_vs_76'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_521",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_598\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_598\"},\"spend_usd\":484.15,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":18.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_598\"},\"spend_usd\":484.15,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"cta\",\"proposed_change\":\"Change CTA from 'Learn More' to 'Book Now'\",\"reason\":\"ad_76 uses 'Book Now' CTA and achieves lower dealer_no_show_rate (16.0% vs 18.0%) while maintaining strong cost_per_outcome\",\"source_id\":\"ad_76\"},{\"ad_variant_id\":\"ad_75\",\"element\":\"media\",\"proposed_change\":\"Replace image with kangoo-electric-test-drive-958576530566999.jpg\",\"reason\":\"ad_76 uses this higher-quality image (23901 bytes vs 14596 bytes) which may improve engagement\",\"source_id\":\"ad_76\"},{\"ad_variant_id\":\"ad_76\",\"element\":\"cta\",\"proposed_change\":\"Change CTA from 'Book Now' to 'Learn More'\",\"reason\":\"ad_75 uses 'Learn More' CTA and achieves lower cost_per_outcome ($4.4 vs $5.7) while meeting dealer_no_show_rate constraint\",\"source_id\":\"ad_75\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_521\",\"detail\":\"Objective=cost_per_outcome, budget=$155, secondary limit dealer_no_show_rate <= 18.0%, cutoff=2026-04-26.\"},{\"source_id\":\"renault.md\",\"detail\":\"Campaign brief for campaign_17 (Renault · Get small fleets to a Kangoo test drive).\"},{\"source_id\":\"scope_598\",\"detail\":\"Eligible placement in Greater London ($155 cap).\"},{\"source_id\":\"delivery_1224\",\"detail\":\"ad_75 ran in scope_598 on 2026-04-05 with spend=$484.15.\"},{\"source_id\":\"outcome-report_2562\",\"detail\":\"Qualifying outcome report for (ad_75, scope_598): status=confirmed, outcomes=110.\"},{\"source_id\":\"secondary-report_1293\",\"detail\":\"dealer_no_show_rate for (ad_75, scope_598) was 18.0% (90/500).\"},{\"source_id\":\"delivery_1225\",\"detail\":\"ad_76 ran in scope_598 on 2026-04-05 with spend=$484.15.\"},{\"source_id\":\"outcome-report_2564\",\"detail\":\"Qualifying outcome report for (ad_76, scope_598): status=confirmed, outcomes=85.\"},{\"source_id\":\"secondary-report_1294\",\"detail\":\"dealer_no_show_rate for (ad_76, scope_598) was 16.0% (68/425).\"}]",
+    "rationale": "Allocated $155 to ad_75 in scope_598 (leaving $0 of $155 unallocated) based on confirmed results by 2026-04-26 that satisfy dealer_no_show_rate <= 18%. ad_75 achieves lower cost_per_outcome ($4.4 vs $5.7) while ad_76 achieves lower dealer_no_show_rate (16.0% vs 18.0%). What would change the plan: if future data shows ad_76's 'Book Now' CTA with higher-quality image consistently outperforms ad_75's 'Learn More' approach on cost_per_outcome while maintaining dealer_no_show_rate <= 18%."
+  }
+}

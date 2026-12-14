@@ -1,0 +1,69 @@
+{
+  "case_id": "case_611",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-09",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1058",
+      "scope_1059"
+    ],
+    "ineligible_scopes": [
+      "scope_1060"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1058"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5783,
+      "output_tokens": 1872,
+      "cost_usd": 0.0,
+      "latency_ms": 8747,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_611",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1058\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1058\"},\"spend_usd\":297.16,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.34,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1058\"},\"spend_usd\":297.16,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1059\"},\"spend_usd\":297.16,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1059\"},\"spend_usd\":297.16,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"creative_brief\",\"proposed_change\":\"Replicate 'Open the starter exercise' CTA and 'review-agent-work-faster' video structure for scope_1058 Northeast iOS mobile\",\"reference\":\"ad_135 CTA 'Open the starter exercise' & video review-agent-work-faster-1594766782215046.mp4\",\"reason\":\"Delivers lowest cost_per_outcome ($3.71) in the eligible Northeast iOS mobile scope.\",\"source_id\":\"delivery_1926\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_611\",\"detail\":\"Objective=cost_per_outcome, budget=$125, secondary limit first_exercise_test_failure_rate <= 12.0%, cutoff=2026-10-09.\"},{\"source_id\":\"cursor.md\",\"detail\":\"Campaign brief for campaign_29 (Cursor · Get developers to review their first Cursor agent change).\"},{\"source_id\":\"scope_1058\",\"detail\":\"Eligible placement in Northeast ($125 cap).\"},{\"source_id\":\"delivery_1926\",\"detail\":\"ad_135 ran in scope_1058 on 2026-04-11 with spend=$297.16.\"},{\"source_id\":\"outcome-report_4049\",\"detail\":\"Qualifying outcome report for (ad_135, scope_1058): status=confirmed, outcomes=80.\"},{\"source_id\":\"secondary-report_1995\",\"detail\":\"first_exercise_test_failure_rate for (ad_135, scope_1058) was 10.34% (12/116).\"},{\"source_id\":\"delivery_1927\",\"detail\":\"ad_136 ran in scope_1058 on 2026-04-11 with spend=$297.16.\"},{\"source_id\":\"outcome-report_4051\",\"detail\":\"Qualifying outcome report for (ad_136, scope_1058): status=confirmed, outcomes=48.\"},{\"source_id\":\"delivery_1928\",\"detail\":\"ad_135 ran in scope_1059 on 2026-04-11 with spend=$297.16.\"},{\"source_id\":\"outcome-report_4053\",\"detail\":\"Qualifying outcome report for (ad_135, scope_1059): status=confirmed, outcomes=44.\"},{\"source_id\":\"delivery_1929\",\"detail\":\"ad_136 ran in scope_1059 on 2026-04-11 with spend=$297.16.\"},{\"source_id\":\"outcome-report_4055\",\"detail\":\"Qualifying outcome report for (ad_136, scope_1059): status=confirmed, outcomes=96.\"}]",
+    "rationale": "The $125 budget is allocated to ad_135 in scope_1058 (US Northeast, mobile, iOS) because it demonstrated the lowest cost_per_outcome ($3.71) among all eligible placements that meet the secondary limit (10.34% failure rate ≤ 12.0%). While ad_136 in scope_1059 (desktop) yielded a lower cost ($3.10), scope_1059 has a maximum spend cap of $0.00, making it ineligible for new spend. The question's focus on 'where to back next spend' is answered by directing the full budget to the only active, cost-efficient delivery."
+  }
+}

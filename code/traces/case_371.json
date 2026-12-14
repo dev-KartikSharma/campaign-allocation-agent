@@ -1,0 +1,68 @@
+{
+  "case_id": "case_371",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-26",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1261"
+    ],
+    "ineligible_scopes": [
+      "scope_1262"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_1261"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4940,
+      "output_tokens": 1826,
+      "cost_usd": 0.0,
+      "latency_ms": 19019,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_371",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"spend_usd\":600.88,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1261\"},\"spend_usd\":600.88,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"offer framing inspired by peer creative\",\"reference\":\"Peer ad_77\",\"proposed_change\":\"Test adapting the incentive/framing cue from peer ad_77 (Ford Pro UK 72-hour test drive) on ad_75 while keeping ad_75's audience, placement, and CTA (Learn More) fixed.\",\"reason\":\"Peer ad_77 uses 'Book Now' CTA versus ad_75's 'Learn More', suggesting a testable CTA/framing shift; peer metrics are directional only due to different audience/window.\",\"source_id\":\"ad_77\"},{\"ad_variant_id\":\"ad_75\",\"element\":\"CTA test inspired by Ford Pro UK peer ads\",\"reference\":\"Peer ad_78\",\"proposed_change\":\"Adopt the 'Learn More' CTA from peer ad_78 (Ford Pro UK E-Transit) to test against ad_75's current 'Learn More' to validate incremental impact, using delivery_2211 as the reference extract for engagement benchmarking.\",\"reason\":\"Peer ad_78 ran in Greater London (delivery_2211) with $85 spend; while outcomes unavailable, its spend level provides a reference benchmark for setting engagement targets in future tests.\",\"source_id\":\"ad_78\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_371\",\"detail\":\"Objective=cost_per_outcome, budget=$155, secondary limit dealer_no_show_rate <= 18.0%, cutoff=2026-04-26.\"},{\"source_id\":\"scope_1261\",\"detail\":\"Eligible placement in Greater London ($155 cap).\"},{\"source_id\":\"delivery_2208\",\"detail\":\"ad_75 ran in scope_1261 on 2026-04-15 with spend=$600.88.\"},{\"source_id\":\"outcome-report_4640\",\"detail\":\"Qualifying outcome report for (ad_75, scope_1261): status=confirmed, outcomes=120.\"},{\"source_id\":\"secondary-report_2239\",\"detail\":\"dealer_no_show_rate for (ad_75, scope_1261) was 14.29% (25/175).\"},{\"source_id\":\"delivery_2209\",\"detail\":\"ad_76 ran in scope_1261 on 2026-04-15 with spend=$600.88.\"},{\"source_id\":\"outcome-report_4642\",\"detail\":\"Qualifying outcome report for (ad_76, scope_1261): status=confirmed, outcomes=88.\"},{\"source_id\":\"secondary-report_2240\",\"detail\":\"dealer_no_show_rate for (ad_76, scope_1261) was 14.06% (27/192).\"},{\"source_id\":\"delivery_2211\",\"detail\":\"Reference extract: peer ad_78 (Ford Pro UK) ran in scope_1260 on 2026-04-15 with spend=$85, outcome_status=unavailable.\"},{\"source_id\":\"ad_77\",\"detail\":\"Peer creative Ford Pro UK with CTA 'Book Now', media=media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg.\"},{\"source_id\":\"ad_78\",\"detail\":\"Peer creative Ford Pro UK with CTA 'Learn More', media=media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg.\"}]",
+    "rationale": "Allocated $155 to ad_75 in scope_1261 based on confirmed cost_per_outcome of $5.01 and dealer_no_show_rate of 14.29% (well under 18% limit). Peer ad_78's delivery_2211 provides a $85 benchmark for future engagement testing, though outcome data is unavailable. What would change the plan: if delivery_2211 had confirmed outcomes, we could set a peer-informed engagement target; with unallocated_budget_usd > 0, we could run the proposed CTA comparison test."
+  }
+}

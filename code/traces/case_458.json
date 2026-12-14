@@ -1,0 +1,83 @@
+{
+  "case_id": "case_458",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_169"
+    ],
+    "ineligible_scopes": [
+      "scope_170"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_458"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_159",
+      "scope": {
+        "scope_id": "scope_169"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5215,
+      "output_tokens": 1593,
+      "cost_usd": 0.0,
+      "latency_ms": 26228,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5261,
+      "output_tokens": 1328,
+      "cost_usd": 0.0,
+      "latency_ms": 13770,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_458",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_159\",\"scope\":{\"scope_id\":\"scope_169\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_159\",\"scope\":{\"scope_id\":\"scope_169\"},\"spend_usd\":728.28,\"qualifying_outcomes\":161,\"primary\":{\"name\":\"net_value\",\"value\":3457.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":7.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_169\"},\"spend_usd\":728.28,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"net_value\",\"value\":1819.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_159\",\"element\":\"opening headline and visual hook\",\"proposed_change\":\"Keep ad_159's winning offer and CTA (Shop now) and test a clearer eligibility/value opening line against the current headline (ad_159) in a controlled A/B test.\",\"reason\":\"ad_159 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_159\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_458\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Arm B added opening line: \\\"Check when the Cozy Cottage playset can arrive before ordering.\\\" vs Arm A control.\"],\"held_fixed\":[\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barnes & Noble control ran on Instagram feed in Northeast on 2026-12-02.\"],\"finding\":\"arm_01 (ad_50, spend=$728.28, outcomes=98): net_value=1819.72 USD; late_gift_delivery_rate=7.14% (43/602, passed <= 8%). arm_02 (ad_159, spend=$728.28, outcomes=161): net_value=3457.72 USD; late_gift_delivery_rate=7.08% (48/678, passed <= 8%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_458\",\"detail\":\"Objective=net_value, budget=$125, secondary limit late_gift_delivery_rate <= 8.0%, cutoff=2026-12-19.\"},{\"source_id\":\"barnes-and-noble.md\",\"detail\":\"Campaign brief for campaign_11 (Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble).\"},{\"source_id\":\"scope_169\",\"detail\":\"Eligible placement in Northeast ($125 cap).\"},{\"source_id\":\"ab-test_458\",\"detail\":\"Completed A/B comparison reported on 2026-12-11 with 2 arms.\"},{\"source_id\":\"delivery_588\",\"detail\":\"ad_159 ran in scope_169 on 2026-12-02 with spend=$728.28.\"},{\"source_id\":\"outcome-report_1232\",\"detail\":\"Qualifying outcome report for (ad_159, scope_169): status=confirmed, outcomes=161.\"},{\"source_id\":\"secondary-report_679\",\"detail\":\"late_gift_delivery_rate for (ad_159, scope_169) was 7.08% (48/678).\"},{\"source_id\":\"delivery_587\",\"detail\":\"ad_50 ran in scope_169 on 2026-12-02 with spend=$728.28.\"},{\"source_id\":\"outcome-report_1230\",\"detail\":\"Qualifying outcome report for (ad_50, scope_169): status=confirmed, outcomes=98.\"},{\"source_id\":\"secondary-report_678\",\"detail\":\"late_gift_delivery_rate for (ad_50, scope_169) was 7.14% (43/602).\"},{\"source_id\":\"ad_159\",\"detail\":\"ad_159 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $125 to ad_159 in scope_169 (leaving $0 of $125 unallocated) based on confirmed results by 2026-12-19 that satisfy late_gift_delivery_rate <= 8%. ad_159 outperformed ad_50 with 161 vs 98 qualifying outcomes and higher net value ($3,457.72 vs $1,819.72). What would change the plan: if new creative variants demonstrate superior net contribution while maintaining late delivery rate under 8%."
+  }
+}

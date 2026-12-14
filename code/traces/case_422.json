@@ -1,0 +1,87 @@
+{
+  "case_id": "case_422",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 9,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-27",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_547"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_111"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_547"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5443,
+      "output_tokens": 1565,
+      "cost_usd": 0.0,
+      "latency_ms": 19204,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0].held_fixed must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_01'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5536,
+      "output_tokens": 1335,
+      "cost_usd": 0.0,
+      "latency_ms": 14572,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_01'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_422",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_547\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_547\"},\"spend_usd\":83.53,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_547\"},\"spend_usd\":83.53,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_01\",\"element\":\"on_screen_text\",\"proposed_change\":\"Add 'Free' to on-screen text to emphasize cost-free nature\",\"reference\":\"on_screen_text: ['Anchoring furniture', 'keeps homes safer']\",\"reason\":\"ad_01 achieved lowest cost per outcome ($4.18) with 20 confirmed outcomes; adding 'Free' could improve CTR while maintaining safety messaging\",\"source_id\":\"ad_01\"},{\"ad_variant_id\":\"ad_05\",\"element\":\"on_screen_text\",\"proposed_change\":\"Add on-screen text overlay to address safety concern shown in visual\",\"reference\":\"on_screen_text: [] (currently empty)\",\"reason\":\"ad_05 shows dresser tipping forward visually but lacks explanatory text; adding text could reduce rejection rate from 9.88% toward the 12% limit\",\"source_id\":\"ad_05\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_422\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit kit_eligibility_rejection_rate <= 12.0%, cutoff=2026-01-27.\"},{\"source_id\":\"ikea.md\",\"detail\":\"Campaign brief for campaign_01 (IKEA · Get the free wall-anchoring kit).\"},{\"source_id\":\"scope_547\",\"detail\":\"Eligible placement in New York City (no scope cap cap).\"},{\"source_id\":\"ad-limit_111\",\"detail\":\"Active ad limit for (ad_05, scope_547) effective 2026-01-26: max_spend_usd=$60.\"},{\"source_id\":\"delivery_1146\",\"detail\":\"ad_01 ran in scope_547 on 2026-01-16 with spend=$83.53.\"},{\"source_id\":\"outcome-report_2393\",\"detail\":\"Qualifying outcome report for (ad_01, scope_547): status=confirmed, outcomes=20.\"},{\"source_id\":\"secondary-report_1215\",\"detail\":\"kit_eligibility_rejection_rate for (ad_01, scope_547) was 9.52% (10/105).\"},{\"source_id\":\"delivery_1147\",\"detail\":\"ad_05 ran in scope_547 on 2026-01-16 with spend=$83.53.\"},{\"source_id\":\"outcome-report_2391\",\"detail\":\"Qualifying outcome report for (ad_05, scope_547): status=confirmed, outcomes=11.\"},{\"source_id\":\"secondary-report_1216\",\"detail\":\"kit_eligibility_rejection_rate for (ad_05, scope_547) was 9.88% (8/81).\"}]",
+    "rationale": "Allocated $120 to ad_01 in scope_547 (leaving $0 of $120 unallocated) based on confirmed results by 2026-01-27 that satisfy kit_eligibility_rejection_rate <= 12%. Applied the minimum threshold of 9 confirmed outcomes. ad_01 achieved 20 confirmed outcomes at $4.18 CPO vs ad_05's 11 outcomes at $7.59 CPO. What would change the plan: If ad_01's rejection rate exceeded 12% or outcomes fell below 9, reallocation to ad_05 or creative iteration would be required."
+  }
+}

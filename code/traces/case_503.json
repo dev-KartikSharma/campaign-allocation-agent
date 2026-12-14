@@ -1,0 +1,70 @@
+{
+  "case_id": "case_503",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-09",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_246"
+    ],
+    "ineligible_scopes": [
+      "scope_247"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_503"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_186",
+      "scope": {
+        "scope_id": "scope_246"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5856,
+      "output_tokens": 3125,
+      "cost_usd": 0.0,
+      "latency_ms": 10666,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_503",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_186\",\"scope\":{\"scope_id\":\"scope_246\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_246\"},\"spend_usd\":324.68,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.68,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_186\",\"scope\":{\"scope_id\":\"scope_246\"},\"spend_usd\":324.68,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":11.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_186\",\"element\":\"CTA button copy\",\"reference\":\"ad_186 CTA 'Learn More' (vs ad_135 CTA 'Open the starter exercise')\",\"proposed_change\":\"Adopt 'Learn More' as the default CTA for Northeast delivery of the agent-change review offer; it is the only variant that paired a lower cost_per_outcome ($3.12 vs $6.76) with a compliant secondary rate (11.46% ≤ 12%).\",\"reason\":\"ad_186's confirmed outcome-report (104 outcomes) and secondary-report (44/384) outperform ad_135 under the same audience, platform, dates, media asset, and spend.\",\"source_id\":\"ab-test_503\"},{\"ad_variant_id\":\"ad_186\",\"element\":\"Opening headline / first line\",\"reference\":\"ad_186 caption opening 'Run the starter tests before submitting your first agent-change review.' vs ad_135 opening 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent's work…'\",\"proposed_change\":\"Isolate the test-first framing ('Run the starter tests before submitting…') from the CTA change by A/B testing two headlines that keep 'Learn More' fixed, so we can claim credit to a single creative edit rather than a two-variable change.\",\"reason\":\"The team's current claim credits 'a single creative edit', but ab-test_503 varied both the opening line and the CTA; only a follow-up test can separate the two effects.\",\"source_id\":\"ab-test_503\"},{\"ad_variant_id\":null,\"element\":\"Repeat-to-West-Coast replication check\",\"reference\":\"scope_247 (US West Coast, same audience, same LinkedIn desktop channel) is currently ineligible (max_spend null) in case_503\",\"proposed_change\":\"Before replicating ad_186 to the West Coast, obtain an eligibility/scope re-open and run a small holdout of ad_135 in scope_247 to confirm the 'Learn More' CTA effect transfers outside Northeast (different developer density, time-zone, and repo-setup friction).\",\"reason\":\"The question asks 'where could we repeat it?'; the only other named region in the brief is West Coast, but scope_247 is ineligible, so the claim of portability is untested.\",\"source_id\":\"scope_247\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_503\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Arm A (ad_135) caption opens 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent's work…' with CTA 'Open the starter exercise'.\",\"Arm B (ad_186) caption opens 'Run the starter tests before submitting your first agent-change review.' with CTA 'Learn More'.\"],\"held_fixed\":[\"Both arms shared audience eligibility ('Developers setting up the assigned Cursor starter repo'), LinkedIn feed desktop placement, delivery dates 2026-08-03, media asset (review-agent-work-faster-1594766782215046.mp4), offer, original body copy, and total arm spend ($324.68 each) in scope_246.\"],\"finding\":\"arm_01 (ad_135): cost_per_outcome=$6.76 (48 outcomes), first_exercise_test_failure_rate=10.68% (33/309), meets ≤12% limit. arm_02 (ad_186): cost_per_outcome=$3.12 (104 outcomes), first_exercise_test_failure_rate=11.46% (44/384), meets ≤12% limit. Relative lift = (6.76−3.12)/6.76 ≈ 53.8% lower cost per qualifying review for arm_02.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Variant 1: ad_186 as-is — caption 'Run the starter tests before submitting your first agent-change review.' + CTA 'Learn More' + media review-agent-work-faster-1594766782215046.mp4\",\"Variant 2: same media, same CTA 'Learn More', but caption opening reverted to 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent's work…' (i.e., only the opening-line edit is held fixed at the control text while CTA stays 'Learn More')\"],\"varied\":[\"Opening caption line: 'Run the starter tests before submitting your first agent-change review.' (Variant 1) vs 'Run one prompt across multiple models. Pick the best output, then ship. Review your agent's work…' (Variant 2)\"],\"held_fixed\":[\"CTA 'Learn More' in both variants\",\"Video asset media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"Audience 'Developers setting up the assigned Cursor starter repo' in scope_246\",\"LinkedIn feed, desktop, en-US, 18-24\",\"Equal split of the $125 budget, same delivery dates\"],\"decision_rule\":\"Declare the single-edit claim valid only if Variant 1 (test-first line) beats Variant 2 (model-prompt line) on cost_per_outcome with first_exercise_test_failure_rate still ≤12%; otherwise the improvement is attributable to the CTA change from 'Open the starter exercise' to 'Learn More' rather than the headline.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_503\",\"detail\":\"Objective=cost_per_outcome, success=first_submitted_review_of_passing_agent_change, budget=$125, secondary first_exercise_test_failure_rate ≤ 12%, as_of=2026-10-09.\"},{\"source_id\":\"campaign_29\",\"detail\":\"Cursor campaign to get developers to review their first Cursor agent change in a supplied starter repository.\"},{\"source_id\":\"cursor.md\",\"detail\":\"Campaign brief: primary metric=cost per first verified agent-change review; one review counts only when the assigned change passes the exercise tests and the review is submitted.\"},{\"source_id\":\"scope_246\",\"detail\":\"Eligible Northeast LinkedIn desktop scope, max_spend_usd=125, audience='Developers setting up the assigned Cursor starter repo', age 18-24.\"},{\"source_id\":\"scope_247\",\"detail\":\"West Coast counterpart scope currently ineligible (eligible=0, max_spend null), blocking a replication test outside Northeast.\"},{\"source_id\":\"ab-test_503\",\"detail\":\"Reported 2026-08-12; arm_01=ad_135 (CTA 'Open the starter exercise', multi-model headline), arm_02=ad_186 (CTA 'Learn More', test-first headline); shared media asset and spend.\"},{\"source_id\":\"delivery_704\",\"detail\":\"ad_135 delivery in scope_246, spend=$324.68.\"},{\"source_id\":\"delivery_705\",\"detail\":\"ad_186 delivery in scope_246, spend=$324.68.\"},{\"source_id\":\"outcome-report_1464\",\"detail\":\"ad_135 qualifying outcomes=48 (confirmed).\"},{\"source_id\":\"outcome-report_1466\",\"detail\":\"ad_186 qualifying outcomes=104 (confirmed).\"},{\"source_id\":\"secondary-report_802\",\"detail\":\"ad_135 first_exercise_test_failure_rate=10.68% (33/309), status confirmed.\"},{\"source_id\":\"secondary-report_803\",\"detail\":\"ad_186 first_exercise_test_failure_rate=11.46% (44/384), status confirmed.\"},{\"source_id\":\"ad_186\",\"detail\":\"Creative summary: CTA 'Learn More'; media media/cursor/review-agent-work-faster-1594766782215046.mp4; no on-screen text or video segment metrics available in cached summary.\"},{\"source_id\":\"ad_135\",\"detail\":\"Creative summary: CTA 'Open the starter exercise'; media media/cursor/review-agent-work-faster-1594766782215046.mp4; no on-screen text or video segment metrics available.\"},{\"source_id\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"detail\":\"Shared video asset used by both ab-test_503 arms; 705,324 bytes; vision_analyzed=false, so no segment-level visual evidence to isolate the creative edit.\"}]",
+    "rationale": "We keep the frozen $125 allocation on ad_186 in scope_246 because it is the only variant whose confirmed metrics (cost_per_outcome $3.12, 104 outcomes, secondary 11.46% ≤ 12%) beat ad_135 ($6.76, 48 outcomes, 10.68%) under identical spend and media. The team can claim that the 'Learn More' CTA plus test-first headline combination drove a ~54% reduction in cost per qualifying review, but the account team's 'single creative edit' attribution is not yet supported: ab-test_503 varied two elements (opening line and CTA) at once, and no peer or secondary report isolates them. We therefore propose a follow-up A/B that holds 'Learn More' fixed and swaps only the opening line to confirm which single edit carries the credit. Replication to the West Coast is currently blocked because scope_247 is ineligible with max_spend null; the plan changes only if a new eligibility is granted or a new test slot with budget opens."
+  }
+}

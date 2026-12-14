@@ -1,0 +1,82 @@
+{
+  "case_id": "case_604",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-21",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_643",
+      "scope_644"
+    ],
+    "ineligible_scopes": [
+      "scope_645"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_644"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4211,
+      "output_tokens": 1783,
+      "cost_usd": 0.0,
+      "latency_ms": 5566,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] proposed arm=\"New Variant A (CTA: 'Find the Nashik Parlour & Show Code' + media/amul/nashik-scooping-parlour-1931441694681199.jpg)\" is a generic placeholder; name a concrete ad_id, copy/CTA quote, visual detail, or timestamp."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4321,
+      "output_tokens": 2075,
+      "cost_usd": 0.0,
+      "latency_ms": 6675,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_604",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_644\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_643\"},\"spend_usd\":165.21,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_644\"},\"spend_usd\":165.21,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"element\":\"cta\",\"proposed_change\":\"Replace generic CTA 'Learn more' with action-specific CTA 'Show Code at Counter' to directly link to receipt verification step and reduce invalid code entries.\",\"reference\":\"ad_71 CTA='Learn more' vs. ad_188 CTA='Learn more'\",\"reason\":\"ad_71 has the lowest cost_per_outcome ($3.93) and lowest invalid_code_rate (6.67%). The generic 'Learn more' does not prepare the user for the required 'verified by store receipt' step, contributing to the 6.67% invalid code rate. A receipt-focused CTA should further lower invalid codes by setting correct expectations at the point of engagement.\",\"source_id\":\"ad_71\"},{\"ad_variant_id\":\"ad_72\",\"element\":\"visual_elements\",\"proposed_change\":\"Swap the Parbhani parlour image (media/amul/parbhani-parlour-1705825387657865.jpg, 600x600) with the Nashik scooping parlour image (media/amul/nashik-scooping-parlour-1931441694681199.jpg, 480x600) for the scope_643 delivery if reallocation to ad_72 occurs.\",\"reference\":\"ad_72 uses media/amul/parbhani-parlour-1705825387657865.jpg\",\"reason\":\"ad_72 in scope_643 has the higher cost_per_outcome ($5.51) and invalid_code_rate (8.0%) compared to ad_71. The Nashik visual used in the winning ad_71 shows active scooping, which may better communicate 'participating parlour' than the generic Parbhani storefront, potentially lifting conversion and reducing invalid codes if the budget is shifted.\",\"source_id\":\"media/amul/parbhani-parlour-1705825387657865.jpg\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_71 with CTA 'Learn more'\",\"ad_188 with CTA 'Learn more'\"],\"varied\":[\"cta_copy ('Learn more' vs. 'Show Code at Counter' for ad_188)\"],\"held_fixed\":[\"image (media/amul/nashik-scooping-parlour-1931441694681199.jpg)\",\"scope (scope_644: Nashik, Android mobile, 35-44, en-IN)\",\"budget ($75 per arm)\"],\"decision_rule\":\"Select arm with lower invalid_campaign_code_rate; if tie, select arm with lower cost_per_outcome.\",\"estimated_cost_usd\":150,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_71 with image 'media/amul/nashik-scooping-parlour-1931441694681199.jpg'\",\"ad_74 with image 'media/amul/nashik-scooping-parlour-1931441694681199.jpg'\"],\"varied\":[\"ad_variant_id (ad_71 vs. ad_74) to isolate delivery/code generation differences\"],\"held_fixed\":[\"image (media/amul/nashik-scooping-parlour-1931441694681199.jpg)\",\"CTA ('Learn more')\",\"scope (scope_644)\"],\"decision_rule\":\"If ad_71 and ad_74 share the same creative, compare their outcome and secondary rates to isolate delivery-level variance; if ad_74 underperforms, freeze ad_71.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_604\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit invalid_campaign_code_rate <= 10.0%, cutoff=2026-05-21.\"},{\"source_id\":\"amul.md\",\"detail\":\"Campaign brief for campaign_16 (Amul · Bring people to a new Amul parlour).\"},{\"source_id\":\"scope_643\",\"detail\":\"Eligible placement in Parbhani (tablet iPadOS, $150 cap).\"},{\"source_id\":\"scope_644\",\"detail\":\"Eligible placement in Nashik (mobile Android, no cap).\"},{\"source_id\":\"delivery_1295\",\"detail\":\"ad_72 ran in scope_643 with spend=$165.21.\"},{\"source_id\":\"outcome-report_2726\",\"detail\":\"Qualifying outcome report for (ad_72, scope_643): outcomes=30.\"},{\"source_id\":\"secondary-report_1364\",\"detail\":\"invalid_campaign_code_rate for (ad_72, scope_643) was 8.0%.\"},{\"source_id\":\"delivery_1296\",\"detail\":\"ad_71 ran in scope_644 with spend=$165.21.\"},{\"source_id\":\"outcome-report_2725\",\"detail\":\"Qualifying outcome report for (ad_71, scope_644): outcomes=42.\"},{\"source_id\":\"secondary-report_1365\",\"detail\":\"invalid_campaign_code_rate for (ad_71, scope_644) was 6.67%.\"},{\"source_id\":\"ad_71\",\"detail\":\"Creative summary: CTA='Learn more', image=media/amul/nashik-scooping-parlour-1931441694681199.jpg.\"},{\"source_id\":\"ad_72\",\"detail\":\"Creative summary: CTA='Learn more', image=media/amul/parbhani-parlour-1705825387657865.jpg.\"}]",
+    "rationale": "The $150 budget is fully allocated to ad_71 in scope_644 because it has the confirmed lowest cost_per_outcome ($3.93) and meets the secondary limit with the lowest invalid_campaign_code_rate (6.67%). The disagreement between 'parlour directions' taps (ad_72, $5.51) and 'final result' (ad_71, $3.93) is resolved by prioritizing ad_71; the 8.0% invalid code rate for ad_72 versus 6.67% for ad_71 suggests ad_72's Parbhani visual or delivery is causing more code errors, so ad_71 is retained. No new test is funded ($0 unallocated), but a zero-cost comparison between ad_71 and ad_74 is proposed to isolate delivery-level variance on the same Nashik creative. What would change the plan: if ad_74's outcome data showed a significantly lower invalid_campaign_code_rate than ad_71 (e.g., <4%), budget would shift to ad_74; if scope_643's cap were increased, a funded A/B test between ad_72 and a new Parbhani variant with a 'Show Code at Counter' CTA would be initiated."
+  }
+}

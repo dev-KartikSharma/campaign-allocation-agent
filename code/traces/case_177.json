@@ -1,0 +1,68 @@
+{
+  "case_id": "case_177",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 11,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_408"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_89"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_408"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4118,
+      "output_tokens": 1898,
+      "cost_usd": 0.0,
+      "latency_ms": 7173,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_177",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_408\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_408\"},\"spend_usd\":119.68,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"net_value\",\"value\":452.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_408\"},\"spend_usd\":119.68,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"net_value\",\"value\":218.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.68,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"CTA capitalization\",\"proposed_change\":\"Standardize to \\\"Shop now\\\" (lowercase 'n') instead of \\\"Shop Now\\\"\",\"reference\":\"\\\"Shop now\\\" (ad_50 CTA)\",\"reason\":\"The confirmed winner ad_50 (22 outcomes, $452.32 net) uses \\\"Shop now\\\", while ad_51 (13 outcomes, $218.32 net) uses \\\"Shop Now\\\". The creative differences are limited to video asset, delivery window, and CTA text. Standardizing CTA casing reduces creative variables and aligns with the confirmed high-performer.\",\"source_id\":\"ad_50\"},{\"ad_variant_id\":null,\"element\":\"Video asset selection\",\"proposed_change\":\"Prioritize calico-critters-cozy-cottage-1540755104503237.mp4 over calico-critters-country-home-1589523562945412.mp4 for the Cozy Cottage audience segment\",\"reference\":\"media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\",\"reason\":\"The Cozy Cottage video asset (510.8 KB) is associated with the confirmed winner ad_50, while the Country Home video (931.0 KB) is associated with the lower-performing ad_51. For a gift-comparison audience, the smaller, faster-loading Cozy Cottage asset may improve delivery speed.\",\"source_id\":\"ad_50\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_177\",\"detail\":\"Objective=net_value, budget=$125, secondary limit late_gift_delivery_rate <= 8.0%, min confirmed outcomes=11, cutoff=2026-12-16.\"},{\"source_id\":\"barnes-and-noble.md\",\"detail\":\"Campaign brief for campaign_11: Sell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble; target adult gift shoppers in US Northeast/Midwest.\"},{\"source_id\":\"scope_408\",\"detail\":\"Eligible placement in Northeast ($125 cap), YouTube in-feed, iPadOS, 45-54 en-US adults comparing Cozy Cottage and Country Home.\"},{\"source_id\":\"ad-limit_89\",\"detail\":\"Active ad limit for ad_51 in scope_408: max_spend_usd=$62, effective 2026-12-15. This constrains ad_51 but does not affect the ad_50 allocation.\"},{\"source_id\":\"delivery_935\",\"detail\":\"ad_50 ran in scope_408 on 2026-12-05 with spend=$119.68.\"},{\"source_id\":\"outcome-report_1911\",\"detail\":\"Qualifying outcome report for ad_50 in scope_408: status=confirmed, outcomes=22 (>=11 threshold). Net value $452.32.\"},{\"source_id\":\"secondary-report_1004\",\"detail\":\"late_gift_delivery_rate for ad_50 in scope_408 was 6.06% (6/99), meeting the <=8.0% limit.\"},{\"source_id\":\"delivery_936\",\"detail\":\"ad_51 ran in scope_408 on 2026-12-05 with spend=$119.68.\"},{\"source_id\":\"outcome-report_1909\",\"detail\":\"Qualifying outcome report for ad_51 in scope_408: status=confirmed, outcomes=13 (>=11 threshold). Net value $218.32.\"},{\"source_id\":\"secondary-report_1005\",\"detail\":\"late_gift_delivery_rate for ad_51 in scope_408 was 5.68% (5/88), meeting the <=8.0% limit.\"},{\"source_id\":\"ad_50\",\"detail\":\"Ad variant ad_50: CTA \\\"Shop now\\\", media calico-critters-cozy-cottage-1540755104503237.mp4, no video segments reported.\"},{\"source_id\":\"ad_51\",\"detail\":\"Ad variant ad_51: CTA \\\"Shop Now\\\", media calico-critters-country-home-1589523562945412.mp4, no video segments reported.\"}]",
+    "rationale": "The plan commits the full $125 to ad_50 in scope_408, the confirmed winner with 22 qualifying outcomes ($452.32 net) and a compliant late delivery rate of 6.06%. ad_51 is excluded from the funded slot due to its lower net value ($218.32) and the active $62 ad limit (ad-limit_89), while the $125 budget fully utilizes ad_50's confirmed capacity. No A/B tests or peer comparisons are available, so the decision rests on confirmed outcome and secondary-metric performance. What would change the plan: if ad_50's late_gift_delivery_rate crossed the 8% limit on a post-cutoff re-run, or if a new ad variant with a confirmed outcome count >=11 and higher net value became eligible for scope_408 before the booking deadline, the allocation would shift to that new variant."
+  }
+}

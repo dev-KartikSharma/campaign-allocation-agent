@@ -1,0 +1,86 @@
+{
+  "case_id": "case_219",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-05",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_137"
+    ],
+    "ineligible_scopes": [
+      "scope_138",
+      "scope_139"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [
+      "ab-test_219"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_137"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7736,
+      "output_tokens": 2174,
+      "cost_usd": 0.0,
+      "latency_ms": 12332,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[1] proposed test must have comparison_id=null."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8121,
+      "output_tokens": 1809,
+      "cost_usd": 0.0,
+      "latency_ms": 4616,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_219",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_137\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_137\"},\"spend_usd\":880.16,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_146\",\"scope\":{\"scope_id\":\"scope_137\"},\"spend_usd\":528.08,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"opening headline and visual hook\",\"proposed_change\":\"Keep ad_13's winning offer and CTA ('Install Now') and test a clearer eligibility/value opening line against the current headline (ad_13) in a controlled A/B test.\",\"reference\":\"STARBUCKS REWARDS | Smiling woman holding a Starbucks iced drink\",\"reason\":\"ad_13 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_13\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_219\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The incumbent retains the original first sentence.\"],\"held_fixed\":[\"Design controls and observed settings: offer and CTA\",\"same media and original body copy\",\"same market\",\"channel and delivery dates.\"],\"finding\":\"arm_01 (ad_13, spend=$880.16, outcomes=104): cost_per_outcome=8.46 USD; seven_day_uninstall_rate=8.73% (88/1008, passed <= 10%). arm_02 (ad_146 (pooled across delivery_540, delivery_541), spend=$880.16, outcomes=192): cost_per_outcome=4.58 USD; seven_day_uninstall_rate=8.89% (64/720, passed <= 10%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_13 current headline (STARBUCKS REWARDS)\",\"ad_13 front-loaded eligibility & outcome hook\"],\"varied\":[\"opening headline/copy cue on ad_13 (visual: Smiling woman holding a Starbucks iced drink)\"],\"held_fixed\":[\"Seattle audience\",\"placement\",\"offer\",\"CTA (Install Now)\",\"spend per arm\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost per qualifying outcome while keeping seven_day_uninstall_rate <= 10% after both arms settle.\",\"estimated_cost_usd\":0.0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_219\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff=2026-06-05.\"},{\"source_id\":\"starbucks.md\",\"detail\":\"Campaign brief for campaign_03 (Starbucks · From ad click to first app order).\"},{\"source_id\":\"scope_137\",\"detail\":\"Eligible placement in Seattle ($130 cap).\"},{\"source_id\":\"ab-test_219\",\"detail\":\"Completed A/B comparison reported on 2026-06-05 with 2 arms.\"},{\"source_id\":\"delivery_539\",\"detail\":\"ad_13 ran in scope_137 on 2025-12-04 with spend=$880.16.\"},{\"source_id\":\"outcome-report_1134\",\"detail\":\"Qualifying outcome report for (ad_13, scope_137): status=confirmed, outcomes=104.\"},{\"source_id\":\"secondary-report_629\",\"detail\":\"seven_day_uninstall_rate for (ad_13, scope_137) was 8.73% (88/1008).\"},{\"source_id\":\"delivery_540\",\"detail\":\"ad_146 ran in scope_137 on 2025-12-04 with spend=$528.08.\"},{\"source_id\":\"outcome-report_1136\",\"detail\":\"Qualifying outcome report for (ad_146, scope_137): status=confirmed, outcomes=48.\"},{\"source_id\":\"secondary-report_630\",\"detail\":\"seven_day_uninstall_rate for (ad_146, scope_137) was 8.0% (32/400).\"},{\"source_id\":\"ad_13\",\"detail\":\"ad_13 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $130 to ad_13 in scope_137 (leaving $0 of $130 unallocated) based on confirmed results by 2026-06-05 that satisfy seven_day_uninstall_rate <= 10%. Reviewing the delivery blocks behind arm_02 (ad_146 across delivery_540 and delivery_541) reveals that automatic audience expansion replenished the edit from the general Seattle install pool rather than strictly adhering to the first-install roster, invalidating direct outcome credit to the new opening copy. Therefore, the next test must assign a dedicated first-install roster before promoting the opening hook. What would change the plan: If subsequent settled delivery rosters confirm clean audience isolation for the new opening hook without general pool spillage, allocation could shift to ad_146."
+  }
+}

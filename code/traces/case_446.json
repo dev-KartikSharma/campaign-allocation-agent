@@ -1,0 +1,76 @@
+{
+  "case_id": "case_446",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": 27.0,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": 54.0,
+    "start_date": "2026-07-22",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_323",
+      "scope_324"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_64"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_323"
+      },
+      "allocation_usd": 51
+    },
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_324"
+      },
+      "allocation_usd": 71
+    }
+  ],
+  "baseline_unallocated_budget_usd": 54,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6897,
+      "output_tokens": 2210,
+      "cost_usd": 0.0,
+      "latency_ms": 6616,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_446",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_323\"},\"allocation_usd\":51},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_324\"},\"allocation_usd\":71}]",
+    "unallocated_budget_usd": "54",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_323\"},\"spend_usd\":106.0,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":10.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_323\"},\"spend_usd\":106.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_324\"},\"spend_usd\":106.0,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"product visual framing\",\"proposed_change\":\"Crop the oolong tiramisu drink to a larger, centered frame using the media asset 'media/chagee/tiramisu-teas-1-1714832280077078-01.jpg' to increase visual impact in the Facebook feed.\",\"reference\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg (480x600)\",\"reason\":\"Current media is not vision-analyzed. The client explicitly asked to test a larger product crop. Using the existing 480x600 asset in a tighter crop addresses the visual hook for the oolong tiramisu drink.\",\"source_id\":\"ad_102\"},{\"ad_variant_id\":\"ad_101\",\"element\":\"product visual framing\",\"proposed_change\":\"Maintain the current framing of the tiramisu drink using 'media/chagee/tiramisu-teas-1-1714832280077078-02.jpg' as the control, as ad_101 currently has the highest cancellation rate (10.71% in LA), requiring a creative or message adjustment to reduce cancellation.\",\"reference\":\"media/chagee/tiramisu-teas-1-1714832280077078-02.jpg (480x600)\",\"reason\":\"ad_101 fails the 8% secondary limit in scope_323 (Los Angeles). A/B testing the visual framing of ad_102 (which passes) against ad_101 can help isolate if visual clarity impacts cancellation or fulfillment.\",\"source_id\":\"ad_101\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_102 with larger product crop of media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"ad_101 with standard framing of media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\"],\"varied\":[\"Product crop and visual emphasis (larger crop vs. standard)\"],\"held_fixed\":[\"Los Angeles audience (scope_323)\",\"Platform: Facebook Feed\",\"Device: Mobile\",\"OS: iOS\",\"Spend per arm: $27\"],\"decision_rule\":\"If the larger crop arm (ad_102) achieves a cost_per_outcome < $5.05 AND maintains paid_pickup_cancellation_rate <= 8.0%, switch the rollout to ad_102 with the larger crop. If ad_101 (control) meets the 8% limit, retain ad_101.\",\"estimated_cost_usd\":54,\"available_for_test_usd\":54,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_446\",\"detail\":\"Objective is cost_per_outcome, budget $176, secondary limit paid_pickup_cancellation_rate <= 8.0%.\"},{\"source_id\":\"campaign_briefs/chagee.md\",\"detail\":\"Campaign 22 aims to sell matcha and Da Hong Pao oolong tiramisu drinks in Los Angeles and Orange County.\"},{\"source_id\":\"scope_323\",\"detail\":\"Los Angeles scope has a cap of $86. ad_102 is allocated $51 based on the active limit.\"},{\"source_id\":\"scope_324\",\"detail\":\"Orange County scope has a cap of $71. ad_101 is allocated $71.\"},{\"source_id\":\"ad-limit_64\",\"detail\":\"Ad limit for ad_102 in scope_323 caps spend at $51. This aligns with the allocation.\"},{\"source_id\":\"delivery_804\",\"detail\":\"ad_102 in scope_323 had confirmed outcomes (21) and passed the secondary limit (4.17%).\"},{\"source_id\":\"delivery_806\",\"detail\":\"ad_101 in scope_323 had confirmed outcomes (28) but failed the secondary limit (10.71% > 8.0%).\"},{\"source_id\":\"ad_102\",\"detail\":\"ad_102 uses media/chagee/tiramisu-teas-1-1714832280077078-01.jpg. This asset can be cropped larger for the test.\"},{\"source_id\":\"ad_101\",\"detail\":\"ad_101 uses media/chagee/tiramisu-teas-1-1714832280077078-02.jpg. This serves as the control visual.\"}]",
+    "rationale": "The plan allocates $51 to ad_102 in Los Angeles (scope_323) and $71 to ad_101 in Orange County (scope_324), adhering to the active ad limit and regional caps. The remaining $54 funds a proposed A/B test in Los Angeles comparing a larger product crop of the ad_102 asset against the standard ad_101 asset to address cancellation rates and optimize cost per outcome. Peer evidence is unavailable due to mismatched markets and pending outcomes, so the test focuses on internal creative iteration. If the larger crop arm fails to meet the 8% cancellation limit, the plan should revert to the highest-performing variant that meets the secondary metric."
+  }
+}

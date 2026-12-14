@@ -1,0 +1,69 @@
+{
+  "case_id": "case_538",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-12",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_998",
+      "scope_999"
+    ],
+    "ineligible_scopes": [
+      "scope_1000"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_999"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6620,
+      "output_tokens": 1730,
+      "cost_usd": 0.0,
+      "latency_ms": 20883,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_538",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_999\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_998\"},\"spend_usd\":533.84,\"qualifying_outcomes\":136,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_998\"},\"spend_usd\":533.84,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":3.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_999\"},\"spend_usd\":533.84,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_999\"},\"spend_usd\":533.84,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":3.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_23\",\"element\":\"video\",\"proposed_change\":\"Adopt the shushing-santa creative for future desktop placements given its $3.18 CPO in scope_999\",\"reason\":\"The shushing-santa video (ad_23) delivered the lowest cost per outcome ($3.18) among all tested variants in the desktop scope (scope_999), making it the most efficient qualified delivery for confirmed free-gift claims\",\"source_id\":\"outcome-report_3857\"},{\"ad_variant_id\":\"ad_23\",\"element\":\"cta\",\"proposed_change\":\"Retain 'Learn More' CTA for gift claim flow\",\"reason\":\"The 'Learn More' CTA on ad_23 achieved the best performance in scope_999, aligning with the gift claim confirmation flow\",\"source_id\":\"outcome-report_3857\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_538\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit rejected_eligible_area_claim_rate <= 8.0%, cutoff=2026-12-12.\"},{\"source_id\":\"cadbury.md\",\"detail\":\"Campaign brief for campaign_04 (Cadbury · Secret Santa Postal Service).\"},{\"source_id\":\"scope_998\",\"detail\":\"Eligible placement in Greater London ($0 cap).\"},{\"source_id\":\"scope_999\",\"detail\":\"Eligible placement in Greater London ($135 cap).\"},{\"source_id\":\"delivery_1832\",\"detail\":\"ad_21 ran in scope_998 on 2026-11-24 with spend=$533.84.\"},{\"source_id\":\"outcome-report_3851\",\"detail\":\"Qualifying outcome report for (ad_21, scope_998): status=confirmed, outcomes=136.\"},{\"source_id\":\"secondary-report_1901\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_21, scope_998) was 4.92% (27/549).\"},{\"source_id\":\"delivery_1833\",\"detail\":\"ad_23 ran in scope_998 on 2026-11-24 with spend=$533.84.\"},{\"source_id\":\"outcome-report_3853\",\"detail\":\"Qualifying outcome report for (ad_23, scope_998): status=confirmed, outcomes=72.\"},{\"source_id\":\"secondary-report_1902\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_23, scope_998) was 3.45% (8/232).\"},{\"source_id\":\"delivery_1834\",\"detail\":\"ad_21 ran in scope_999 on 2026-11-24 with spend=$533.84.\"},{\"source_id\":\"outcome-report_3855\",\"detail\":\"Qualifying outcome report for (ad_21, scope_999): status=confirmed, outcomes=64.\"},{\"source_id\":\"secondary-report_1903\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_21, scope_999) was 5.62% (40/712).\"},{\"source_id\":\"delivery_1835\",\"detail\":\"ad_23 ran in scope_999 on 2026-11-24 with spend=$533.84.\"},{\"source_id\":\"outcome-report_3857\",\"detail\":\"Qualifying outcome report for (ad_23, scope_999): status=confirmed, outcomes=168.\"},{\"source_id\":\"secondary-report_1904\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_23, scope_999) was 3.51% (16/456).\"}]",
+    "rationale": "The $135 allocation to ad_23 in scope_999 (desktop) is backed by the most efficient qualified delivery at $3.18 CPO, the lowest among all tested variants. The breakdown by scope (mobile vs desktop) and ad variant (jeff vs shushing-santa) reveals that ad_23's shushing-santa creative in the desktop scope achieved 168 confirmed claims with a secondary metric of 3.51% (well under the 8% limit). What would change the plan: if additional data showed ad_21's jeff creative performing better in mobile scope_998 with a lower CPO than currently measured."
+  }
+}

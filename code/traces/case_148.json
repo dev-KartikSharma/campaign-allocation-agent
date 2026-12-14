@@ -1,0 +1,100 @@
+{
+  "case_id": "case_148",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-08-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_721",
+      "scope_722"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_181",
+      "ad-limit_183"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_722"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "baseline_unallocated_budget_usd": 60,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3990,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "latency_ms": 68060,
+      "guard_passed": false,
+      "guard_errors": [
+        "Field 'creative_recommendations' must be a JSON array of objects.",
+        "Field 'comparisons' must be a JSON array of objects.",
+        "Field 'evidence_refs' must be a JSON array of objects.",
+        "rationale must be a non-empty string."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4750,
+      "output_tokens": 962,
+      "cost_usd": 0.0,
+      "latency_ms": 81557,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "llm_allocation_override_discarded": {
+    "llm_allocations": null,
+    "llm_unallocated_budget_usd": null,
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_722"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "baseline_unallocated_budget_usd": 60
+  },
+  "csv_row": {
+    "case_id": "case_148",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_722\"},\"allocation_usd\":60}]",
+    "unallocated_budget_usd": "60",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_721\"},\"spend_usd\":496.85,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_722\"},\"spend_usd\":496.85,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_148\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff=2026-08-20.\"},{\"source_id\":\"ad-limit_181\",\"detail\":\"Active ad limit for (ad_46, scope_721) effective 2026-08-19: max_spend_usd=$0.\"},{\"source_id\":\"ad-limit_182\",\"detail\":\"Future ad limit for (ad_46, scope_721) effective 2026-08-24: max_spend_usd=$120.\"},{\"source_id\":\"ad-limit_183\",\"detail\":\"Active ad limit for (ad_47, scope_722) effective 2026-08-19: max_spend_usd=$60.\"},{\"source_id\":\"scope_721\",\"detail\":\"Eligible placement in Northeast ($80 cap).\"},{\"source_id\":\"scope_722\",\"detail\":\"Eligible placement in West Coast ($95 cap).\"}]",
+    "rationale": "The available spend is limited by active ad limits. Ad_46 in scope_721 is currently capped at $0 until 2026-08-24 (ad-limit_182), making its $80 eligibility unusable before the cutoff. Ad_47 in scope_722 has an active limit of $60 (ad-limit_183), which is fully allocated. No additional spend can be used for unique confirmed downloads before the next operating cutoff."
+  }
+}

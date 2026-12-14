@@ -1,0 +1,110 @@
+{
+  "case_id": "case_528",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_211"
+    ],
+    "ineligible_scopes": [
+      "scope_212"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_528"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_174",
+      "scope": {
+        "scope_id": "scope_211"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4949,
+      "output_tokens": 1679,
+      "cost_usd": 0.0,
+      "latency_ms": 14866,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1].varied must be a non-empty list of strings.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[1] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5621,
+      "output_tokens": 1462,
+      "cost_usd": 0.0,
+      "latency_ms": 15419,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_528",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_174\",\"scope\":{\"scope_id\":\"scope_211\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_174\",\"scope\":{\"scope_id\":\"scope_211\"},\"spend_usd\":486.92,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_211\"},\"spend_usd\":486.92,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":9.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_174\",\"element\":\"opening headline\",\"reference\":\"ad_174 copy/CTA (Install Now)\",\"proposed_change\":\"Keep ad_174's winning offer and CTA (Install Now) and test a clearer eligibility/value opening line against the current headline (ad_174) in a controlled A/B test.\",\"reason\":\"ad_174 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_174\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_528\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"This is the PUMA control in Colorado. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” The button reads “Install Now”.\"],\"held_fixed\":[\"Both arms shared audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"and total arm spend. The PUMA control ran on Instagram feed in Colorado on 2026-09-04.\"],\"finding\":\"arm_01 (ad_97, spend=$486.92, outcomes=84): cost_per_outcome=5.8 USD; seven_day_uninstall_rate=9.47% (63/665, passed <= 10%). arm_02 (ad_174, spend=$486.92, outcomes=147): cost_per_outcome=3.31 USD; seven_day_uninstall_rate=8.85% (70/791, passed <= 10%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_174\",\"ad_100\"],\"varied\":[\"ad_100 uses media/puma/app-early-access-1829335934289583.jpg (same image as ad_174) with CTA 'Install Now'; ad_174 uses media/puma/app-early-access-1829335934289583.jpg with CTA 'Install Now'\"],\"held_fixed\":[\"Same audience scope_211, same platform Instagram, same placement instagram_feed, same device mobile, same OS iOS, same age_band 25-34, same media asset, same CTA label\"],\"decision_rule\":\"Select arm with lower cost_per_outcome and meeting secondary limit\",\"estimated_cost_usd\":130,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_528\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff=2026-10-17.\"},{\"source_id\":\"puma.md\",\"detail\":\"Campaign brief for campaign_21 (PUMA · Turn early-access interest into a first PUMA app order).\"},{\"source_id\":\"scope_211\",\"detail\":\"Eligible placement in Colorado ($130 cap).\"},{\"source_id\":\"ab-test_528\",\"detail\":\"Completed A/B comparison reported on 2026-09-13 with 2 arms.\"},{\"source_id\":\"delivery_652\",\"detail\":\"ad_174 ran in scope_211 on 2026-09-04 with spend=$486.92.\"},{\"source_id\":\"outcome-report_1360\",\"detail\":\"Qualifying outcome report for (ad_174, scope_211): status=confirmed, outcomes=147.\"},{\"source_id\":\"secondary-report_746\",\"detail\":\"seven_day_uninstall_rate for (ad_174, scope_211) was 8.85% (70/791).\"},{\"source_id\":\"delivery_651\",\"detail\":\"ad_97 ran in scope_211 on 2026-09-04 with spend=$486.92.\"},{\"source_id\":\"outcome-report_1358\",\"detail\":\"Qualifying outcome report for (ad_97, scope_211): status=confirmed, outcomes=84.\"},{\"source_id\":\"secondary-report_745\",\"detail\":\"seven_day_uninstall_rate for (ad_97, scope_211) was 9.47% (63/665).\"},{\"source_id\":\"ad_174\",\"detail\":\"ad_174 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $130 to ad_174 in scope_211 (leaving $0 of $130 unallocated) based on confirmed results by 2026-10-17 that satisfy seven_day_uninstall_rate <= 10%. The A/B test showed ad_174's opening line variant achieved 1.39x more outcomes at 43% lower cost per outcome. What would change the plan: if ad_100 or another variant demonstrates superior performance in a new controlled test with sufficient budget allocation."
+  }
+}

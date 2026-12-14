@@ -1,0 +1,73 @@
+{
+  "case_id": "case_241",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-02-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1186"
+    ],
+    "ineligible_scopes": [
+      "scope_1187"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_241"
+    ],
+    "active_ad_limits": [
+      "ad-limit_880",
+      "ad-limit_879"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_210",
+      "scope": {
+        "scope_id": "scope_1186"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6131,
+      "output_tokens": 2054,
+      "cost_usd": 0.0,
+      "latency_ms": 84720,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_241",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1186\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1186\"},\"spend_usd\":558.46,\"qualifying_outcomes\":92,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_211\",\"scope\":{\"scope_id\":\"scope_1186\"},\"spend_usd\":558.46,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_210\",\"element\":\"Thumbnail cover image and CTA\",\"proposed_change\":\"Roll out ad_210 using media/postman/api-platform-finserv-guide-4126846444292440.jpg and CTA 'Download'. The completed comparison confirmed that the finserv guide creative (ad_210) outperformed the general guide (ad_211) on cost_per_outcome (6.07 vs 8.21 USD) despite having fewer impressions (25901 vs 31402) and clicks (638 vs 821). The finserv guide thumbnail should be used because the question specifies a 'financial services team' edition for this US engineering audience.\",\"reason\":\"ad_210 (finserv guide) achieved a lower cost_per_outcome of 6.07 USD compared to ad_211 (general guide) at 8.21 USD, while both met the secondary limit of <= 8% failed delivery.\",\"reference\":\"media/postman/api-platform-finserv-guide-4126846444292440.jpg\",\"source_id\":\"ad_210\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_241\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment.\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset.\"],\"finding\":\"arm_01 (ad_211, spend=$558.46, outcomes=68): cost_per_outcome=8.21 USD; failed_guide_delivery_rate=5.56% (20/360, passed <= 8%). arm_02 (ad_210, spend=$558.46, outcomes=92): cost_per_outcome=6.07 USD; failed_guide_delivery_rate=5.88% (17/289, passed <= 8%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_210 current thumbnail (media/postman/api-platform-finserv-guide-4126846444292440.jpg)\",\"ad_210 revised thumbnail with explicit 'For Financial Services' label on cover\"],\"varied\":[\"Thumbnail cover text/visual cue\"],\"held_fixed\":[\"CTA 'Download'\",\"US engineering audience\",\"LinkedIn mobile iOS placement\",\"Offer (finserv guide)\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost_per_outcome while maintaining failed_guide_delivery_rate <= 8%.\",\"fits_budget\":true,\"fits_deadline\":true,\"estimated_cost_usd\":0,\"available_for_test_usd\":0}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_241\",\"detail\":\"Objective=cost_per_outcome, budget=$140, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff=2026-02-20.\"},{\"source_id\":\"postman.md\",\"detail\":\"Campaign brief for campaign_05 (Postman · Get more platform engineering guide downloads) specifying a financial-services team edition.\"},{\"source_id\":\"scope_1186\",\"detail\":\"Eligible placement in United States ($140 cap).\"},{\"source_id\":\"ab-test_241\",\"detail\":\"Completed A/B comparison reported on 2026-02-19 with 2 arms.\"},{\"source_id\":\"ad-limit_880\",\"detail\":\"Active ad limit for (ad_210, scope_1186) effective 2026-02-19: max_spend_usd=$140.\"},{\"source_id\":\"ad_210\",\"detail\":\"ad_210 (finserv guide) spent $558.46, 92 outcomes, cost_per_outcome=6.07 USD, failed_delivery=5.88%.\"},{\"source_id\":\"ad_211\",\"detail\":\"ad_211 (general guide) spent $558.46, 68 outcomes, cost_per_outcome=8.21 USD, failed_delivery=5.56%.\"},{\"source_id\":\"media/postman/api-platform-finserv-guide-4126846444292440.jpg\",\"detail\":\"Thumbnail image for ad_210 showing the financial services guide cover.\"},{\"source_id\":\"media/postman/api-platform-guide-908447204974668.jpg\",\"detail\":\"Thumbnail image for ad_211 showing the general engineering guide cover.\"}]",
+    "rationale": "The plan allocates the full $140 budget to ad_210 (financial services guide) in scope_1186, as it demonstrated superior performance (lower cost_per_outcome of 6.07 USD vs 8.21 USD for ad_211) in the completed ab-test_241. The active ad limit ad-limit_880 explicitly permits the use of ad_210 with the financial services PDF cover. The proposed follow-up test isolates the thumbnail text cue to further optimize clarity while keeping the winning ad_210 structure and CTA fixed. There are no unallocated funds, so the proposed test is a creative refinement to be executed within the existing ad_210 slot rather than a new paid experiment. What would change the plan: if the secondary metric (failed delivery) for ad_210 were to exceed 8% in the next reporting window, we would revert to the general guide (ad_211) which had a slightly better secondary rate (5.56% vs 5.88%) despite higher primary cost."
+  }
+}

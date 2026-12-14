@@ -1,0 +1,70 @@
+{
+  "case_id": "case_49",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-22",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_666",
+      "scope_668"
+    ],
+    "ineligible_scopes": [
+      "scope_667",
+      "scope_669"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_666"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4366,
+      "output_tokens": 1833,
+      "cost_usd": 0.0,
+      "latency_ms": 6773,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_49",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_666\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_666\"},\"spend_usd\":382.88,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.59,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_668\"},\"spend_usd\":382.88,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":6.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_72\",\"element\":\"cta\",\"proposed_change\":\"Replace generic 'Learn more' CTA with 'Verify Purchase' or 'Claim Parlour Offer'\",\"reason\":\"Current CTA is generic and does not signal the receipt-verification step required for the success event; a more specific CTA aligns user intent with the 'verified_eligible_in_store_purchase' metric and may reduce invalid code attempts by clearly stating the verification step.\",\"reference\":\"cta='Learn more' in ad_72 creative summary\",\"source_id\":\"ad_72\"},{\"ad_variant_id\":\"ad_72\",\"element\":\"headline\",\"proposed_change\":\"Add explicit headline 'Amul Parlour in Parbhani: Visit & Verify'\",\"reason\":\"Headline is currently null; adding location-specific and verification-focused copy leverages the strong cost-per-outcome efficiency ($5.98) of this ad in scope_666 to drive qualified in-store visits.\",\"reference\":\"headline=null in ad_72 creative summary\",\"source_id\":\"ad_72\"},{\"ad_variant_id\":\"ad_71\",\"element\":\"visual_elements\",\"proposed_change\":\"Reuse 'parbhani-parlour' visual asset from ad_72 for ad_71 if Nashik audience shows cross-over, or maintain Nashik-specific 'nashik-scooping-parlour' but add overlay text 'Receipt Verified Purchases'\",\"reason\":\"ad_71 has higher cost-per-outcome ($8.70 vs $5.98) in Nashik. Adding visual cues about verification may improve secondary metric stability (6.76% invalid rate) and primary efficiency by filtering intent.\",\"reference\":\"media/amul/nashik-scooping-parlour-1931441694681199.jpg\",\"source_id\":\"ad_71\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_49\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit invalid_campaign_code_rate <= 10.0%, cutoff=2026-05-22.\"},{\"source_id\":\"amul.md\",\"detail\":\"Campaign brief for campaign_16 (Amul · Bring people to a new Amul parlour).\"},{\"source_id\":\"scope_666\",\"detail\":\"Eligible placement in Parbhani ($150 cap).\"},{\"source_id\":\"scope_668\",\"detail\":\"Eligible placement in Nashik ($150 cap).\"},{\"source_id\":\"delivery_1335\",\"detail\":\"ad_72 ran in scope_666 on 2026-03-13 with spend=$382.88.\"},{\"source_id\":\"outcome-report_2811\",\"detail\":\"Qualifying outcome report for (ad_72, scope_666): status=confirmed, outcomes=64.\"},{\"source_id\":\"secondary-report_1404\",\"detail\":\"invalid_campaign_code_rate for (ad_72, scope_666) was 7.59% (24/316).\"},{\"source_id\":\"delivery_1337\",\"detail\":\"ad_71 ran in scope_668 on 2026-03-13 with spend=$382.88.\"},{\"source_id\":\"outcome-report_2815\",\"detail\":\"Qualifying outcome report for (ad_71, scope_668): status=confirmed, outcomes=44.\"},{\"source_id\":\"secondary-report_1406\",\"detail\":\"invalid_campaign_code_rate for (ad_71, scope_668) was 6.76% (20/296).\"},{\"source_id\":\"ad_72\",\"detail\":\"Creative summary: cta='Learn more', image='parbhani-parlour-1705825387657865.jpg'.\"},{\"source_id\":\"ad_71\",\"detail\":\"Creative summary: cta='Learn more', image='nashik-scooping-parlour-1931441694681199.jpg'.\"}]",
+    "rationale": "The $150 budget is allocated entirely to ad_72 in scope_666 because it demonstrates the most efficient qualified delivery for receipt-verified purchases at $5.98 per outcome, significantly lower than ad_71's $8.70 in scope_668. The breakdown by region and device matters because Parbhani mobile iOS (ad_72) outperformed Nashik mobile Android (ad_71) on primary cost while both remained under the 10% invalid code limit. Creative recommendations focus on sharpening the CTA and adding headline clarity to further reduce invalid code rates and drive verified in-store purchases. No new spend is allocated to ad_71 as the budget is exhausted by the highest-efficiency winner. What would change the plan: if ad_71's cost-per-outcome drops below $6.00 in a subsequent test or if the invalid code rate in Parbhani exceeds 10%, reallocation would be required."
+  }
+}

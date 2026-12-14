@@ -1,0 +1,100 @@
+{
+  "case_id": "case_232",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-22",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_440"
+    ],
+    "ineligible_scopes": [
+      "scope_441"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_93"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_440"
+      },
+      "allocation_usd": 67
+    }
+  ],
+  "baseline_unallocated_budget_usd": 68,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5613,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "latency_ms": 84587,
+      "guard_passed": false,
+      "guard_errors": [
+        "Field 'creative_recommendations' must be a JSON array of objects.",
+        "Field 'comparisons' must be a JSON array of objects.",
+        "Field 'evidence_refs' must be a JSON array of objects.",
+        "rationale must be a non-empty string."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6872,
+      "output_tokens": 1673,
+      "cost_usd": 0.0,
+      "latency_ms": 3992,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "llm_allocation_override_discarded": {
+    "llm_allocations": null,
+    "llm_unallocated_budget_usd": null,
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "baseline_unallocated_budget_usd": 68
+  },
+  "csv_row": {
+    "case_id": "case_232",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_440\"},\"allocation_usd\":67}]",
+    "unallocated_budget_usd": "68",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_440\"},\"spend_usd\":480.52,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_440\"},\"spend_usd\":404.64,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"visual hook and offer framing\",\"proposed_change\":\"Recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero qualifying outcomes, updating the visual media to incorporate clearer featured-drink pairing callouts.\",\"reference\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"reason\":\"ad_102 currently shows pending outcome metrics and requires evaluation against settled zero counts before iteration.\",\"source_id\":\"ad_102\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_102 with media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"ad_102 with revised featured-drink pairing callouts\"],\"varied\":[\"creative visual elements and product framing\"],\"held_fixed\":[\"Los Angeles audience\",\"placement scope_440\",\"budget allocation\",\"channel\"],\"decision_rule\":\"Test ad_102 only if its current cohort settled count of qualifying outcomes is zero, and switch variants if primary cost per outcome improves while maintaining paid_pickup_cancellation_rate <= 8%.\",\"estimated_cost_usd\":68.0,\"available_for_test_usd\":68,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_232\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit paid_pickup_cancellation_rate <= 8.0%, cutoff=2026-07-22.\"},{\"source_id\":\"chagee.md\",\"detail\":\"Campaign brief for campaign_22 (CHAGEE · Sell the new tiramisu teas).\"},{\"source_id\":\"scope_440\",\"detail\":\"Eligible placement in Los Angeles ($135 cap).\"},{\"source_id\":\"ad-limit_93\",\"detail\":\"Active ad limit for (ad_101, scope_440) effective 2026-07-21: max_spend_usd=$67.\"},{\"source_id\":\"delivery_984\",\"detail\":\"ad_101 ran in scope_440 on 2026-07-11 with spend=$480.52.\"},{\"source_id\":\"outcome-report_2017\",\"detail\":\"Qualifying outcome report for (ad_101, scope_440): status=confirmed, outcomes=48.\"},{\"source_id\":\"secondary-report_1053\",\"detail\":\"paid_pickup_cancellation_rate for (ad_101, scope_440) was 5.94% (12/202).\"},{\"source_id\":\"delivery_983\",\"detail\":\"ad_102 ran in scope_440 on 2026-07-11 with spend=$404.64.\"},{\"source_id\":\"outcome-report_2018\",\"detail\":\"Qualifying outcome report for (ad_102, scope_440): status=pending, outcomes=None.\"},{\"source_id\":\"secondary-report_1052\",\"detail\":\"paid_pickup_cancellation_rate for (ad_102, scope_440) was 5.56% (11/198).\"},{\"source_id\":\"ad_102\",\"detail\":\"ad_102 creative asset reference for potential follow-up testing.\"}]",
+    "rationale": "Allocated $67 to ad_101 in scope_440, leaving $68 unallocated, because ad_101 delivered confirmed primary outcomes satisfying the cancellation rate limit. A follow-up creative test for ad_102 is recommended only if the current cohort settles with a confirmed outcome count of zero. What would change the plan: if ad_102 settles with positive qualifying outcomes and superior efficiency under the 8% cancellation ceiling, budget allocation will shift accordingly."
+  }
+}

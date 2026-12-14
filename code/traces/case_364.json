@@ -1,0 +1,104 @@
+{
+  "case_id": "case_364",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-21",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1258"
+    ],
+    "ineligible_scopes": [
+      "scope_1257",
+      "scope_1259"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_1258"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3750,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "latency_ms": 78451,
+      "guard_passed": false,
+      "guard_errors": [
+        "Field 'creative_recommendations' must be a JSON array of objects.",
+        "Field 'comparisons' must be a JSON array of objects.",
+        "Field 'evidence_refs' must be a JSON array of objects.",
+        "rationale must be a non-empty string."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4174,
+      "output_tokens": 1203,
+      "cost_usd": 0.0,
+      "latency_ms": 12276,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0].held_fixed must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_123_vs_124'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "llm_allocation_override_discarded": {
+    "llm_allocations": null,
+    "llm_unallocated_budget_usd": null,
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1258"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "baseline_unallocated_budget_usd": 0
+  },
+  "csv_row": {
+    "case_id": "case_364",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1258\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1258\"},\"spend_usd\":1148.28,\"qualifying_outcomes\":266,\"primary\":{\"name\":\"net_value\",\"value\":10023.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1258\"},\"spend_usd\":1148.28,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"net_value\",\"value\":7671.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_123\",\"element\":\"cta\",\"proposed_change\":\"Maintain 'Shop Now' CTA which drove 266 qualifying outcomes at $10,023.72 net value\",\"reason\":\"Confirmed high-performing creative element from delivery_2204\",\"source_id\":\"delivery_2204\"},{\"ad_variant_id\":\"ad_124\",\"element\":\"cta\",\"proposed_change\":\"Replace 'Check availability' with 'Shop Now' to match ad_123's proven CTA\",\"reason\":\"ad_124's lower net value ($7,671.72) may stem from weaker CTA alignment\",\"source_id\":\"delivery_2205\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_364\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-21.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 (Bose · Sell the Bose Coastal Collection before it sells out).\"},{\"source_id\":\"scope_1258\",\"detail\":\"Eligible placement in New York ($155 cap).\"},{\"source_id\":\"delivery_2204\",\"detail\":\"ad_123 ran in scope_1258 on 2026-06-10 with spend=$1148.28.\"},{\"source_id\":\"outcome-report_4631\",\"detail\":\"Qualifying outcome report for (ad_123, scope_1258): status=confirmed, outcomes=266.\"},{\"source_id\":\"secondary-report_2236\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_1258) was 4.55% (25/550).\"},{\"source_id\":\"delivery_2205\",\"detail\":\"ad_124 ran in scope_1258 on 2026-06-10 with spend=$1148.28.\"},{\"source_id\":\"outcome-report_4633\",\"detail\":\"Qualifying outcome report for (ad_124, scope_1258): status=confirmed, outcomes=210.\"},{\"source_id\":\"secondary-report_2237\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_1258) was 6.35% (40/630).\"}]",
+    "rationale": "The past campaign report (delivery_2207) confirms ad_123's 'Shop Now' CTA delivers superior net contribution ($10,023.72 vs $7,671.72) with lower return rate (4.55% vs 6.35%). Allocated full $155 budget to ad_123 as it meets the secondary metric constraint of <=8% return rate. What would change the plan: if ad_124's CTA variant proves more effective in a controlled A/B test with sufficient sample size."
+  }
+}

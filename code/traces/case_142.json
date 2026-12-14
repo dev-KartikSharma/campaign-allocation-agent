@@ -1,0 +1,86 @@
+{
+  "case_id": "case_142",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-09",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-09",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1136"
+    ],
+    "ineligible_scopes": [
+      "scope_1135",
+      "scope_1137"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_1136"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4708,
+      "output_tokens": 1492,
+      "cost_usd": 0.0,
+      "latency_ms": 4367,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id=None.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4762,
+      "output_tokens": 1280,
+      "cost_usd": 0.0,
+      "latency_ms": 4014,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] proposed test must have comparison_id=null.",
+        "Funded placement (ad_127,scope_1136) has no supporting delivery/report/scope cited in evidence_refs."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_142",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1136\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1136\"},\"spend_usd\":1563.3,\"qualifying_outcomes\":330,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1136\"},\"spend_usd\":1563.3,\"qualifying_outcomes\":270,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.81,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"benchmark_analysis\",\"proposed_change\":\"Reject past campaign report as a direct benchmark for this client due to lack of peer data and mismatched scope; rely on ad_127 as the proven standard.\",\"reference\":\"ad_127 CTA 'Shop Now' and media 'media/hersheys/creme-bars-15s-1419606686685883.mp4'\",\"reason\":\"Peer deliveries are empty, so external benchmarks are unavailable. Ad_127 demonstrates a confirmed cost per outcome of $4.74 and a 8.11% substitution rate, both within limits, making it the only usable internal reference for retained orders with a featured Creme Bar.\",\"source_id\":\"delivery_2039\"}]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"ad_127\",\"ad_128\"],\"varied\":[\"Video length (15s vs 6s)\",\"Media asset (creme-bars-15s vs creme-bars-6s)\"],\"held_fixed\":[\"Platform (Facebook)\",\"Audience (Chocolate shoppers comparing Salted Caramel and Affogato)\",\"CTA ('Shop Now')\"],\"decision_rule\":\"Allocate remaining budget to the variant with lower confirmed cost_per_outcome while maintaining featured_bar_substitution_rate <= 10.0%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_142\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit featured_bar_substitution_rate <= 10.0%, cutoff=2026-05-09.\"},{\"source_id\":\"hersheys.md\",\"detail\":\"Campaign brief for campaign_27 (Hershey’s · Sell the new HERSHEY’S Creme Bars).\"},{\"source_id\":\"scope_1136\",\"detail\":\"Eligible placement in Northeast ($160 cap).\"},{\"source_id\":\"delivery_2036\",\"detail\":\"ad_127 ran in scope_1136 on 2026-04-28 with spend=$1563.3.\"},{\"source_id\":\"outcome-report_4279\",\"detail\":\"Qualifying outcome report for (ad_127, scope_1136): status=confirmed, outcomes=330.\"},{\"source_id\":\"secondary-report_2095\",\"detail\":\"featured_bar_substitution_rate for (ad_127, scope_1136) was 8.11% (45/555).\"},{\"source_id\":\"delivery_2037\",\"detail\":\"ad_128 ran in scope_1136 on 2026-04-28 with spend=$1563.3.\"},{\"source_id\":\"outcome-report_4281\",\"detail\":\"Qualifying outcome report for (ad_128, scope_1136): status=confirmed, outcomes=270.\"},{\"source_id\":\"secondary-report_2096\",\"detail\":\"featured_bar_substitution_rate for (ad_128, scope_1136) was 7.81% (75/960).\"}]",
+    "rationale": "Allocated $160 to ad_127 in scope_1136, leaving $0 unallocated, based on confirmed results showing $4.74 cost per outcome and 8.11% substitution rate, both meeting the client's constraints. The past campaign report is not a usable benchmark due to lack of peer data and scope mismatches. Ad_127 serves as the internal reference for retained orders containing a featured Creme Bar, with ad_128 as a secondary comparison point for video length impact. No external peers are available, so the plan relies on internal historical performance. What would change the plan: if ad_128's 6-second video showed a significantly lower cost_per_outcome in a new test, budget could be reallocated, but current evidence supports ad_127."
+  }
+}

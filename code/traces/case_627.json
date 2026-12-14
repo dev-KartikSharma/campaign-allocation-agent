@@ -1,0 +1,73 @@
+{
+  "case_id": "case_627",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-13",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1377"
+    ],
+    "ineligible_scopes": [
+      "scope_1378"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_627"
+    ],
+    "active_ad_limits": [
+      "ad-limit_837",
+      "ad-limit_838"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_203",
+      "scope": {
+        "scope_id": "scope_1377"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6397,
+      "output_tokens": 1868,
+      "cost_usd": 0.0,
+      "latency_ms": 20634,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_627",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_203\",\"scope\":{\"scope_id\":\"scope_1377\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_202\",\"scope\":{\"scope_id\":\"scope_1377\"},\"spend_usd\":419.46,\"qualifying_outcomes\":47,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.2,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_203\",\"scope\":{\"scope_id\":\"scope_1377\"},\"spend_usd\":419.46,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_202\",\"element\":\"video opening\",\"proposed_change\":\"Test a cut of ad_202 that opens with the 00:05.2–00:06.2 segment while holding copy, CTA, offer, and audience fixed.\",\"reason\":\"Segment video-segment_575 (00:05.2–00:06.2) retained 88.71% of viewers (3662/4128 playbacks).\",\"source_id\":\"video-segment_575\"},{\"ad_variant_id\":\"ad_203\",\"element\":\"video opening\",\"proposed_change\":\"Test a cut of ad_203 that opens with the 00:10.8–00:11.6 segment while holding copy, CTA, offer, and audience fixed.\",\"reason\":\"Segment video-segment_578 (00:10.8–00:11.6) retained 88.7% of viewers (4107/4630 playbacks), matching ad_202's best segment.\",\"source_id\":\"video-segment_578\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_627\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates and qualifying cohort. Offer and destination held fixed.\"],\"finding\":\"arm_01 (ad_202, spend=$419.46, outcomes=47): cost_per_outcome=8.92 USD; workflow_verification_failure_rate=8.2% (25/305, passed <= 12%). arm_02 (ad_203, spend=$419.46, outcomes=64): cost_per_outcome=6.55 USD; workflow_verification_failure_rate=8.16% (24/294, passed <= 12%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_202_opening_test\",\"ad_203_opening_test\"],\"varied\":[\"Video opening segment: ad_202 uses 00:05.2–00:06.2 (Highlights visible), ad_203 uses 00:10.8–00:11.6 (Highlights visible)\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\",\"CTA 'Download'\"],\"decision_rule\":\"Select arm with lower cost_per_outcome, provided secondary metric <= 12%\",\"estimated_cost_usd\":130,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_627\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit workflow_verification_failure_rate <= 12.0%, cutoff=2026-11-13.\"},{\"source_id\":\"github.md\",\"detail\":\"Campaign brief for campaign_30 (GitHub · Get more teams to complete a first GitHub Copilot app workflow).\"},{\"source_id\":\"scope_1377\",\"detail\":\"Eligible placement in Northeast ($130 cap).\"},{\"source_id\":\"ab-test_627\",\"detail\":\"Completed A/B comparison reported on 2026-11-12 with 2 arms.\"},{\"source_id\":\"ad-limit_837\",\"detail\":\"Active ad limit for (ad_202, scope_1377) effective 2026-11-12: max_spend_usd=$130.\"},{\"source_id\":\"ad-limit_838\",\"detail\":\"Active ad limit for (ad_203, scope_1377) effective 2026-11-12: max_spend_usd=$130.\"},{\"source_id\":\"delivery_2369\",\"detail\":\"ad_202 ran in scope_1377 on 2026-10-27 with spend=$419.46.\"},{\"source_id\":\"outcome-report_5240\",\"detail\":\"Qualifying outcome report for (ad_202, scope_1377): status=confirmed, outcomes=47.\"},{\"source_id\":\"secondary-report_2380\",\"detail\":\"workflow_verification_failure_rate for (ad_202, scope_1377) was 8.2% (25/305).\"},{\"source_id\":\"delivery_2370\",\"detail\":\"ad_203 ran in scope_1377 on 2026-10-27 with spend=$419.46.\"},{\"source_id\":\"outcome-report_5241\",\"detail\":\"Qualifying outcome report for (ad_203, scope_1377): status=confirmed, outcomes=64.\"},{\"source_id\":\"secondary-report_2381\",\"detail\":\"workflow_verification_failure_rate for (ad_203, scope_1377) was 8.16% (24/294).\"},{\"source_id\":\"video-segment_575\",\"detail\":\"Segment video-segment_575 (00:05.2–00:06.2) retained 88.71% of viewers (3662/4128 playbacks).\"},{\"source_id\":\"video-segment_578\",\"detail\":\"Segment video-segment_578 (00:10.8–00:11.6) retained 88.7% of viewers (4107/4630 playbacks).\"}]",
+    "rationale": "Allocated $130 to ad_203 in scope_1377 (leaving $0 of $130 unallocated) based on confirmed results by 2026-11-13 that satisfy workflow_verification_failure_rate <= 12%. The completed A/B test showed ad_203 achieved cost_per_outcome=$6.55 vs ad_202's $8.92, both meeting the secondary metric limit. What would change the plan: if a new creative variant demonstrates lower cost_per_outcome while maintaining secondary metric compliance, reallocate budget accordingly."
+  }
+}

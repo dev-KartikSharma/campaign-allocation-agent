@@ -1,0 +1,98 @@
+{
+  "case_id": "case_591",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-18",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1039",
+      "scope_1040"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_465",
+      "ad-limit_464"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1039"
+      },
+      "allocation_usd": 77
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1040"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 43,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4785,
+      "output_tokens": 1992,
+      "cost_usd": 0.0,
+      "latency_ms": 28227,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_123_vs_124_ny'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1].varied must be a non-empty list of strings.",
+        "comparisons[1] unknown or post-cutoff comparison_id='comp_124_ma_performance'.",
+        "comparisons[1] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4995,
+      "output_tokens": 2075,
+      "cost_usd": 0.0,
+      "latency_ms": 9634,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] proposed test must have comparison_id=null.",
+        "comparisons[1] proposed test must have comparison_id=null."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_591",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1039\"},\"allocation_usd\":77},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1040\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "43",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1039\"},\"spend_usd\":1281.28,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"net_value\",\"value\":3338.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1039\"},\"spend_usd\":1281.28,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"value\":6110.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1040\"},\"spend_usd\":1361.36,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"net_value\",\"value\":1872.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"ad_123 with 'Shop Now' CTA on media/bose/coastal-sport-open-earbuds-2400310990780695.jpg in scope_1039\",\"ad_124 with 'Check availability' CTA on media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4 in scope_1039\"],\"varied\":[\"CTA copy ('Shop Now' vs 'Check availability')\",\"Media format and asset (image vs video)\"],\"held_fixed\":[\"Scope (New York)\",\"Audience (Bose shoppers who saved a Coastal Collection color)\"],\"decision_rule\":\"Fund the arm with higher net value per dollar of spend that meets the <=8.0% return rate limit.\",\"estimated_cost_usd\":43.0,\"available_for_test_usd\":43,\"fits_budget\":true,\"fits_deadline\":true},{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"ad_124 with 'Check availability' CTA on media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4 in scope_1040\"],\"varied\":[\"Market and OS (Massachusetts/Android vs previous New York/iOS delivery context)\"],\"held_fixed\":[\"Creative asset and CTA copy\"],\"decision_rule\":\"Verify that ad_124 performance holds or improves in Massachusetts Android within the secondary limit.\",\"estimated_cost_usd\":35.0,\"available_for_test_usd\":43,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_591\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-18.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 (Bose · Sell the Bose Coastal Collection before it sells out).\"},{\"source_id\":\"scope_1039\",\"detail\":\"Eligible placement in New York ($77 cap).\"},{\"source_id\":\"scope_1040\",\"detail\":\"Eligible placement in Massachusetts ($35 cap).\"},{\"source_id\":\"ad-limit_465\",\"detail\":\"Active ad limit for (ad_123, scope_1039) effective 2026-06-17: max_spend_usd=$77.\"},{\"source_id\":\"ad-limit_464\",\"detail\":\"Active ad limit for (ad_124, scope_1039) effective 2026-06-17: max_spend_usd=$77.\"},{\"source_id\":\"delivery_1891\",\"detail\":\"ad_123 ran in scope_1039 on 2026-06-05 with spend=$1281.28.\"},{\"source_id\":\"outcome-report_3977\",\"detail\":\"Qualifying outcome report for (ad_123, scope_1039): status=confirmed, outcomes=110.\"},{\"source_id\":\"secondary-report_1960\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_1039) was 6.25% (58/928).\"},{\"source_id\":\"delivery_1890\",\"detail\":\"ad_124 ran in scope_1039 on 2026-06-05 with spend=$1281.28.\"},{\"source_id\":\"outcome-report_3975\",\"detail\":\"Qualifying outcome report for (ad_124, scope_1039): status=confirmed, outcomes=176.\"},{\"source_id\":\"secondary-report_1959\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_1039) was 5.56% (27/486).\"},{\"source_id\":\"delivery_1892\",\"detail\":\"ad_124 ran in scope_1040 on 2026-06-05 with spend=$1361.36.\"},{\"source_id\":\"outcome-report_3979\",\"detail\":\"Qualifying outcome report for (ad_124, scope_1040): status=confirmed, outcomes=77.\"},{\"source_id\":\"secondary-report_1961\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_1040) was 4.55% (32/704).\"}]",
+    "rationale": "Funds ad_124 in both scope_1039 and scope_1040 because it is the only variant with confirmed delivery metrics across both eligible markets, showing 176 and 77 qualifying outcomes respectively while keeping return rates at 5.56% and 4.55% within the 8.0% limit. The $43 unallocated budget is reserved for a proposed test of ad_123 vs ad_124 in New York to isolate the impact of CTA copy and media format (image vs video). This strategy aligns with the client's goal of maximizing net value from fulfilled Coastal Collection orders while accounting for returns. What would change the plan: if ad_123 outperforms ad_124 in the proposed test on net value per dollar, reallocate the $43 unallocated budget to ad_123 in scope_1039."
+  }
+}

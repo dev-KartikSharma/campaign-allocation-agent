@@ -1,0 +1,70 @@
+{
+  "case_id": "case_94",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-22",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_690",
+      "scope_692"
+    ],
+    "ineligible_scopes": [
+      "scope_689",
+      "scope_691"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_692"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3861,
+      "output_tokens": 1947,
+      "cost_usd": 0.0,
+      "latency_ms": 88120,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_94",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_692\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_690\"},\"spend_usd\":492.75,\"qualifying_outcomes\":40,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_692\"},\"spend_usd\":492.75,\"qualifying_outcomes\":70,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"element\":\"cta\",\"proposed_change\":\"Replace generic 'Learn more' with a direct action CTA like 'Get Code & Visit' to reduce friction for in-store redemption.\",\"reference\":\"cta='Learn more'\",\"reason\":\"The current CTA is passive. A direct CTA aligns better with the objective of driving verified in-store purchases and may help maintain the low invalid code rate (7.84%) by setting clearer expectations.\",\"source_id\":\"ad_71\"},{\"ad_variant_id\":\"ad_72\",\"element\":\"visual_elements\",\"proposed_change\":\"Test the Nashik scooping parlour image (media/amul/nashik-scooping-parlour-1931441694681199.jpg) in the Parbhani scope to see if the higher-performing visual transfers.\",\"reference\":\"media/amul/parbhani-parlour-1705825387657865.jpg vs media/amul/nashik-scooping-parlour-1931441694681199.jpg\",\"reason\":\"ad_71 (Nashik) has a significantly lower cost per outcome ($7.04) compared to ad_72 (Parbhani) at $12.32. The visual difference is the primary creative variable between these two high-performing variants.\",\"source_id\":\"ad_72\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_71 (Nashik scooping image, 'Learn more')\",\"ad_72 (Parbhani parlour image, 'Learn more')\"],\"varied\":[\"visual_elements (Nashik scooping vs Parbhani parlour image)\"],\"held_fixed\":[\"cta ('Learn more')\",\"audience (Nearby customers who opened the Amul parlour menu, 25-34, en-IN)\"],\"decision_rule\":\"Allocate future budget to the arm with the lower cost_per_outcome while maintaining invalid_campaign_code_rate <= 10.0%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_94\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit invalid_campaign_code_rate <= 10.0%, cutoff=2026-05-22.\"},{\"source_id\":\"amul.md\",\"detail\":\"Campaign brief for campaign_16 (Amul · Bring people to a new Amul parlour).\"},{\"source_id\":\"scope_690\",\"detail\":\"Eligible placement in Parbhani ($150 cap).\"},{\"source_id\":\"scope_692\",\"detail\":\"Eligible placement in Nashik ($150 cap).\"},{\"source_id\":\"delivery_1371\",\"detail\":\"ad_72 ran in scope_690 on 2026-03-08 with spend=$492.75.\"},{\"source_id\":\"outcome-report_2887\",\"detail\":\"Qualifying outcome report for (ad_72, scope_690): status=confirmed, outcomes=40.\"},{\"source_id\":\"secondary-report_1440\",\"detail\":\"invalid_campaign_code_rate for (ad_72, scope_690) was 8.14% (35/430).\"},{\"source_id\":\"delivery_1373\",\"detail\":\"ad_71 ran in scope_692 on 2026-03-08 with spend=$492.75.\"},{\"source_id\":\"outcome-report_2891\",\"detail\":\"Qualifying outcome report for (ad_71, scope_692): status=confirmed, outcomes=70.\"},{\"source_id\":\"secondary-report_1442\",\"detail\":\"invalid_campaign_code_rate for (ad_71, scope_692) was 7.84% (60/765).\"},{\"source_id\":\"ad_71\",\"detail\":\"Creative summary: cta='Learn more', media=media/amul/nashik-scooping-parlour-1931441694681199.jpg.\"},{\"source_id\":\"ad_72\",\"detail\":\"Creative summary: cta='Learn more', media=media/amul/parbhani-parlour-1705825387657865.jpg.\"}]",
+    "rationale": "The $150 budget is fully allocated to ad_71 in scope_692 (Nashik) because it demonstrates the most efficient qualified delivery with a confirmed cost per outcome of $7.04, significantly lower than ad_72's $12.32 in Parbhani. Both variants meet the secondary limit of invalid_campaign_code_rate <= 10.0% (7.84% vs 8.14%), but the Nashik variant's superior primary metric efficiency drives the allocation. The breakdown by region and creative visual is the key differentiator, with the Nashik scooping parlour image outperforming the Parbhani parlour image. What would change the plan: If new data showed the Parbhani visual performing better in Nashik or if the invalid code rate for ad_71 exceeded 10.0%, the allocation would shift to ad_72 or a new creative test."
+  }
+}

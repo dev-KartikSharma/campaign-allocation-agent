@@ -1,0 +1,70 @@
+{
+  "case_id": "case_365",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-06",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-06",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_877",
+      "scope_878"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_297",
+      "ad-limit_299"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_877"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4916,
+      "output_tokens": 1077,
+      "cost_usd": 0.0,
+      "latency_ms": 10492,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_365",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_877\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_877\"},\"spend_usd\":1609.58,\"qualifying_outcomes\":336,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_878\"},\"spend_usd\":1609.58,\"qualifying_outcomes\":252,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.39,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.59,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_365\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit featured_bar_substitution_rate <= 10.0%, cutoff=2026-05-06.\"},{\"source_id\":\"hersheys.md\",\"detail\":\"Campaign brief for campaign_27 (Hershey’s · Sell the new HERSHEY’S Creme Bars).\"},{\"source_id\":\"scope_877\",\"detail\":\"Eligible placement in Northeast ($160 cap).\"},{\"source_id\":\"scope_878\",\"detail\":\"Eligible placement in Midwest ($160 cap).\"},{\"source_id\":\"ad-limit_297\",\"detail\":\"Active ad limit for (ad_127, scope_877) effective 2026-05-05: max_spend_usd=$160.\"},{\"source_id\":\"ad-limit_299\",\"detail\":\"Active ad limit for (ad_128, scope_878) effective 2026-05-05: max_spend_usd=$80.\"},{\"source_id\":\"delivery_1662\",\"detail\":\"ad_127 ran in scope_877 on 2026-04-15 with spend=$1609.58.\"},{\"source_id\":\"outcome-report_3495\",\"detail\":\"Qualifying outcome report for (ad_127, scope_877): status=confirmed, outcomes=336.\"},{\"source_id\":\"secondary-report_1731\",\"detail\":\"featured_bar_substitution_rate for (ad_127, scope_877) was 6.38% (42/658).\"},{\"source_id\":\"delivery_1663\",\"detail\":\"ad_128 ran in scope_878 on 2026-04-15 with spend=$1609.58.\"},{\"source_id\":\"outcome-report_3497\",\"detail\":\"Qualifying outcome report for (ad_128, scope_878): status=confirmed, outcomes=252.\"},{\"source_id\":\"secondary-report_1732\",\"detail\":\"featured_bar_substitution_rate for (ad_128, scope_878) was 7.59% (110/1450).\"}]",
+    "rationale": "Allocated $160 to ad_127 in scope_877 (leaving $0 of $160 unallocated) based on confirmed results by 2026-05-06 that satisfy featured_bar_substitution_rate <= 10%. The campaign met its primary cost-per-outcome target ($4.79) and secondary metric (6.38% substitution rate). What would change the plan: if additional spend becomes available before the next retailer promotion cutoff, ad_128 in scope_878 could be reconsidered given its higher cost-per-outcome ($6.39) but still within secondary limits."
+  }
+}

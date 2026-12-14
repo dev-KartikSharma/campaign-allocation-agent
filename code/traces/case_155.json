@@ -1,0 +1,85 @@
+{
+  "case_id": "case_155",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_398"
+    ],
+    "ineligible_scopes": [
+      "scope_399"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_398"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3948,
+      "output_tokens": 2252,
+      "cost_usd": 0.0,
+      "latency_ms": 80943,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='ad_123_vs_ad_124'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4013,
+      "output_tokens": 1821,
+      "cost_usd": 0.0,
+      "latency_ms": 7529,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id=None.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_155",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_398\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_398\"},\"spend_usd\":856.88,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"net_value\",\"value\":5863.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_398\"},\"spend_usd\":856.88,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"value\":3847.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_123\",\"element\":\"cta\",\"proposed_change\":\"Retain 'Shop Now'\",\"reference\":\"CTA 'Shop Now'\",\"reason\":\"ad_123 delivered 160 qualifying outcomes and a 5.74% return rate, outperforming ad_124 which used 'Check availability' and yielded 112 outcomes with a 6.32% return rate. The direct transactional CTA appears to drive higher net value and lower returns.\",\"source_id\":\"ad_123\"},{\"ad_variant_id\":\"ad_124\",\"element\":\"cta\",\"proposed_change\":\"Change 'Check availability' to 'Shop Now' for future iterations\",\"reference\":\"CTA 'Check availability'\",\"reason\":\"The informational CTA resulted in fewer qualifying outcomes (112 vs 160) and a higher return rate (6.32% vs 5.74%), suggesting a mismatch between user intent and purchase commitment, leading to more post-purchase returns.\",\"source_id\":\"ad_124\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_155\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-19.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 (Bose · Sell the Bose Coastal Collection before it sells out).\"},{\"source_id\":\"scope_398\",\"detail\":\"Eligible placement in New York ($155 cap).\"},{\"source_id\":\"delivery_920\",\"detail\":\"ad_123 ran in scope_398 on 2026-06-05 with spend=$856.88.\"},{\"source_id\":\"outcome-report_1872\",\"detail\":\"Qualifying outcome report for (ad_123, scope_398): status=confirmed, outcomes=160.\"},{\"source_id\":\"secondary-report_989\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_398) was 5.74% (28/488).\"},{\"source_id\":\"delivery_921\",\"detail\":\"ad_124 ran in scope_398 on 2026-06-05 with spend=$856.88.\"},{\"source_id\":\"outcome-report_1874\",\"detail\":\"Qualifying outcome report for (ad_124, scope_398): status=confirmed, outcomes=112.\"},{\"source_id\":\"secondary-report_990\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_398) was 6.32% (12/190).\"}]",
+    "rationale": "The $155 allocation goes to ad_123 because it generated a higher net value ($5863.12 vs $3847.12) and a lower return rate (5.74% vs 6.32%) while meeting the secondary limit of <= 8%. The client's question about the discrepancy between placed orders and final results is addressed by the return rates, where ad_123's 'Shop Now' CTA drove more qualified, retained outcomes compared to ad_124's 'Check availability' CTA. The frozen deterministic baseline confirms ad_123 as the superior performer in scope_398. No pending metrics are cited; all findings are confirmed as of 2026-06-19. What would change the plan: if the return rate for ad_123 exceeded the 8.0% limit in subsequent periods, the budget would need to be reassessed or diverted."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "case_id": "case_242",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1188"
+    ],
+    "ineligible_scopes": [
+      "scope_1189"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_1188"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4020,
+      "output_tokens": 1500,
+      "cost_usd": 0.0,
+      "latency_ms": 86245,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_242",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1188\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1188\"},\"spend_usd\":567.63,\"qualifying_outcomes\":133,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1188\"},\"spend_usd\":567.63,\"qualifying_outcomes\":133,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_97\",\"element\":\"Visual and Wording Compliance\",\"proposed_change\":\"Adopt the 'early-access' visual framing and specific drop wording from ad_97's media (media/puma/app-early-access-1829335934289583.jpg) to ensure compliance with the placement approval requirements.\",\"reason\":\"The client requires the shipped creative to use early-access drop wording and visual to gain placement approval; ad_97 is the funded variant in scope_1188 and its media matches the early-access requirement.\",\"source_id\":\"media/puma/app-early-access-1829335934289583.jpg\"},{\"ad_variant_id\":\"ad_97\",\"element\":\"Retention & Intent Filtering\",\"proposed_change\":\"Retain the 'Install Now' CTA observed in ad_97 and evaluate if the visual cues in media/puma/app-early-access-1829335934289583.jpg reduce low-intent installs by monitoring the 7-day uninstall rate.\",\"reason\":\"The question asks if moving the first-order cue earlier reduces low-intent installs; ad_97 currently has a confirmed 7.41% uninstall rate (secondary-report_2158), which is well below the 10% limit, suggesting the current creative successfully filters for high-intent users.\",\"source_id\":\"secondary-report_2158\"},{\"ad_variant_id\":\"ad_98\",\"element\":\"Alternative Visual Testing\",\"proposed_change\":\"Consider ad_98's media (media/puma/app-exclusive-drops-1080446293931056.jpg) for future iterations to compare 'exclusive-drops' vs 'early-access' visual hooks, noting ad_98 has a lower uninstall rate (7.02%).\",\"reason\":\"ad_98 showed a slightly better retention profile (7.02% vs 7.41%) with identical cost-per-outcome, but the current funding and placement requirements prioritize the ad_97 'early-access' compliance.\",\"source_id\":\"media/puma/app-exclusive-drops-1080446293931056.jpg\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_242\",\"detail\":\"Placement review requires early-access drop wording and visual; objective is cost_per_outcome with secondary limit on uninstall rate.\"},{\"source_id\":\"scope_1188\",\"detail\":\"Eligible scope for ad_97 funding ($130 cap in Colorado).\"},{\"source_id\":\"media/puma/app-early-access-1829335934289583.jpg\",\"detail\":\"Visual asset for ad_97 matching the 'early-access' requirement for placement approval.\"},{\"source_id\":\"secondary-report_2158\",\"detail\":\"ad_97 seven_day_uninstall_rate is 7.41%, which meets the <=10.0% limit.\"},{\"source_id\":\"outcome-report_4433\",\"detail\":\"ad_97 has 133 confirmed qualifying outcomes.\"},{\"source_id\":\"puma.md\",\"detail\":\"Campaign brief confirms budget and success criteria for campaign_21.\"}]",
+    "rationale": "The plan funds ad_97 in scope_1188 because its confirmed metrics (cost-per-outcome $4.27, uninstall rate 7.41%) meet all constraints and its 'early-access' visual complies with the placement approval. No new tests are proposed in the comparison section as the budget is fully allocated and the creative requirements are specific. The rationale focuses on maintaining compliance and leveraging ad_97's confirmed retention performance. What would change the plan: if ad_98's 'exclusive-drops' visual were to outperform ad_97 in a future test, the visual strategy might shift, but currently, ad_97 is the only variant compliant with the mandatory early-access wording requirement."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "case_id": "case_195",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-05",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1390",
+      "scope_1391"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_506",
+      "ad-limit_507"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_1390"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_1391"
+      },
+      "allocation_usd": 90
+    }
+  ],
+  "baseline_unallocated_budget_usd": 10,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5827,
+      "output_tokens": 1899,
+      "cost_usd": 0.0,
+      "latency_ms": 7192,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_195",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1390\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1391\"},\"allocation_usd\":90}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1390\"},\"spend_usd\":1593.44,\"qualifying_outcomes\":320,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.98,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_129\",\"scope\":{\"scope_id\":\"scope_1390\"},\"spend_usd\":1593.44,\"qualifying_outcomes\":448,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":15.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1391\"},\"spend_usd\":1593.44,\"qualifying_outcomes\":208,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_127\",\"element\":\"opening video hook (00:00-00:03)\",\"proposed_change\":\"Insert an isolated 3-second 'first-flavor shot' (close-up of Salted Caramel bar break) at 00:00 of media/hersheys/creme-bars-15s-1419606686685883.mp4 to test if early flavor specificity improves qualified orders.\",\"reason\":\"ad_127 meets secondary limit; test addresses the question of whether an isolated first-flavor shot improves outcomes without altering the confirmed CTA 'Shop Now'.\",\"source_id\":\"ad_127\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_127 current 15s video (creme-bars-15s-1419606686685883.mp4) with CTA 'Shop Now'\",\"ad_127 modified 15s video with isolated 00:00-00:03 first-flavor shot + CTA 'Shop Now'\"],\"varied\":[\"Video opening segment 00:00-00:03 (flavor shot presence)\"],\"held_fixed\":[\"ad_127 asset ID\",\"scope_1390 Northeast mobile iOS 35-44 audience\",\"CTA 'Shop Now'\",\"Spend $60 per arm\"],\"decision_rule\":\"Switch to the flavor-shot arm if it reduces cost_per_outcome below $4.98 while keeping featured_bar_substitution_rate <= 10.0%.\",\"estimated_cost_usd\":60,\"available_for_test_usd\":10,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_195\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit featured_bar_substitution_rate <= 10.0%, question asks about $160 split and first-flavor shot test.\"},{\"source_id\":\"ad-limit_506\",\"detail\":\"Active limit for ad_127 in scope_1390: max_spend_usd=$60 effective 2026-05-04.\"},{\"source_id\":\"ad-limit_507\",\"detail\":\"Active limit for ad_128 in scope_1391: max_spend_usd=$90 effective 2026-05-04.\"},{\"source_id\":\"outcome-report_5010\",\"detail\":\"ad_127 in scope_1390: 320 qualifying outcomes, cost_per_outcome $4.98.\"},{\"source_id\":\"secondary-report_2398\",\"detail\":\"ad_127 in scope_1390: featured_bar_substitution_rate 7.98% (meets limit).\"},{\"source_id\":\"outcome-report_5012\",\"detail\":\"ad_128 in scope_1391: 208 qualifying outcomes, cost_per_outcome $7.66.\"},{\"source_id\":\"secondary-report_2399\",\"detail\":\"ad_128 in scope_1391: featured_bar_substitution_rate 7.62% (meets limit).\"},{\"source_id\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"detail\":\"Video asset for ad_127/ad_130/ad_183/ad_208; target for first-flavor shot test.\"}]",
+    "rationale": "Allocations are frozen at $60 for ad_127 (Northeast) and $90 for ad_128 (Midwest) per active limits, leaving $10 unallocated. ad_129 is excluded from allocation because its 15.38% substitution rate violates the 10.0% secondary limit. The proposed first-flavor shot test does not affect today's spend because it requires $60 (per arm) which exceeds the $10 unallocated budget; it remains a pending approval item. What would change the plan: if the test is approved with a lower cost structure or if ad_128's substitution rate rises above 10%, the $10 unallocated budget could be redirected."
+  }
+}

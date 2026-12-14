@@ -1,0 +1,70 @@
+{
+  "case_id": "case_434",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-18",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_916",
+      "scope_918"
+    ],
+    "ineligible_scopes": [
+      "scope_915",
+      "scope_917"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_918"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4382,
+      "output_tokens": 1765,
+      "cost_usd": 0.0,
+      "latency_ms": 8724,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_434",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_918\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_916\"},\"spend_usd\":1107.47,\"qualifying_outcomes\":117,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_918\"},\"spend_usd\":1107.47,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.63,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_64\",\"element\":\"media\",\"proposed_change\":\"Maintain media 'media/draftkings/football-season-app-1321092556798997.jpg' with CTA 'Install Now' and extend delivery in scope_918, as it drives the lowest confirmed cost per outcome ($5.68).\",\"reference\":\"media/draftkings/football-season-app-1321092556798997.jpg\",\"reason\":\"The football-themed creative in scope_918 achieved 195 qualifying outcomes vs. 117 for the battle-royale creative in scope_916, aligning with the goal of cost efficiency for eligible first app opens.\",\"source_id\":\"ad_64\"},{\"ad_variant_id\":\"ad_63\",\"element\":\"media\",\"proposed_change\":\"Deprioritize 'media/draftkings/battle-royale-app-1697032385453118.jpg' in scope_916 due to higher cost per outcome ($9.47) compared to the football creative.\",\"reference\":\"media/draftkings/battle-royale-app-1697032385453118.jpg\",\"reason\":\"Lower outcome volume (117 vs 195) and higher cost per eligible app open suggest the battle-royale angle is less efficient for this specific audience objective.\",\"source_id\":\"ad_63\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_64\",\"ad_63\"],\"varied\":[\"media_theme\"],\"held_fixed\":[\"scope_id\",\"cta_install_now\",\"device_desktop\",\"os_web\"],\"decision_rule\":\"If ad_63's cost_per_outcome drops below ad_64's $5.68 or secondary metric exceeds 5.0%, shift allocation to ad_64 exclusively.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_434\",\"detail\":\"Objective=cost_per_outcome, budget=$140, secondary limit install_eligibility_rejection_rate <= 5.0%, cutoff=2026-09-18.\"},{\"source_id\":\"draftkings.md\",\"detail\":\"Campaign brief for campaign_14 (DraftKings · Get football fans through their first app session).\"},{\"source_id\":\"scope_916\",\"detail\":\"Eligible placement in designated area A ($140 cap).\"},{\"source_id\":\"scope_918\",\"detail\":\"Eligible placement in designated area B ($140 cap).\"},{\"source_id\":\"delivery_1717\",\"detail\":\"ad_63 ran in scope_916 on 2026-09-06 with spend=$1107.47.\"},{\"source_id\":\"outcome-report_3609\",\"detail\":\"Qualifying outcome report for (ad_63, scope_916): status=confirmed, outcomes=117.\"},{\"source_id\":\"secondary-report_1786\",\"detail\":\"install_eligibility_rejection_rate for (ad_63, scope_916) was 2.38% (13/546).\"},{\"source_id\":\"delivery_1719\",\"detail\":\"ad_64 ran in scope_918 on 2026-09-06 with spend=$1107.47.\"},{\"source_id\":\"outcome-report_3613\",\"detail\":\"Qualifying outcome report for (ad_64, scope_918): status=confirmed, outcomes=195.\"},{\"source_id\":\"secondary-report_1788\",\"detail\":\"install_eligibility_rejection_rate for (ad_64, scope_918) was 2.63% (13/494).\"}]",
+    "rationale": "The $140 allocation to ad_64 in scope_918 targets the most efficient delivery for eligible first app opens, as it achieved a confirmed cost per outcome of $5.68 compared to $9.47 for ad_63. This selection is backed by 195 qualifying outcomes versus 117 for the alternative, with both variants meeting the secondary limit of < 5.0% install rejection rate. What would change the plan: If subsequent metrics for ad_63 show improved cost efficiency or if ad_64's secondary rate exceeds the 5.0% limit, the allocation would shift to the superior variant."
+  }
+}

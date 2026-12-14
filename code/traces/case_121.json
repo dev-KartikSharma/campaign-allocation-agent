@@ -1,0 +1,76 @@
+{
+  "case_id": "case_121",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": 27.0,
+    "one_time_fee_usd": 6.0,
+    "estimated_test_cost_usd": 60.0,
+    "start_date": "2026-09-23",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_319",
+      "scope_320"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_58"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_319"
+      },
+      "allocation_usd": 52
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_320"
+      },
+      "allocation_usd": 70
+    }
+  ],
+  "baseline_unallocated_budget_usd": 62,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6553,
+      "output_tokens": 2137,
+      "cost_usd": 0.0,
+      "latency_ms": 70453,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_121",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_319\"},\"allocation_usd\":52},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_320\"},\"allocation_usd\":70}]",
+    "unallocated_budget_usd": "62",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_319\"},\"spend_usd\":92.0,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_319\"},\"spend_usd\":92.0,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":13.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_320\"},\"spend_usd\":92.0,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":8.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_93\",\"element\":\"CTA and early size availability cue\",\"proposed_change\":\"Incorporate ad_93's CTA ('See available sizes') into ad_92 to provide buyers with an early size cue in California.\",\"reference\":\"ad_93 CTA (See available sizes)\",\"reason\":\"ad_93 achieved lower cost per outcome ($2.79) with an explicit size-check CTA, and pairing this cue with ad_92's compliant return rate (7.55%) addresses the client's goal of giving buyers earlier size cues to reduce returns.\",\"source_id\":\"ad_93\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_92 with CTA 'Shop Now'\",\"ad_92 variant with CTA 'See available sizes'\"],\"varied\":[\"CTA ('Shop Now' vs 'See available sizes')\"],\"held_fixed\":[\"California audience (scope_319)\",\"mobile iOS platform\",\"media spend per arm ($27)\",\"one-time setup fee ($6)\"],\"decision_rule\":\"Switch to the early size-cue variant ('See available sizes') if it lowers or matches cost per outcome while maintaining eligible_air_monarch_iv_return_rate <= 10.0% after the return window settles.\",\"estimated_cost_usd\":60.0,\"available_for_test_usd\":62,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_121\",\"detail\":\"Objective=cost_per_outcome, budget=$184, secondary limit eligible_air_monarch_iv_return_rate <= 10.0%.\"},{\"source_id\":\"nike.md\",\"detail\":\"Campaign brief for campaign_20 (Nike · Sell the Air Monarch IV on and off the field).\"},{\"source_id\":\"scope_319\",\"detail\":\"Eligible placement in California ($91 cap).\"},{\"source_id\":\"scope_320\",\"detail\":\"Eligible placement in New York ($70 cap).\"},{\"source_id\":\"ad-limit_58\",\"detail\":\"Active ad limit for (ad_92, scope_319): max_spend_usd=$52.\"},{\"source_id\":\"delivery_798\",\"detail\":\"ad_92 ran in scope_319 on 2026-09-11 with spend=$92.\"},{\"source_id\":\"outcome-report_1595\",\"detail\":\"Qualifying outcome report for (ad_92, scope_319): status=confirmed, outcomes=26.\"},{\"source_id\":\"secondary-report_867\",\"detail\":\"eligible_air_monarch_iv_return_rate for (ad_92, scope_319) was 7.55%.\"},{\"source_id\":\"delivery_800\",\"detail\":\"ad_93 ran in scope_319 on 2026-09-11 with spend=$92.\"},{\"source_id\":\"outcome-report_1599\",\"detail\":\"Qualifying outcome report for (ad_93, scope_319): status=confirmed, outcomes=33.\"},{\"source_id\":\"secondary-report_869\",\"detail\":\"eligible_air_monarch_iv_return_rate for (ad_93, scope_319) was 13.11% (violating the 10% limit).\"},{\"source_id\":\"delivery_799\",\"detail\":\"ad_93 ran in scope_320 on 2026-09-11 with spend=$92.\"},{\"source_id\":\"outcome-report_1597\",\"detail\":\"Qualifying outcome report for (ad_93, scope_320): status=confirmed, outcomes=19.\"},{\"source_id\":\"secondary-report_868\",\"detail\":\"eligible_air_monarch_iv_return_rate for (ad_93, scope_320) was 8.16%.\"},{\"source_id\":\"ad_93\",\"detail\":\"ad_93 features CTA 'See available sizes'.\"}]",
+    "rationale": "The campaign plan fully funds approved rollout placements in California (ad_92 in scope_319 up to its $52 cap) and New York (ad_93 in scope_320 up to its $70 cap), satisfying secondary return rate limits. The remaining $62 unallocated budget fully supports the proposed $60 A/B test ($27 per arm plus $6 setup fee) in California to test early size cues ('See available sizes' from ad_93) against ad_92. What would change the plan: If the test variant fails to maintain the return rate at or below 10.0% once settled, rollout allocations will remain restricted to the safe baseline variants."
+  }
+}

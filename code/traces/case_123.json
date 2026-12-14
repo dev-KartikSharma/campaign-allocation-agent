@@ -1,0 +1,100 @@
+{
+  "case_id": "case_123",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-25",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_217"
+    ],
+    "ineligible_scopes": [
+      "scope_218"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_123"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_176",
+      "scope": {
+        "scope_id": "scope_217"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6250,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "latency_ms": 69522,
+      "guard_passed": false,
+      "guard_errors": [
+        "Field 'creative_recommendations' must be a JSON array of objects.",
+        "Field 'comparisons' must be a JSON array of objects.",
+        "Field 'evidence_refs' must be a JSON array of objects.",
+        "rationale must be a non-empty string."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7171,
+      "output_tokens": 1631,
+      "cost_usd": 0.0,
+      "latency_ms": 71888,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "llm_allocation_override_discarded": {
+    "llm_allocations": null,
+    "llm_unallocated_budget_usd": null,
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_176",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "baseline_unallocated_budget_usd": 0
+  },
+  "csv_row": {
+    "case_id": "case_123",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_176\",\"scope\":{\"scope_id\":\"scope_217\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_217\"},\"spend_usd\":606.06,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.6,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_176\",\"scope\":{\"scope_id\":\"scope_217\"},\"spend_usd\":606.06,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":7.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_176\",\"element\":\"Opening headline and CTA label\",\"proposed_change\":\"Retain ad_176's winning offer and CTA ('Learn More') and test a clearer eligibility/value opening line against the current headline (ad_176) in a controlled A/B test.\",\"reason\":\"ad_176 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_176\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_123\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from no label to “Learn More”.\"],\"held_fixed\":[\"Both arms shared audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"and total arm spend. The CHAGEE control ran on Instagram feed in Los Angeles on 2026-07-12.\"],\"finding\":\"arm_01 (ad_102, spend=$606.06, outcomes=78): cost_per_outcome=7.77 USD; paid_pickup_cancellation_rate=6.6% (28/424, passed <= 8%). arm_02 (ad_176, spend=$606.06, outcomes=162): cost_per_outcome=3.74 USD; paid_pickup_cancellation_rate=7.5% (36/480, passed <= 8%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_123\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit paid_pickup_cancellation_rate <= 8.0%, cutoff=2026-07-25.\"},{\"source_id\":\"chagee.md\",\"detail\":\"Campaign brief for campaign_22 (CHAGEE · Sell the new tiramisu teas).\"},{\"source_id\":\"scope_217\",\"detail\":\"Eligible placement in Los Angeles ($135 cap).\"},{\"source_id\":\"ab-test_123\",\"detail\":\"Completed A/B comparison reported on 2026-07-21 with 2 arms.\"},{\"source_id\":\"delivery_660\",\"detail\":\"ad_102 ran in scope_217 on 2026-07-12 with spend=$606.06.\"},{\"source_id\":\"outcome-report_1376\",\"detail\":\"Qualifying outcome report for (ad_102, scope_217): status=confirmed, outcomes=78.\"},{\"source_id\":\"secondary-report_755\",\"detail\":\"paid_pickup_cancellation_rate for (ad_102, scope_217) was 6.6% (28/424).\"},{\"source_id\":\"delivery_661\",\"detail\":\"ad_176 ran in scope_217 on 2026-07-12 with spend=$606.06.\"},{\"source_id\":\"outcome-report_1378\",\"detail\":\"Qualifying outcome report for (ad_176, scope_217): status=confirmed, outcomes=162.\"},{\"source_id\":\"secondary-report_756\",\"detail\":\"paid_pickup_cancellation_rate for (ad_176, scope_217) was 7.5% (36/480).\"},{\"source_id\":\"ad_176\",\"detail\":\"ad_176 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $135 to ad_176 in scope_217 (leaving $0 of $135 unallocated) based on confirmed results by 2026-07-25 that satisfy paid_pickup_cancellation_rate <= 8%."
+  }
+}

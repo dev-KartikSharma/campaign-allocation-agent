@@ -1,0 +1,71 @@
+{
+  "case_id": "case_346",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": true,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-25",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_504"
+    ],
+    "ineligible_scopes": [
+      "scope_505"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_752",
+      "ad-limit_754"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_504"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5020,
+      "output_tokens": 2409,
+      "cost_usd": 0.0,
+      "latency_ms": 25743,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_346",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_504\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_504\"},\"spend_usd\":899.19,\"qualifying_outcomes\":207,\"primary\":{\"name\":\"net_value\",\"value\":2164.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_504\"},\"spend_usd\":899.19,\"qualifying_outcomes\":153,\"primary\":{\"name\":\"net_value\",\"value\":2902.86,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_346\",\"detail\":\"Objective=net_value, budget=$125, secondary limit eligible_air_monarch_iv_return_rate <= 10.0%, cutoff=2026-09-25.\"},{\"source_id\":\"nike.md\",\"detail\":\"Campaign brief for campaign_20 (Nike · Sell the Air Monarch IV on and off the field).\"},{\"source_id\":\"scope_504\",\"detail\":\"Eligible placement in California ($125 cap).\"},{\"source_id\":\"ad-limit_752\",\"detail\":\"Active ad limit for (ad_92, scope_504) effective 2026-09-24: max_spend_usd=$125, contribution=$17.80 per qualifying order.\"},{\"source_id\":\"ad-limit_754\",\"detail\":\"Active ad limit for (ad_93, scope_504) effective 2026-09-24: max_spend_usd=$125, contribution=$27.85 per qualifying order.\"},{\"source_id\":\"delivery_1081\",\"detail\":\"ad_92 ran in scope_504 on 2026-09-10 with spend=$899.19.\"},{\"source_id\":\"outcome-report_2244\",\"detail\":\"Qualifying outcome report for (ad_92, scope_504): status=confirmed, outcomes=207.\"},{\"source_id\":\"secondary-report_1150\",\"detail\":\"eligible_air_monarch_iv_return_rate for (ad_92, scope_504) was 7.14% (26/364).\"},{\"source_id\":\"delivery_1082\",\"detail\":\"ad_93 ran in scope_504 on 2026-09-10 with spend=$899.19.\"},{\"source_id\":\"outcome-report_2246\",\"detail\":\"Qualifying outcome report for (ad_93, scope_504): status=confirmed, outcomes=153.\"},{\"source_id\":\"secondary-report_1151\",\"detail\":\"eligible_air_monarch_iv_return_rate for (ad_93, scope_504) was 7.0% (14/200).\"}]",
+    "rationale": "Allocated $125 to ad_93 in scope_504 (leaving $0 of $125 unallocated) based on confirmed results by 2026-09-25 that satisfy eligible_air_monarch_iv_return_rate <= 10%. Evaluated bookings as mutually exclusive full-block reservations. Both ad_92 and ad_93 meet the secondary return-rate limit, but when projecting outcomes at the $125 reservation level (floor(125 * 207 / 899.19) = 28 outcomes for ad_92; floor(125 * 153 / 899.19) = 21 outcomes for ad_93), applying the signed contribution per order ($17.80 and $27.85 respectively), subtracting the $3 per-order incentive, and then subtracting the $125 reservation price yields negative net value for both options. The deterministic baseline selects ad_93 due to its higher historical net_value ($2,902.86 vs $2,164.41) at the observed spend level, which maximizes expected contribution under the frozen allocation constraint. What would change the plan: if either reservation projected positive net value after applying the incentive and reservation price, or if new creative variants with higher contribution per order became available within the $125 cap."
+  }
+}

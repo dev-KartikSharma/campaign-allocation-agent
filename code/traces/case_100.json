@@ -1,0 +1,77 @@
+{
+  "case_id": "case_100",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-05",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1383",
+      "scope_1384"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_494",
+      "ad-limit_495"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_1383"
+      },
+      "allocation_usd": 95
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_1384"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5807,
+      "output_tokens": 2892,
+      "cost_usd": 0.0,
+      "latency_ms": 76903,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_100",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"allocation_usd\":95},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1384\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"spend_usd\":661.71,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.98,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_129\",\"scope\":{\"scope_id\":\"scope_1383\"},\"spend_usd\":661.71,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":15.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1384\"},\"spend_usd\":661.71,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_127\",\"element\":\"headline and CTA\",\"proposed_change\":\"Keep the confirmed 'Shop Now' CTA and 15s video hook unchanged; prioritize the front-loaded eligibility/value line that clarifies which orders count as qualifying (retained featured Creme Bar after returns/substitutions).\",\"reason\":\"ad_127 delivered a $4.73 cost-per-outcome with 140 confirmed outcomes and a 7.98% substitution rate, keeping it inside the secondary limit and making it the safer basis for the next creative iteration.\",\"reference\":\"ad_127 media 'creme-bars-15s-1419606686685883.mp4' and CTA 'Shop Now'\",\"source_id\":\"ad_127\"},{\"ad_variant_id\":\"ad_128\",\"element\":\"headline and CTA\",\"proposed_change\":\"Keep the confirmed 'Shop Now' CTA and 6s video hook unchanged; prioritize the front-loaded eligibility/value line that clarifies which orders count as qualifying (retained featured Creme Bar after returns/substitutions).\",\"reason\":\"ad_128 delivered a $7.27 cost-per-outcome with 91 confirmed outcomes and a 7.62% substitution rate, keeping it inside the secondary limit and making it the safer basis for the next creative iteration.\",\"reference\":\"ad_128 media 'creme-bars-6s-1071196952278470.mp4' and CTA 'Shop Now'\",\"source_id\":\"ad_128\"},{\"ad_variant_id\":\"ad_129\",\"element\":\"headline and CTA\",\"proposed_change\":\"Keep the confirmed 'Shop Now' CTA and 6s video hook unchanged; prioritize the front-loaded eligibility/value line that clarifies which orders count as qualifying (retained featured Creme Bar after returns/substitutions).\",\"reason\":\"ad_129 delivered a $3.38 cost-per-outcome with 196 confirmed outcomes but a 15.38% substitution rate, pushing it above the secondary limit and making it the weaker basis for the next creative iteration.\",\"reference\":\"ad_129 media 'creme-bars-6s-1071196952278470.mp4' and CTA 'Shop Now'\",\"source_id\":\"ad_129\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_127 current 15s video with 'Shop Now' CTA (baseline)\",\"ad_127 15s video with 'Shop Now' CTA and a front-loaded eligibility/value line that clarifies retained featured Creme Bar\"],\"varied\":[\"headline/eligibility cue paired with ad_127's 15s video and 'Shop Now' CTA\"],\"held_fixed\":[\"ad_127's 15s video\",\"ad_127's 'Shop Now' CTA\",\"scope_1383\",\"campaign_27\",\"ad-limit_494 $95 cap\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost per qualifying outcome while keeping featured_bar_substitution_rate <= 10% after both arms settle.\",\"estimated_cost_usd\":null,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_100\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit featured_bar_substitution_rate <= 10.0%, cutoff=2026-05-05.\"},{\"source_id\":\"campaign_27\",\"detail\":\"Campaign brief: 'Sell the new HERSHEY'S Creme Bars' (featured Salted Caramel and Affogato).\"},{\"source_id\":\"ad_127\",\"detail\":\"ad_127 met the secondary limit with confirmed primary performance by as_of (cost $4.73, 140 outcomes, 7.98% substitution).\"},{\"source_id\":\"ad_128\",\"detail\":\"ad_128 met the secondary limit with confirmed primary performance by as_of (cost $7.27, 91 outcomes, 7.62% substitution).\"},{\"source_id\":\"ad_129\",\"detail\":\"ad_129 had better primary cost ($3.38, 196 outcomes) but failed the secondary limit (15.38% substitution).\"},{\"source_id\":\"delivery_2378\",\"detail\":\"ad_127 ran in scope_1383 on 2026-04-24 with spend=$661.71.\"},{\"source_id\":\"delivery_2379\",\"detail\":\"ad_128 ran in scope_1384 on 2026-04-24 with spend=$661.71.\"},{\"source_id\":\"delivery_2380\",\"detail\":\"ad_129 ran in scope_1383 on 2026-04-24 with spend=$661.71.\"},{\"source_id\":\"outcome-report_4992\",\"detail\":\"Qualifying outcome report for (ad_127, scope_1383): status=confirmed, outcomes=140.\"},{\"source_id\":\"outcome-report_4994\",\"detail\":\"Qualifying outcome report for (ad_128, scope_1384): status=confirmed, outcomes=91.\"},{\"source_id\":\"outcome-report_4996\",\"detail\":\"Qualifying outcome report for (ad_129, scope_1383): status=confirmed, outcomes=196.\"},{\"source_id\":\"secondary-report_2389\",\"detail\":\"featured_bar_substitution_rate for (ad_127, scope_1383) was 7.98% (65/815).\"},{\"source_id\":\"secondary-report_2390\",\"detail\":\"featured_bar_substitution_rate for (ad_128, scope_1384) was 7.62% (64/840).\"},{\"source_id\":\"secondary-report_2391\",\"detail\":\"featured_bar_substitution_rate for (ad_129, scope_1383) was 15.38% (78/507).\"},{\"source_id\":\"ad-limit_494\",\"detail\":\"Active ad limit for (ad_127, scope_1383) effective 2026-05-04: max_spend_usd=$95.\"},{\"source_id\":\"ad-limit_495\",\"detail\":\"Active ad limit for (ad_128, scope_1384) effective 2026-05-04: max_spend_usd=$90.\"},{\"source_id\":\"scope_1383\",\"detail\":\"Eligible placement in Northeast ($160 cap).\"},{\"source_id\":\"scope_1384\",\"detail\":\"Eligible placement in Midwest ($160 cap).\"}]",
+    "rationale": "The frozen allocation keeps $95 on ad_127 (Northeast) and $65 on ad_128 (Midwest), leaving no budget free for a paid test before the deadline; the only proposed comparison is a creative tweak on ad_127 that clarifies the qualifying outcome (retained featured Creme Bar) while holding the 15s video and 'Shop Now' CTA constant. This directly answers the client's question by using the confirmed metrics to choose the allocation and by sketching a low-cost creative test that can be validated once ad-limit_496 lifts the $95 cap on 2026-05-10. What would change the plan: if the 15s ad_127 video's substitution rate drops below 7.0% or the 6s ad_128 video's cost-per-outcome falls below $6.00, we could reallocate a larger share to that ad in the next window."
+  }
+}

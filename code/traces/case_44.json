@@ -1,0 +1,69 @@
+{
+  "case_id": "case_44",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {
+      "ad_50": 22.0,
+      "ad_51": 25.0
+    },
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1380"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1380"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4037,
+      "output_tokens": 1309,
+      "cost_usd": 0.0,
+      "latency_ms": 7918,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_44",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1380\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1380\"},\"spend_usd\":775.1,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"net_value\",\"value\":3624.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1380\"},\"spend_usd\":775.1,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"net_value\",\"value\":3224.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_50\",\"element\":\"video\",\"proposed_change\":\"Retain the existing Cozy Cottage video asset as the primary lead\",\"reference\":\"media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\",\"reason\":\"Ad_50 generated the highest net value ($3,624.9) and lowest late delivery rate (4.29%) with confirmed outcomes.\",\"source_id\":\"delivery_2374\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_44\",\"detail\":\"Objective=net_value, budget=$125, secondary limit late_gift_delivery_rate <= 8.0%, cutoff=2026-12-16.\"},{\"source_id\":\"barnes-and-noble.md\",\"detail\":\"Campaign brief for campaign_11 (Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble).\"},{\"source_id\":\"scope_1380\",\"detail\":\"Eligible placement in Northeast ($125 cap).\"},{\"source_id\":\"delivery_2374\",\"detail\":\"ad_50 ran in scope_1380 on 2026-12-02 with spend=$775.1.\"},{\"source_id\":\"outcome-report_4984\",\"detail\":\"Qualifying outcome report for (ad_50, scope_1380): status=confirmed, outcomes=200.\"},{\"source_id\":\"secondary-report_2385\",\"detail\":\"late_gift_delivery_rate for (ad_50, scope_1380) was 4.29% (18/420).\"},{\"source_id\":\"delivery_2375\",\"detail\":\"ad_51 ran in scope_1380 on 2026-12-02 with spend=$775.1.\"},{\"source_id\":\"outcome-report_4986\",\"detail\":\"Qualifying outcome report for (ad_51, scope_1380): status=confirmed, outcomes=160.\"},{\"source_id\":\"secondary-report_2386\",\"detail\":\"late_gift_delivery_rate for (ad_51, scope_1380) was 4.84% (24/496).\"}]",
+    "rationale": "Allocated the full $125 budget to ad_50 because it demonstrated a higher net contribution of $3,624.90 compared to ad_51's $3,224.90 over the same historical spend. This choice also preserves the service limit more safely, as ad_50 achieved a 4.29% late delivery rate against the 8.0% threshold. No creative changes are recommended as no new test slots are active; the plan relies on the confirmed performance of the existing Cozy Cottage video. What would change the plan: if ad_51's signed contribution increased to exceed ad_50's effective value-per-unit or if ad_50's late delivery rate breached the 8% limit in subsequent data."
+  }
+}

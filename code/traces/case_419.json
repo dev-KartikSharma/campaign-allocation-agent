@@ -1,0 +1,100 @@
+{
+  "case_id": "case_419",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-28",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-28",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_906",
+      "scope_907"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_332",
+      "ad-limit_333"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_906"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_907"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 25,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6265,
+      "output_tokens": 1916,
+      "cost_usd": 0.0,
+      "latency_ms": 26050,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='cmp_01_vs_05_nyc'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1].varied must be a non-empty list of strings.",
+        "comparisons[1] unknown or post-cutoff comparison_id='ad_05_chicago_performance'.",
+        "comparisons[1] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6397,
+      "output_tokens": 1956,
+      "cost_usd": 0.0,
+      "latency_ms": 21903,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='ad_01_vs_ad_05_nyc'.",
+        "comparisons[0] analyzed comparison missing finding.",
+        "comparisons[1] unknown or post-cutoff comparison_id='ad_05_nyc_vs_chicago'.",
+        "comparisons[1] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_419",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_906\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_907\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "25",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_906\"},\"spend_usd\":224.19,\"qualifying_outcomes\":63,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_906\"},\"spend_usd\":224.19,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_907\"},\"spend_usd\":238.2,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_01\",\"element\":\"on_screen_text\",\"proposed_change\":\"Add 'keeps homes safer' tagline below main message\",\"reference\":\"on_screen_text: ['Anchoring furniture', 'keeps homes safer']\",\"reason\":\"ad_01 achieved lowest CPO ($3.56) with strong secondary metric (9.46% rejection rate), and its creative already includes safety messaging that resonates with NYC audience\",\"source_id\":\"delivery_1702\"},{\"ad_variant_id\":\"ad_05\",\"element\":\"visual_elements\",\"proposed_change\":\"Replace 'items sliding off dresser' with 'child playing nearby' to match ad_01's family context\",\"reference\":\"visual_elements: ['Middle-aged woman gesturing 'no' with her finger', 'White dresser tipping forward', 'Items sliding off the top of the dresser']\",\"reason\":\"ad_05 in Chicago showed higher CPO ($6.62) despite similar rejection rate; adopting ad_01's family-safe visual context may improve performance\",\"source_id\":\"delivery_1704\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_419\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit kit_eligibility_rejection_rate <= 12.0%, cutoff=2026-01-28.\"},{\"source_id\":\"ikea.md\",\"detail\":\"Campaign brief for campaign_01 (IKEA · Get the free wall-anchoring kit).\"},{\"source_id\":\"scope_906\",\"detail\":\"Eligible placement in New York City ($60 cap).\"},{\"source_id\":\"scope_907\",\"detail\":\"Eligible placement in Chicago ($35 cap).\"},{\"source_id\":\"ad-limit_332\",\"detail\":\"Active ad limit for (ad_01, scope_906) effective 2026-01-27: max_spend_usd=$60.\"},{\"source_id\":\"ad-limit_333\",\"detail\":\"Active ad limit for (ad_05, scope_906) effective 2026-01-27: max_spend_usd=$60.\"},{\"source_id\":\"delivery_1702\",\"detail\":\"ad_01 ran in scope_906 on 2025-02-18 with spend=$224.19.\"},{\"source_id\":\"outcome-report_3577\",\"detail\":\"Qualifying outcome report for (ad_01, scope_906): status=confirmed, outcomes=63.\"},{\"source_id\":\"secondary-report_1771\",\"detail\":\"kit_eligibility_rejection_rate for (ad_01, scope_906) was 9.46% (35/370).\"},{\"source_id\":\"delivery_1703\",\"detail\":\"ad_05 ran in scope_906 on 2025-02-18 with spend=$224.19.\"},{\"source_id\":\"outcome-report_3579\",\"detail\":\"Qualifying outcome report for (ad_05, scope_906): status=confirmed, outcomes=45.\"},{\"source_id\":\"secondary-report_1772\",\"detail\":\"kit_eligibility_rejection_rate for (ad_05, scope_906) was 9.38% (21/224).\"},{\"source_id\":\"delivery_1704\",\"detail\":\"ad_05 ran in scope_907 on 2025-02-18 with spend=$238.2.\"},{\"source_id\":\"outcome-report_3581\",\"detail\":\"Qualifying outcome report for (ad_05, scope_907): status=confirmed, outcomes=36.\"},{\"source_id\":\"secondary-report_1773\",\"detail\":\"kit_eligibility_rejection_rate for (ad_05, scope_907) was 9.73% (22/226).\"}]",
+    "rationale": "Allocated $60 to ad_01 in scope_906 (NYC) and $35 to ad_05 in scope_907 (Chicago) based on confirmed results by 2026-01-28 that satisfy kit_eligibility_rejection_rate <= 12%. ad_01 achieved the lowest CPO ($3.56) in NYC, while ad_05 in Chicago showed higher CPO ($6.62) despite meeting secondary limits. What would change the plan: if post-cutoff data shows ad_05 in NYC outperforming ad_01, or if new creative variants demonstrate superior CPO while maintaining secondary metric compliance."
+  }
+}

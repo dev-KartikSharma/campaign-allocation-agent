@@ -1,0 +1,77 @@
+{
+  "case_id": "case_605",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1053",
+      "scope_1054"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_466",
+      "ad-limit_467"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_1053"
+      },
+      "allocation_usd": 72
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_1054"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 38,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4865,
+      "output_tokens": 1904,
+      "cost_usd": 0.0,
+      "latency_ms": 6710,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_605",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1053\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1054\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "38",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1053\"},\"spend_usd\":1060.36,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":4.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1053\"},\"spend_usd\":1060.36,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1054\"},\"spend_usd\":1126.58,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_68\",\"element\":\"media\",\"proposed_change\":\"Prioritize the 'festive-plans-2' video asset and CTA 'Learn more' for allocation. While ad_67 shares the 'festive-plans-1' asset and CTA 'Learn more', ad_68 delivered superior confirmed outcomes in Greater London.\",\"reference\":\"media/red-bull/festive-plans-2-4732549503647523.mp4\",\"reason\":\"In scope_1053, ad_68 ($4.73/op) outperformed ad_67 ($7.57/op) using the 'festive-plans-2' asset. ad_68 is the only variant in scope_1054.\",\"source_id\":\"ad_68\"},{\"ad_variant_id\":\"ad_68\",\"element\":\"audience\",\"proposed_change\":\"Allocate $35 to West Midlands (scope_1054) as it is the only approved delivery for that region. The CTA 'Learn more' and 'festive-plans-2' asset are validated here, though at a higher cost per order.\",\"reference\":\"scope_1054\",\"reason\":\"ad_68 is the sole funded variant in West Midlands with a confirmed cost of $11.50/op, which is higher than the London performance, but remains within the secondary limit of 8.0%.\",\"source_id\":\"ad_68\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_67 with CTA 'Learn more' and asset festive-plans-1\",\"ad_68 with CTA 'Learn more' and asset festive-plans-2\"],\"varied\":[\"Creative video asset (festive-plans-1 vs festive-plans-2)\"],\"held_fixed\":[\"CTA 'Learn more'\",\"Scope_1053 audience (Greater London, 25-34, iOS)\"],\"decision_rule\":\"If ad_67's lower cancellation rate (4.65% vs 5.45%) drives long-term inventory retention, test ad_67 in scope_1053 despite its higher cost per outcome.\",\"estimated_cost_usd\":38.0,\"available_for_test_usd\":38,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_605\",\"detail\":\"Case constraints and objective: cost_per_outcome, total budget $145.0.\"},{\"source_id\":\"ad_68\",\"detail\":\"Winner in scope_1053 ($4.73/op) and only option in scope_1054 ($11.50/op). Uses 'festive-plans-2' asset.\"},{\"source_id\":\"ad_67\",\"detail\":\"Outlier in scope_1053 ($7.57/op) with better cancellation rate. Uses 'festive-plans-1' asset.\"},{\"source_id\":\"outcome-report_4032\",\"detail\":\"Confirmed 224 qualifying outcomes for ad_68 in scope_1053.\"},{\"source_id\":\"secondary-report_1987\",\"detail\":\"5.45% cancellation rate for ad_68 in scope_1053, well under the 8% limit.\"},{\"source_id\":\"scope_1054\",\"detail\":\"West Midlands eligible placement with a hard cap of $35.0.\"},{\"source_id\":\"ad-limit_467\",\"detail\":\"Active placement approval for ad_68 in scope_1053, allowing the full $72.0 allocation.\"}]",
+    "rationale": "The plan allocates $72 to ad_68 in Greater London and $35 to ad_68 in West Midlands, fully utilizing the maximum spend caps for each region based on confirmed delivery results. Although ad_68 has a higher cancellation rate than ad_67 in the London scope, it still satisfies the 8% secondary limit while achieving a significantly lower cost per order ($4.73 vs $7.57). We recommend maintaining ad_68 as the primary funded version for its superior primary objective performance. Given the $38 unallocated budget room, the plan allows for a proposed test of ad_67 to see if its 4.65% cancellation rate is sufficient to justify the cost premium for inventory protection before the holiday window closes."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "case_id": "case_234",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-07",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-02-07",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_787",
+      "scope_788"
+    ],
+    "ineligible_scopes": [
+      "scope_789"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_788"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5809,
+      "output_tokens": 1926,
+      "cost_usd": 0.0,
+      "latency_ms": 5053,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_234",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_788\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_787\"},\"spend_usd\":1207.7,\"qualifying_outcomes\":190,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_787\"},\"spend_usd\":1207.7,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_788\"},\"spend_usd\":1207.7,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.87,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_788\"},\"spend_usd\":1207.7,\"qualifying_outcomes\":230,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_234\",\"detail\":\"Objective=cost_per_outcome, budget=$145, secondary limit post_publish_verification_failure_rate <= 10.0%, cutoff=2026-02-07.\"},{\"source_id\":\"lovable.md\",\"detail\":\"Campaign brief for campaign_24 (Lovable · Get first-time builders to publish a working project).\"},{\"source_id\":\"scope_787\",\"detail\":\"Eligible placement in Northeast ($0 cap).\"},{\"source_id\":\"scope_788\",\"detail\":\"Eligible placement in Northeast ($145 cap).\"},{\"source_id\":\"delivery_1522\",\"detail\":\"ad_113 ran in scope_787 on 2025-11-26 with spend=$1207.7.\"},{\"source_id\":\"outcome-report_3201\",\"detail\":\"Qualifying outcome report for (ad_113, scope_787): status=confirmed, outcomes=190.\"},{\"source_id\":\"secondary-report_1591\",\"detail\":\"post_publish_verification_failure_rate for (ad_113, scope_787) was 6.45% (40/620).\"},{\"source_id\":\"delivery_1523\",\"detail\":\"ad_114 ran in scope_787 on 2025-11-26 with spend=$1207.7.\"},{\"source_id\":\"outcome-report_3203\",\"detail\":\"Qualifying outcome report for (ad_114, scope_787): status=confirmed, outcomes=110.\"},{\"source_id\":\"secondary-report_1592\",\"detail\":\"post_publish_verification_failure_rate for (ad_114, scope_787) was 7.62% (72/945).\"},{\"source_id\":\"delivery_1524\",\"detail\":\"ad_113 ran in scope_788 on 2025-11-26 with spend=$1207.7.\"},{\"source_id\":\"outcome-report_3205\",\"detail\":\"Qualifying outcome report for (ad_113, scope_788): status=confirmed, outcomes=100.\"},{\"source_id\":\"secondary-report_1593\",\"detail\":\"post_publish_verification_failure_rate for (ad_113, scope_788) was 7.87% (70/890).\"},{\"source_id\":\"delivery_1525\",\"detail\":\"ad_114 ran in scope_788 on 2025-11-26 with spend=$1207.7.\"},{\"source_id\":\"outcome-report_3207\",\"detail\":\"Qualifying outcome report for (ad_114, scope_788): status=confirmed, outcomes=230.\"},{\"source_id\":\"secondary-report_1594\",\"detail\":\"post_publish_verification_failure_rate for (ad_114, scope_788) was 6.67% (30/450).\"}]",
+    "rationale": "Allocated $145 to ad_114 in scope_788 (leaving $0 of $145 unallocated) based on confirmed results by 2026-02-07 that satisfy post_publish_verification_failure_rate <= 10%. The deterministic baseline prioritized ad_114 in scope_788 because it achieved the lowest cost per verified first published project ($5.25) and a compliant verification failure rate (6.67%). No creative recommendations were generated as the question focuses on spend efficiency and breakdown rather than creative iteration. No proposed comparisons were included because the question does not explicitly ask for next tests and all budget is allocated to the confirmed winner."
+  }
+}

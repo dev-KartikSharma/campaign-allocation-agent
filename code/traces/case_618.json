@@ -1,0 +1,77 @@
+{
+  "case_id": "case_618",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-03-24",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1447",
+      "scope_1448"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_614",
+      "ad-limit_615"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_1447"
+      },
+      "allocation_usd": 95
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_1448"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6534,
+      "output_tokens": 1725,
+      "cost_usd": 0.0,
+      "latency_ms": 19789,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_618",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1447\"},\"allocation_usd\":95},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1448\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1447\"},\"spend_usd\":1671.74,\"qualifying_outcomes\":308,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_45\",\"scope\":{\"scope_id\":\"scope_1447\"},\"spend_usd\":1671.74,\"qualifying_outcomes\":420,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":15.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1448\"},\"spend_usd\":1671.74,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.96,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_41\",\"element\":\"opening headline and visual hook\",\"proposed_change\":\"Keep ad_41's winning offer and CTA (Learn More) and test a clearer eligibility/value opening line against the current headline (ad_41) in a controlled A/B test.\",\"reason\":\"ad_41 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_41\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_41 current headline (Learn More)\",\"ad_41 front-loaded eligibility & outcome hook\"],\"varied\":[\"opening headline/copy cue on ad_41\"],\"held_fixed\":[\"California audience\",\"placement\",\"offer\",\"CTA (Learn More)\",\"spend per arm\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost per qualifying outcome while keeping eligible_fold8_return_rate <= 10% after both arms settle.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_618\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit eligible_fold8_return_rate <= 10.0%, cutoff=2026-03-24.\"},{\"source_id\":\"samsung.md\",\"detail\":\"Campaign brief for campaign_09 (Samsung · Make the Galaxy switch feel easier).\"},{\"source_id\":\"scope_1447\",\"detail\":\"Eligible placement in California (no scope cap cap).\"},{\"source_id\":\"scope_1448\",\"detail\":\"Eligible placement in Texas ($135 cap).\"},{\"source_id\":\"ad-limit_614\",\"detail\":\"Active ad limit for (ad_41, scope_1447) effective 2026-03-23: max_spend_usd=$95.\"},{\"source_id\":\"ad-limit_615\",\"detail\":\"Active ad limit for (ad_42, scope_1448) effective 2026-03-23: max_spend_usd=$90.\"},{\"source_id\":\"delivery_2459\",\"detail\":\"ad_41 ran in scope_1447 on 2026-03-13 with spend=$1671.74.\"},{\"source_id\":\"outcome-report_5154\",\"detail\":\"Qualifying outcome report for (ad_41, scope_1447): status=confirmed, outcomes=308.\"},{\"source_id\":\"secondary-report_2470\",\"detail\":\"eligible_fold8_return_rate for (ad_41, scope_1447) was 5.56% (28/504).\"},{\"source_id\":\"delivery_2461\",\"detail\":\"ad_45 ran in scope_1447 on 2026-03-13 with spend=$1671.74.\"},{\"source_id\":\"outcome-report_5158\",\"detail\":\"Qualifying outcome report for (ad_45, scope_1447): status=confirmed, outcomes=420.\"},{\"source_id\":\"secondary-report_2472\",\"detail\":\"eligible_fold8_return_rate for (ad_45, scope_1447) was 15.0% (168/1120).\"},{\"source_id\":\"delivery_2460\",\"detail\":\"ad_42 ran in scope_1448 on 2026-03-13 with spend=$1671.74.\"},{\"source_id\":\"outcome-report_5156\",\"detail\":\"Qualifying outcome report for (ad_42, scope_1448): status=confirmed, outcomes=210.\"},{\"source_id\":\"secondary-report_2471\",\"detail\":\"eligible_fold8_return_rate for (ad_42, scope_1448) was 6.67% (70/1050).\"},{\"source_id\":\"ad_41\",\"detail\":\"ad_41 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $95 to ad_41 in scope_1447, $65 to ad_42 in scope_1448 (leaving $0 of $160 unallocated) based on confirmed results by 2026-03-24 that satisfy eligible_fold8_return_rate <= 10%. The proposed creative comparison tests whether front-loading the eligibility and outcome hook in the opening headline can improve cost per outcome while maintaining the secondary metric constraint. What would change the plan: if the new headline variant shows cost per outcome improvement while keeping return rate <= 10% after outcomes settle."
+  }
+}

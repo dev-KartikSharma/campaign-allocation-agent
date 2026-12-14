@@ -1,0 +1,83 @@
+{
+  "case_id": "case_479",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_227"
+    ],
+    "ineligible_scopes": [
+      "scope_228"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_479"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_181",
+      "scope": {
+        "scope_id": "scope_227"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7132,
+      "output_tokens": 2102,
+      "cost_usd": 0.0,
+      "latency_ms": 27476,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7252,
+      "output_tokens": 1708,
+      "cost_usd": 0.0,
+      "latency_ms": 5304,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_479",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_181\",\"scope\":{\"scope_id\":\"scope_227\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_227\"},\"spend_usd\":1109.88,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":9.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_181\",\"scope\":{\"scope_id\":\"scope_227\"},\"spend_usd\":1109.88,\"qualifying_outcomes\":189,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":8.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_181\",\"element\":\"opening headline\",\"proposed_change\":\"Retain ad_181's opening line \\\"See how the clip sits around your ear before choosing a pair.\\\" and CTA \\\"Shop now\\\" for the next California flight.\",\"reason\":\"ad_181 (arm_02) outperformed ad_117 (arm_01) with 189 qualifying outcomes vs 108, lowering cost_per_outcome to 5.87 USD (from 10.28) while keeping the return rate within the 10% limit (8.74% vs 9.32%).\",\"source_id\":\"ad_181\"},{\"ad_variant_id\":null,\"element\":\"peer creative benchmarking\",\"proposed_change\":\"Monitor Anker Soundcore AEROC-CLIP imagery (ad_119, ad_122) for visual fit-comparison cues, though outcome data is currently unavailable.\",\"reason\":\"Peer ads ad_119 and ad_122 target similar \\\"open-ear earbud shoppers\\\" and \\\"Earbud shoppers looking at how Soundgear Clips fit\\\" in California, but all associated deliveries (delivery_2014, delivery_2203, delivery_746, delivery_748) have unavailable outcome and secondary metrics as of 2026-07-17.\",\"source_id\":\"ad_122\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_479\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Opening caption line: Arm A (ad_117) used \\\"Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\\\", Arm B (ad_181) used \\\"See how the clip sits around your ear before choosing a pair.\\\"\"],\"held_fixed\":[\"Both arms shared audience eligibility, platform and placement (Instagram feed), delivery dates (2026-05-10), media asset (soundgear-sisters-getaway), offer, original body copy, CTA label (\\\"Shop now\\\"), and total arm spend ($1109.88)\"],\"finding\":\"arm_02 (ad_181) achieved 189 qualifying outcomes vs 108 for arm_01 (ad_117). arm_02 cost_per_outcome was $5.87 vs $10.28 for arm_01. arm_02 return_rate was 8.74% (54/618) vs 9.32% (44/472) for arm_01. Both met the secondary limit of <=10%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_479\",\"detail\":\"A/B test report for ad_117 vs ad_181 in scope_227, confirming ad_181 as the superior variant for cost_per_outcome and return rate.\"},{\"source_id\":\"ad_181\",\"detail\":\"Winning creative variant with opening line \\\"See how the clip sits around your ear before choosing a pair.\\\" and CTA \\\"Shop now\\\".\"},{\"source_id\":\"outcome-report_1408\",\"detail\":\"Confirmed 189 qualifying outcomes for ad_181 in scope_227.\"},{\"source_id\":\"secondary-report_771\",\"detail\":\"Confirmed 8.74% return rate for ad_181 (54/618), meeting the <=10% limit.\"},{\"source_id\":\"delivery_2014\",\"detail\":\"Peer delivery for ad_122 in scope_1117 with unavailable outcome and secondary metrics.\"},{\"source_id\":\"campaign_briefs/jbl.md\",\"detail\":\"Campaign brief for campaign_25 defining the JBL Soundgear Clips objective and budget constraints.\"}]",
+    "rationale": "The plan allocates the full $150 budget to ad_181 in scope_227, based on confirmed A/B test results showing ad_181 outperforms ad_117 with a lower cost_per_outcome ($5.87 vs $10.28) and a compliant return rate (8.74% vs 9.32%). Peer creative benchmarks (ad_119, ad_122) cannot inform immediate edits because all associated deliveries have unavailable metrics as of 2026-07-17. What would change the plan: If updated metrics for peer deliveries or new California-specific performance data emerged showing ad_181's return rate exceeding 10%, the team would pause the allocation to ad_181 and re-evaluate creative elements."
+  }
+}

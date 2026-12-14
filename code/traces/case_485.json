@@ -1,0 +1,69 @@
+{
+  "case_id": "case_485",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-23",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-08-23",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1315"
+    ],
+    "ineligible_scopes": [
+      "scope_1314",
+      "scope_1316"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1315"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4174,
+      "output_tokens": 1855,
+      "cost_usd": 0.0,
+      "latency_ms": 5384,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_485",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1315\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1315\"},\"spend_usd\":383.76,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":4.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1315\"},\"spend_usd\":383.76,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_46\",\"element\":\"CTA\",\"proposed_change\":\"Retain the current ad_46 creative as the baseline reference for future experiments, as it delivered the lowest cost-per-outcome among the active variants in scope_1315.\",\"reason\":\"ad_46 achieved a confirmed cost of $4.8 per download vs. $6.0 for ad_47, making it the strongest benchmark within the current eligible scope, even without the requested past campaign report.\",\"source_id\":\"outcome-report_4795\"},{\"ad_variant_id\":\"ad_47\",\"element\":\"Visual\",\"proposed_change\":\"Hold ad_47's visual asset (media/nvidia/ai-factory-roi-1124811817134233.jpg) and CTA ('Download') as a secondary reference for creative testing.\",\"reason\":\"While ad_47 has a higher cost-per-outcome and a higher failed delivery rate (6.12%), it still meets the secondary limit (<= 8.0%), providing a viable control group if budget allows A/B testing in a future cycle.\",\"source_id\":\"secondary-report_2306\"},{\"ad_variant_id\":null,\"element\":\"Benchmark Validation\",\"proposed_change\":\"Do not adopt the external past campaign report as a usable benchmark for allocation decisions.\",\"reason\":\"The request notes the past report 'looks stronger' but peer_deliveries and as_of-filtered data confirm that ad_46's internal performance ($4.8 cost/outcome) is the most reliable and directly actionable benchmark for this specific audience (Northeast iOS Facebook feed) and objective.\",\"source_id\":\"case_485\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_46 (CTA: 'Learn more', media/nvidia/ai-factory-build-1713723466935127.jpg)\",\"ad_47 (CTA: 'Download', media/nvidia/ai-factory-roi-1124811817134233.jpg)\"],\"varied\":[\"CTA Text\",\"Visual Asset\"],\"held_fixed\":[\"Audience (Data center architects sizing DGX capacity)\",\"Placement (Facebook Feed, Northeast, iOS)\",\"Objective (unique_confirmed_ai_factory_guide_download)\"],\"decision_rule\":\"Allocate future budget to the variant maintaining the lowest confirmed cost_per_outcome while keeping failed_guide_delivery_rate <= 8.0%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_485\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff=2026-08-23.\"},{\"source_id\":\"nvidia.md\",\"detail\":\"Campaign brief for campaign_10 (NVIDIA · Get infrastructure teams to download the AI factory guide).\"},{\"source_id\":\"scope_1315\",\"detail\":\"Eligible placement in Northeast ($120 cap).\"},{\"source_id\":\"delivery_2283\",\"detail\":\"ad_46 ran in scope_1315 on 2026-08-12 with spend=$383.76.\"},{\"source_id\":\"outcome-report_4795\",\"detail\":\"Qualifying outcome report for (ad_46, scope_1315): status=confirmed, outcomes=80.\"},{\"source_id\":\"secondary-report_2305\",\"detail\":\"failed_guide_delivery_rate for (ad_46, scope_1315) was 4.08% (6/147).\"},{\"source_id\":\"delivery_2284\",\"detail\":\"ad_47 ran in scope_1315 on 2026-08-12 with spend=$383.76.\"},{\"source_id\":\"outcome-report_4797\",\"detail\":\"Qualifying outcome report for (ad_47, scope_1315): status=confirmed, outcomes=64.\"},{\"source_id\":\"secondary-report_2306\",\"detail\":\"failed_guide_delivery_rate for (ad_47, scope_1315) was 6.12% (12/196).\"},{\"source_id\":\"delivery_2286\",\"detail\":\"Reference extract for this review as specified in the request.\"}]",
+    "rationale": "Allocated the full $120 budget to ad_46 in scope_1315, as it demonstrates the lowest confirmed cost-per-outcome ($4.8) and a strong failed delivery rate (4.08%) well within the 8.0% limit. The stronger past campaign report is not used as a benchmark because internal data for ad_46 and ad_47 is confirmed, current, and directly comparable for this specific Northeast iOS audience. What would change the plan: if ad_46's cost-per-outcome were to exceed ad_47's or if the secondary delivery rate for ad_46 exceeded 8.0%, budget would shift to ad_47 or trigger a creative test."
+  }
+}

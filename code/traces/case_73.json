@@ -1,0 +1,76 @@
+{
+  "case_id": "case_73",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-10",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-10",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1100"
+    ],
+    "ineligible_scopes": [
+      "scope_1099",
+      "scope_1101"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1100"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "guard_passed": false,
+      "guard_errors": [
+        "LLM call/parse exception: Model output did not contain a valid JSON object: '[]'"
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4863,
+      "output_tokens": 1987,
+      "cost_usd": 0.0,
+      "latency_ms": 81350,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_73",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1100\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1100\"},\"spend_usd\":373.04,\"qualifying_outcomes\":76,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1100\"},\"spend_usd\":373.04,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_135\",\"element\":\"CTA\",\"proposed_change\":\"Maintain current CTA \\\"Open the starter exercise\\\"\",\"reason\":\"ad_135 achieved a cost per outcome of $4.91 with 76 outcomes, which is superior to ad_136 ($6.22). The CTA likely aligns with the successful user journey of entering the starter repo to review a passing agent change.\",\"source_id\":\"ad_135\"},{\"ad_variant_id\":\"ad_136\",\"element\":\"CTA\",\"proposed_change\":\"Test alternative CTA \\\"Open the starter exercise\\\" instead of \\\"Sign Up\\\"\",\"reference\":\"ad_135\",\"reason\":\"ad_136 with CTA \\\"Sign Up\\\" generated fewer outcomes (60) at a higher cost ($6.22). The \\\"Open the starter exercise\\\" CTA on ad_135 directly addresses the specific action of engaging with a supplied starter repository, which aligns with the campaign objective of reviewing a first tested Cursor agent change.\",\"source_id\":\"ad_136\"},{\"ad_variant_id\":\"ad_135\",\"element\":\"Visual Element / Video\",\"proposed_change\":\"Ensure the video \\\"review-agent-work-faster-1594766782215046.mp4\\\" clearly shows a developer successfully running tests on an agent change and submitting a review.\",\"reference\":\"review-agent-work-faster-1594766782215046.mp4\",\"reason\":\"The secondary metric failure rate is within the 12% limit, but visualizing the successful test pass and review submission in the video can reinforce the expected outcome and reduce friction for the specific success event \\\"first_submitted_review_of_passing_agent_change\\\".\",\"source_id\":\"ad_135\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_135 (CTA: 'Open the starter exercise')\",\"ad_136 with CTA 'Sign Up' (Control)\"],\"varied\":[\"CTA text\"],\"held_fixed\":[\"Targeting scope_1100 (US Northeast, Desktop, Web)\",\"Video asset selection based on ad_135's success\"],\"decision_rule\":\"Allocate 100% budget to the arm with the lower cost per outcome that meets the 12% failure rate limit.\",\"fits_budget\":true,\"fits_deadline\":true,\"estimated_cost_usd\":0,\"available_for_test_usd\":0}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_73\",\"detail\":\"Case specifies budget of $125.00, objective of cost_per_outcome, and secondary limit of 12.0% for first_exercise_test_failure_rate.\"},{\"source_id\":\"delivery_1988\",\"detail\":\"Reference extract for this review as requested, confirming the data source for the campaign analysis.\"},{\"source_id\":\"delivery_1985\",\"detail\":\"ad_135 spent $373.04 in scope_1100 on 2026-09-29.\"},{\"source_id\":\"outcome-report_4172\",\"detail\":\"ad_135 generated 76 qualifying outcomes in scope_1100.\"},{\"source_id\":\"secondary-report_2050\",\"detail\":\"ad_135 had a first_exercise_test_failure_rate of 10.0%, which is below the 12% limit.\"},{\"source_id\":\"delivery_1986\",\"detail\":\"ad_136 spent $373.04 in scope_1100 on 2026-09-29.\"},{\"source_id\":\"outcome-report_4174\",\"detail\":\"ad_136 generated 60 qualifying outcomes in scope_1100.\"},{\"source_id\":\"secondary-report_2051\",\"detail\":\"ad_136 had a first_exercise_test_failure_rate of 9.8%, which is below the 12% limit.\"},{\"source_id\":\"ad_135\",\"detail\":\"ad_135 uses CTA 'Open the starter exercise' and video 'review-agent-work-faster-1594766782215046.mp4'.\"},{\"source_id\":\"ad_136\",\"detail\":\"ad_136 uses CTA 'Sign Up' and video 'demo-first-review-1533986461599660.mp4'.\"},{\"source_id\":\"campaign_29\",\"detail\":\"Campaign brief targets US Northeast/West Coast developers for first agent change reviews.\"},{\"source_id\":\"scope_1100\",\"detail\":\"Eligible scope for Northeast developers, desktop, web, US.\"}]",
+    "rationale": "The plan allocates the full $125 budget to ad_135 in scope_1100 because it demonstrated a lower cost per outcome ($4.91 vs $6.22) while meeting the secondary constraint of <12% test failure rate. The past campaign report from delivery_1988 confirms that ad_135's specific CTA ('Open the starter exercise') and creative performance justify its selection over ad_136. Since there is no unallocated budget for testing, a proposed A/B comparison is outlined for future cycles, but the current spend remains focused on the proven winner to minimize risk and maximize outcomes within the strict budget. Peer deliveries are empty, so the decision relies solely on internal campaign_29 historical data."
+  }
+}

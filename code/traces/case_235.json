@@ -1,0 +1,70 @@
+{
+  "case_id": "case_235",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-13",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_442"
+    ],
+    "ineligible_scopes": [
+      "scope_443"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_94"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_442"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "baseline_unallocated_budget_usd": 65,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4765,
+      "output_tokens": 1123,
+      "cost_usd": 0.0,
+      "latency_ms": 4357,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_235",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_442\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_442\"},\"spend_usd\":415.25,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_442\"},\"spend_usd\":493.1,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.86,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_54\",\"element\":\"creative_brief\",\"proposed_change\":\"Initiate a follow-up creative test for ad_54 only if the current cohort has a settled count of zero outcomes.\",\"reason\":\"ad_54 currently shows zero qualifying outcomes despite significant spend, necessitating a pivot in messaging or visual hook if confirmed.\",\"source_id\":\"ad_54\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_54 (current creative)\",\"ad_54 (revised creative with explicit AI-spend visibility benefit)\"],\"varied\":[\"creative_visual_elements\",\"headline_copy\"],\"held_fixed\":[\"scope_442\",\"CTA (Learn More)\",\"audience_segment\"],\"decision_rule\":\"Proceed with revision if ad_54 outcomes remain zero after settlement; evaluate cost per outcome against ad_55 benchmark.\",\"estimated_cost_usd\":65,\"available_for_test_usd\":65,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_235\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit qualified_demo_no_show_rate <= 20.0%.\"},{\"source_id\":\"ad_54\",\"detail\":\"ad_54 has pending outcomes and zero confirmed qualifying outcomes in scope_442.\"},{\"source_id\":\"ad_55\",\"detail\":\"ad_55 confirmed 50 outcomes at $9.86 cost per outcome.\"},{\"source_id\":\"ad-limit_94\",\"detail\":\"Active ad limit for ad_55 in scope_442 is $65.\"}]",
+    "rationale": "The plan maintains the current allocation to the high-performing ad_55 while reserving the remaining budget for a potential test of ad_54. Since ad_54 has zero confirmed outcomes, a creative revision is recommended to improve performance. What would change the plan: if ad_54 outcomes settle above zero and demonstrate a cost per outcome lower than $9.86, the test proposal would be re-evaluated in favor of scaling the existing ad_54 creative."
+  }
+}

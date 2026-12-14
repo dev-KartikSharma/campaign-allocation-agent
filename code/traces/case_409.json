@@ -1,0 +1,73 @@
+{
+  "case_id": "case_409",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-29",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1281"
+    ],
+    "ineligible_scopes": [
+      "scope_1282"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_409"
+    ],
+    "active_ad_limits": [
+      "ad-limit_898",
+      "ad-limit_897"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_213",
+      "scope": {
+        "scope_id": "scope_1281"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7013,
+      "output_tokens": 2232,
+      "cost_usd": 0.0,
+      "latency_ms": 6552,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_409",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1281\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_212\",\"scope\":{\"scope_id\":\"scope_1281\"},\"spend_usd\":689.43,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1281\"},\"spend_usd\":689.43,\"qualifying_outcomes\":49,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.82,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_213\",\"element\":\"CTA Button Label\",\"reference\":\"\\\"Learn More\\\"\",\"proposed_change\":\"Change the CTA button text on ad_213 from 'Learn More' to 'Check Eligibility' to better align with the specific objective of requesting the kit and qualifying for the offer.\",\"reason\":\"The current CTA 'Learn More' is generic; given the objective is a specific kit request and the secondary metric is 'kit_eligibility_rejection_rate', a more intent-driven CTA may increase the quality of traffic and reduce rejection rates, building on the superior cost_per_outcome of ad_213.\",\"source_id\":\"ad_213\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_409\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates and qualifying cohort. Offer and destination held fixed.\"],\"finding\":\"arm_01 (ad_213, spend=$689.43, outcomes=49): cost_per_outcome=14.07 USD; kit_eligibility_rejection_rate=8.82% (42/476, passed <= 12%). arm_02 (ad_212, spend=$689.43, outcomes=36): cost_per_outcome=19.15 USD; kit_eligibility_rejection_rate=9.8% (35/357, passed <= 12%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_213 (CTA: 'Learn More')\",\"ad_213 (CTA: 'Check Eligibility')\"],\"varied\":[\"CTA Button Label\"],\"held_fixed\":[\"Audience (Dresser owners checking whether their model qualifies, NYC)\",\"Placement (Google Display, Mobile, iOS)\",\"Creative Image (media/ikea/free-kit-family-context-1336231831609815.jpg)\",\"On-screen Text ('Anchoring furniture', 'keeps homes safer')\",\"Offer (Free wall-anchoring kit)\",\"Destination (Kit request page)\",\"Budget Allocation ($120)\"],\"decision_rule\":\"If 'Check Eligibility' yields a lower kit_eligibility_rejection_rate (<= 12%) without significantly increasing cost_per_outcome (target < $14.07), launch the new CTA. If cost_per_outcome increases by >10%, revert to 'Learn More'.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_409\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit kit_eligibility_rejection_rate <= 12.0%, cutoff=2026-01-29.\"},{\"source_id\":\"ikea.md\",\"detail\":\"Campaign brief for campaign_01 (IKEA · Get the free wall-anchoring kit).\"},{\"source_id\":\"scope_1281\",\"detail\":\"Eligible placement in New York City ($120 cap).\"},{\"source_id\":\"ab-test_409\",\"detail\":\"Completed A/B comparison reported on 2026-01-28 with 2 arms.\"},{\"source_id\":\"ad-limit_898\",\"detail\":\"Active ad limit for (ad_212, scope_1281) effective 2026-01-28: max_spend_usd=$120.\"},{\"source_id\":\"ad-limit_897\",\"detail\":\"Active ad limit for (ad_213, scope_1281) effective 2026-01-28: max_spend_usd=$120.\"},{\"source_id\":\"delivery_2239\",\"detail\":\"ad_212 ran in scope_1281 on 2026-01-02 with spend=$689.43.\"},{\"source_id\":\"outcome-report_5261\",\"detail\":\"Qualifying outcome report for (ad_212, scope_1281): status=confirmed, outcomes=36.\"},{\"source_id\":\"secondary-report_2267\",\"detail\":\"kit_eligibility_rejection_rate for (ad_212, scope_1281) was 9.8% (35/357).\"},{\"source_id\":\"delivery_2238\",\"detail\":\"ad_213 ran in scope_1281 on 2026-01-02 with spend=$689.43.\"},{\"source_id\":\"outcome-report_5260\",\"detail\":\"Qualifying outcome report for (ad_213, scope_1281): status=confirmed, outcomes=49.\"},{\"source_id\":\"secondary-report_2266\",\"detail\":\"kit_eligibility_rejection_rate for (ad_213, scope_1281) was 8.82% (42/476).\"},{\"source_id\":\"ad_213\",\"detail\":\"ad_213 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $120 to ad_213 in scope_1281 based on confirmed results by 2026-01-29 showing ad_213 achieved a lower cost_per_outcome ($14.07 vs $19.15) and better secondary metric (8.82% vs 9.8% rejection rate) than ad_212, both within the $120 budget cap and 12% secondary limit. The trafficking note confirms ad_213 is the approved package using the family-context image with 'Anchoring furniture' text. We propose a follow-up test changing the CTA from 'Learn More' to 'Check Eligibility' to further optimize the kit eligibility rejection rate, as no unallocated budget is available for a separate test slot, so the test must utilize the same $120 allocation. What would change the plan: if 'Check Eligibility' increases cost_per_outcome by >10%, we would revert to 'Learn More'; if the secondary rejection rate exceeds 12%, we would pause the campaign."
+  }
+}

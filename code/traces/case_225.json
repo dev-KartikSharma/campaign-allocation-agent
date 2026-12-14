@@ -1,0 +1,69 @@
+{
+  "case_id": "case_225",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 8,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_431",
+      "scope_432"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_91"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_432"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "baseline_unallocated_budget_usd": 75,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4279,
+      "output_tokens": 1313,
+      "cost_usd": 0.0,
+      "latency_ms": 4653,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_225",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_432\"},\"allocation_usd\":75}]",
+    "unallocated_budget_usd": "75",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_431\"},\"spend_usd\":67.94,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_432\"},\"spend_usd\":67.94,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"element\":\"cta\",\"proposed_change\":\"Change CTA from 'Learn more' to 'Get code & buy in-store'\",\"reference\":\"cta='Learn more'\",\"reason\":\"The success metric is 'verified_eligible_in_store_purchase' with a single code per purchase. A CTA that explicitly mentions the code and in-store action reduces invalid_campaign_code_rate (currently 7.96%) by pre-empting user intent and clarifying the redemption step.\",\"source_id\":\"ad_71\"},{\"ad_variant_id\":\"ad_72\",\"element\":\"on_screen_text\",\"proposed_change\":\"Add on-screen text: 'Show code at counter' to the visual\",\"reference\":\"media/amul/parbhani-parlour-1705825387657865.jpg\",\"reason\":\"ad_72 has pending outcomes. Adding explicit on-screen text instructions to show the code at the counter directly addresses the 'verified by store receipt' requirement and may improve code validity rates in Parbhani.\",\"source_id\":\"ad_72\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_71 with current 'Learn more' CTA\",\"ad_71 with 'Get code & buy in-store' CTA\"],\"varied\":[\"cta_text\"],\"held_fixed\":[\"scope_432\",\"mobile_android\",\"ios\"],\"decision_rule\":\"Fund the variant with lower cost_per_outcome, provided invalid_campaign_code_rate remains <= 10.0% and outcomes >= 8.\",\"estimated_cost_usd\":50,\"available_for_test_usd\":75,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_225\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit invalid_campaign_code_rate <= 10.0%, min outcomes=8.\"},{\"source_id\":\"ad_71\",\"detail\":\"Confirmed 10 outcomes in scope_432, cost_per_outcome=$6.79, invalid_code_rate=7.96%, CTA='Learn more'.\"},{\"source_id\":\"ad_72\",\"detail\":\"Pending outcomes in scope_431, invalid_code_rate=7.56%, CTA='Learn more'.\"},{\"source_id\":\"ad-limit_91\",\"detail\":\"Active limit for ad_71 in scope_432 caps spend at $75.\"}]",
+    "rationale": "Funded ad_71 to its $75 limit based on 10 confirmed outcomes meeting the minimum threshold, leaving $75 unallocated to preserve budget for the pending ad_72 or a CTA test. What would change the plan: if ad_72's pending outcomes settle with a cost_per_outcome better than $6.79 and maintain code rate <= 10%, reallocate the $75 unallocated budget to ad_72; otherwise, use the $75 for a split-test of the new CTA on ad_71 to further reduce code invalidity."
+  }
+}

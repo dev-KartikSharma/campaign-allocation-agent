@@ -1,0 +1,68 @@
+{
+  "case_id": "case_358",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-13",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_509"
+    ],
+    "ineligible_scopes": [
+      "scope_510"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_509"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4772,
+      "output_tokens": 1399,
+      "cost_usd": 0.0,
+      "latency_ms": 3524,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_358",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_509\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_509\"},\"spend_usd\":496.0,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":78.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":82.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_509\"},\"spend_usd\":496.0,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":84.44,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":82.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_140\",\"element\":\"CTA and video focus\",\"proposed_change\":\"Extend ad_140 using the 'Download' CTA and 'one-patch-every-repo-1029248403561261.mp4' creative asset which successfully clears the 82% practice workspace quality floor.\",\"reference\":\"Download\",\"reason\":\"ad_140 achieved an 84.44% correct practice organization share, satisfying the mandatory >= 82% secondary quality limit whereas ad_139 failed at 78.16%.\",\"source_id\":\"ad_140\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_358\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit correct_practice_org_share_of_workflow_starts >= 82.0%, cutoff=2026-11-13.\"},{\"source_id\":\"github.md\",\"detail\":\"Campaign brief for campaign_30 (GitHub · Get more teams to complete a first GitHub Copilot app workflow).\"},{\"source_id\":\"scope_509\",\"detail\":\"Eligible placement in Northeast ($130 cap).\"},{\"source_id\":\"delivery_1089\",\"detail\":\"ad_139 ran in scope_509 on 2026-10-29 with spend=$496.\"},{\"source_id\":\"outcome-report_2263\",\"detail\":\"Qualifying outcome report for (ad_139, scope_509): status=confirmed, outcomes=120.\"},{\"source_id\":\"secondary-report_2520\",\"detail\":\"correct_practice_org_share_of_workflow_starts for (ad_139, scope_509) was 78.16% (68/87).\"},{\"source_id\":\"delivery_1090\",\"detail\":\"ad_140 ran in scope_509 on 2026-10-29 with spend=$496.\"},{\"source_id\":\"outcome-report_2265\",\"detail\":\"Qualifying outcome report for (ad_140, scope_509): status=confirmed, outcomes=90.\"},{\"source_id\":\"secondary-report_2521\",\"detail\":\"correct_practice_org_share_of_workflow_starts for (ad_140, scope_509) was 84.44% (76/90).\"}]",
+    "rationale": "Allocated the full $130 budget to ad_140 in scope_509, leaving $0 unallocated. Although ad_139 offered a lower cost per outcome ($4.13 vs $5.51), it failed to meet the mandatory practice workspace quality floor with a correct practice organization share of 78.16% against an 82% requirement. Therefore, ad_140 is selected for extension as it successfully meets the 82.44% threshold. What would change the plan: If ad_139's secondary compliance audit were re-evaluated and confirmed to exceed 82%, budget allocation would shift back to ad_139 for its superior cost efficiency."
+  }
+}

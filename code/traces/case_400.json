@@ -1,0 +1,70 @@
+{
+  "case_id": "case_400",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-08-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_902",
+      "scope_903"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_325",
+      "ad-limit_327"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_902"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4432,
+      "output_tokens": 1726,
+      "cost_usd": 0.0,
+      "latency_ms": 5214,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_400",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_902\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_902\"},\"spend_usd\":631.86,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_903\"},\"spend_usd\":631.86,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_46\",\"element\":\"cta\",\"proposed_change\":\"Replace 'Learn more' with 'Download' to explicitly signal the success event.\",\"reference\":\"Current CTA 'Learn more' on ad_46 vs. CTA 'Download' on ad_47.\",\"reason\":\"ad_47 (West Coast) uses 'Download' CTA and has a distinct visual asset (ai-factory-roi-1124811817134233.jpg), indicating a clearer intent match for guide acquisition, whereas ad_46's generic CTA may contribute to lower conversion efficiency relative to its cost.\",\"source_id\":\"ad_46\"},{\"ad_variant_id\":\"ad_46\",\"element\":\"visual_element\",\"proposed_change\":\"Swap image asset from 'ai-factory-build-1713723466935127.jpg' to 'ai-factory-roi-1124811817134233.jpg'.\",\"reference\":\"ad_47 uses media/nvidia/ai-factory-roi-1124811817134233.jpg; ad_46 uses media/nvidia/ai-factory-build-1713723466935127.jpg.\",\"reason\":\"The ROI-focused visual (ad_47) aligns better with the 'enterprise AI capacity' evaluation mindset of the target audience compared to the generic build visual (ad_46).\",\"source_id\":\"ad_47\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_400\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff=2026-08-20.\"},{\"source_id\":\"nvidia.md\",\"detail\":\"Campaign brief for campaign_10 (NVIDIA · Get infrastructure teams to download the AI factory guide).\"},{\"source_id\":\"scope_902\",\"detail\":\"Eligible placement in Northeast (no scope cap cap).\"},{\"source_id\":\"ad-limit_325\",\"detail\":\"Active ad limit for (ad_46, scope_902) effective 2026-08-19: max_spend_usd=$120.\"},{\"source_id\":\"ad-limit_327\",\"detail\":\"Active ad limit for (ad_47, scope_903) effective 2026-08-19: max_spend_usd=$60.\"},{\"source_id\":\"delivery_1698\",\"detail\":\"ad_46 ran in scope_902 on 2025-12-06 with spend=$631.86.\"},{\"source_id\":\"outcome-report_3569\",\"detail\":\"Qualifying outcome report for (ad_46, scope_902): status=confirmed, outcomes=108.\"},{\"source_id\":\"secondary-report_1767\",\"detail\":\"failed_guide_delivery_rate for (ad_46, scope_902) was 5.56% (24/432).\"},{\"source_id\":\"ad_46\",\"detail\":\"Creative ad_46 uses 'Learn more' CTA and media/nvidia/ai-factory-build-1713723466935127.jpg.\"},{\"source_id\":\"ad_47\",\"detail\":\"Creative ad_47 uses 'Download' CTA and media/nvidia/ai-factory-roi-1124811817134233.jpg.\"}]",
+    "rationale": "The $120 budget is fully allocated to ad_46 in scope_902, the only eligible and funded delivery within the cutoff, satisfying the cost_per_outcome objective with a confirmed $5.85 CPO and 5.56% failure rate (below the 8% limit). Creative recommendations suggest updating ad_46's CTA to 'Download' and visual to the ROI-focused asset used in ad_47 to better align with the guide-download intent. Since no unallocated budget remains ($0) and no test slots are defined, no additional spend can be used for new tests; the plan relies on optimizing the existing ad_46 creative within its active $120 limit before the next cutoff. What would change the plan: If the next operating cutoff (referenced by ad-limit_326 effective 2026-08-24) allows for the $60 limit on ad_47 to be utilized or if ad_46's creative is updated to match ad_47's higher-intent signals, the allocation strategy would shift to test the creative lift within the frozen budget or utilize the secondary ad if ad_46 underperforms the secondary limit in subsequent windows."
+  }
+}

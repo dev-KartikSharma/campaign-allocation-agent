@@ -1,0 +1,77 @@
+{
+  "case_id": "case_258",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-22",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-22",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_802",
+      "scope_803"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_232",
+      "ad-limit_233"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_108",
+      "scope": {
+        "scope_id": "scope_802"
+      },
+      "allocation_usd": 70
+    },
+    {
+      "ad_variant_id": "ad_108",
+      "scope": {
+        "scope_id": "scope_803"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 35,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7160,
+      "output_tokens": 2270,
+      "cost_usd": 0.0,
+      "latency_ms": 6922,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_258",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_802\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_803\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "35",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_802\"},\"spend_usd\":483.2,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_802\"},\"spend_usd\":483.2,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_803\"},\"spend_usd\":513.4,\"qualifying_outcomes\":35,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_108\",\"element\":\"cta\",\"proposed_change\":\"Maintain \\\"Sign Up\\\" CTA, which is credited with driving the 80 confirmed test-mode checkouts in scope_802. Do not switch to peer CTAs like \\\"Learn More\\\" (ad_109) or \\\"See details\\\" (ad_110) until outcome data is available.\",\"reference\":\"\\\"Sign Up\\\" CTA on media/stripe/get-paid-without-code-956203527035969.mp4\",\"reason\":\"ad_108 is the only ad variant with confirmed cost_per_outcome ($6.04 in scope_802, $14.67 in scope_803) and zero misrouting rate, directly supporting the campaign objective. Peer variants lack outcome data, so changing the CTA risks diluting the credited performance.\",\"source_id\":\"ad_108\"},{\"ad_variant_id\":\"ad_108\",\"element\":\"video_content\",\"proposed_change\":\"Keep the full 446.1 KB video asset \\\"get-paid-without-code\\\" without cropping or altering segments, as segment-level metrics are unavailable and the full creative is linked to the confirmed outcomes.\",\"reference\":\"media/stripe/get-paid-without-code-956203527035969.mp4\",\"reason\":\"Video_segment_metrics are empty for ad_108, so no evidence supports trimming or reordering. The confirmed performance of the full asset justifies preserving it as-is across both funded scopes.\",\"source_id\":\"media/stripe/get-paid-without-code-956203527035969.mp4\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_108 in scope_802 with $70 allocation\",\"ad_108 in scope_803 with $35 allocation\"],\"varied\":[\"Geographic market (US Eastern vs. US Pacific)\",\"Spend cap ($70 vs. $35)\"],\"held_fixed\":[\"Ad creative (get-paid-without-code video, \\\"Sign Up\\\" CTA)\",\"Audience (Small merchants, 45-54, en-US, Linux, YouTube in-feed desktop)\"],\"decision_rule\":\"Allocate to the market with the lower confirmed cost_per_outcome (scope_802: $6.04 vs. scope_803: $14.67) while maintaining secondary metric (live_mode_misrouting_rate) <= 2.0%. Both markets meet the secondary limit, so funding both per deterministic caps is optimal.\",\"estimated_cost_usd\":105,\"available_for_test_usd\":35,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_258\",\"detail\":\"Objective=cost_per_outcome, budget=$140, secondary limit live_mode_misrouting_rate <= 2.0%, cutoff=2026-10-22.\"},{\"source_id\":\"stripe.md\",\"detail\":\"Campaign brief for campaign_23 (Stripe · Get merchants to complete their first Payment Link checkout).\"},{\"source_id\":\"ad_108\",\"detail\":\"Ad variant with confirmed outcomes: 80 in scope_802, 35 in scope_803; CTA=\\\"Sign Up\\\"; video=get-paid-without-code.\"},{\"source_id\":\"ad_107\",\"detail\":\"Ad variant with 50 confirmed outcomes in scope_802; CTA=\\\"Sign Up\\\"; video=share-a-payment-link. Not funded in baseline due to higher cost_per_outcome ($9.66 vs. $6.04).\"},{\"source_id\":\"outcome-report_3257\",\"detail\":\"Qualifying outcome report for (ad_108, scope_802): status=confirmed, outcomes=80.\"},{\"source_id\":\"outcome-report_3259\",\"detail\":\"Qualifying outcome report for (ad_108, scope_803): status=confirmed, outcomes=35.\"},{\"source_id\":\"secondary-report_1618\",\"detail\":\"live_mode_misrouting_rate for (ad_108, scope_802) was 0.0% (0/330).\"},{\"source_id\":\"secondary-report_1619\",\"detail\":\"live_mode_misrouting_rate for (ad_108, scope_803) was 0.0% (0/330).\"},{\"source_id\":\"ad_109\",\"detail\":\"Peer ad (Square, CTA=\\\"Learn More\\\") with unavailable outcome data; not suitable for creative changes.\"},{\"source_id\":\"ad_110\",\"detail\":\"Peer ad (Square, CTA=\\\"See details\\\") with unavailable outcome data; not suitable for creative changes.\"},{\"source_id\":\"scope_802\",\"detail\":\"Eligible placement in US Eastern ($70 cap).\"},{\"source_id\":\"scope_803\",\"detail\":\"Eligible placement in US Pacific ($35 cap).\"}]",
+    "rationale": "The plan funds ad_108 in scope_802 ($70) and scope_803 ($35) because it is the only ad variant with confirmed, low-cost outcomes ($6.04 and $14.67 cost_per_outcome) and zero misrouting rate, directly aligning with the client's question to fund the credited creative where delivery-level results support it. Peer variants (ad_109, ad_110) lack outcome data, so no creative changes are recommended. What would change the plan: If ad_107 shows a lower cost_per_outcome than ad_108 in future data, or if peer ads publish confirmed outcomes supporting their CTA/visual elements, the allocation and creative recommendations would shift accordingly."
+  }
+}

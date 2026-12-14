@@ -1,0 +1,89 @@
+{
+  "case_id": "case_306",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1232"
+    ],
+    "ineligible_scopes": [
+      "scope_1231",
+      "scope_1233"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1232"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4262,
+      "output_tokens": 1407,
+      "cost_usd": 0.0,
+      "latency_ms": 5161,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[0] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[0] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change.",
+        "comparisons[0] proposed varied=' ' is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4419,
+      "output_tokens": 1246,
+      "cost_usd": 0.0,
+      "latency_ms": 3621,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id=None.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_306",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1232\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1232\"},\"spend_usd\":1292.2,\"qualifying_outcomes\":266,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.86,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1232\"},\"spend_usd\":1292.2,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_63\",\"element\":\"creative_asset\",\"proposed_change\":\"Maintain the current 'battle-royale-app' creative asset, which was associated with the lower cost_per_outcome of $4.86 in confirmed results.\",\"reference\":\"media/draftkings/battle-royale-app-1697032385453118.jpg\",\"reason\":\"ad_63 achieved 266 outcomes at $4.86/outcome, outperforming ad_64 ($6.15/outcome), suggesting the battle-royale visual is more efficient for this target audience and metric.\",\"source_id\":\"delivery_2172\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_306\",\"detail\":\"Objective=cost_per_outcome, budget=$140, secondary limit install_eligibility_rejection_rate <= 5.0%, cutoff=2026-09-19.\"},{\"source_id\":\"draftkings.md\",\"detail\":\"Campaign brief for campaign_14 (DraftKings · Get football fans through their first app session).\"},{\"source_id\":\"scope_1232\",\"detail\":\"Eligible placement in designated area A ($140 cap).\"},{\"source_id\":\"delivery_2169\",\"detail\":\"ad_63 ran in scope_1232 on 2026-09-08 with spend=$1292.2.\"},{\"source_id\":\"outcome-report_4556\",\"detail\":\"Qualifying outcome report for (ad_63, scope_1232): status=confirmed, outcomes=266.\"},{\"source_id\":\"secondary-report_2209\",\"detail\":\"install_eligibility_rejection_rate for (ad_63, scope_1232) was 2.56% (14/546).\"},{\"source_id\":\"delivery_2170\",\"detail\":\"ad_64 ran in scope_1232 on 2026-09-08 with spend=$1292.2.\"},{\"source_id\":\"outcome-report_4558\",\"detail\":\"Qualifying outcome report for (ad_64, scope_1232): status=confirmed, outcomes=210.\"},{\"source_id\":\"secondary-report_2210\",\"detail\":\"install_eligibility_rejection_rate for (ad_64, scope_1232) was 2.08% (14/672).\"}]",
+    "rationale": "The plan allocates the full $140 budget to ad_63 in scope_1232 based on its superior confirmed cost-per-outcome ($4.86) compared to the ad_64 baseline ($6.15). While the past report (ad_64) offers a baseline benchmark, it does not represent the optimal spend target for this specific client goal. The recommended creative asset for ad_63 ('battle-royale-app') is maintained to preserve the observed efficiency. What would change the plan: if the 'battle-royale' creative asset fatigues or if ad_64's rejection rate (2.08%) becomes a critical differentiator over ad_63's (2.56%) in future testing."
+  }
+}

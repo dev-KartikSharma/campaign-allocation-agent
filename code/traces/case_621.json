@@ -1,0 +1,68 @@
+{
+  "case_id": "case_621",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 11,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_648"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_128"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_648"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6485,
+      "output_tokens": 1439,
+      "cost_usd": 0.0,
+      "latency_ms": 19355,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_621",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_648\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_648\"},\"spend_usd\":98.05,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_648\"},\"spend_usd\":98.05,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":8.22,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_85\",\"element\":\"cta\",\"proposed_change\":\"Maintain 'Shop Now' CTA\",\"reason\":\"ad_85 achieved lowest cost per outcome ($4.46) with 22 confirmed outcomes, meeting all constraints\",\"source_id\":\"outcome-report_2743\"},{\"ad_variant_id\":\"ad_86\",\"element\":\"media\",\"proposed_change\":\"Replace pet accessory image with apparel-focused creative matching ad_85's visual\",\"reason\":\"ad_86's pet accessory creative underperformed at $7.54 CPO vs ad_85's $4.46; peer ad_91's apparel-first-order creative achieved 154 outcomes at $9.01 CPO in similar Hyderabad first-time shopper audience\",\"source_id\":\"delivery_1984\"},{\"ad_variant_id\":null,\"element\":\"headline\",\"proposed_change\":\"Add benefit-driven headline to apparel creative: 'Exclusive First-Order Offer on Apparel'\",\"reason\":\"Current creatives lack headline; peer ad_91's first-order offer achieved strong performance with clear value proposition\",\"source_id\":\"ad_91\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_621\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit first_order_delivery_failure_rate <= 10.0%, cutoff=2026-11-17.\"},{\"source_id\":\"flipkart.md\",\"detail\":\"Campaign brief for campaign_19 (Flipkart · Turn a Flipkart app visit into a first order).\"},{\"source_id\":\"scope_648\",\"detail\":\"Eligible placement in Hyderabad ($120 cap).\"},{\"source_id\":\"ad-limit_128\",\"detail\":\"Active ad limit for (ad_86, scope_648) effective 2026-11-16: max_spend_usd=$60.\"},{\"source_id\":\"delivery_1302\",\"detail\":\"ad_85 ran in scope_648 on 2026-11-06 with spend=$98.05.\"},{\"source_id\":\"outcome-report_2743\",\"detail\":\"Qualifying outcome report for (ad_85, scope_648): status=confirmed, outcomes=22.\"},{\"source_id\":\"secondary-report_1371\",\"detail\":\"first_order_delivery_failure_rate for (ad_85, scope_648) was 7.08% (8/113).\"},{\"source_id\":\"delivery_1303\",\"detail\":\"ad_86 ran in scope_648 on 2026-11-06 with spend=$98.05.\"},{\"source_id\":\"outcome-report_2741\",\"detail\":\"Qualifying outcome report for (ad_86, scope_648): status=confirmed, outcomes=13.\"},{\"source_id\":\"secondary-report_1372\",\"detail\":\"first_order_delivery_failure_rate for (ad_86, scope_648) was 8.22% (6/73).\"},{\"source_id\":\"delivery_1984\",\"detail\":\"ad_91 (peer) in scope_1096 (Hyderabad first-time app shoppers) achieved 154 outcomes at $1387.82 spend.\"},{\"source_id\":\"ad_85\",\"detail\":\"Creative: CTA='Shop Now', apparel image 600x600.\"},{\"source_id\":\"ad_86\",\"detail\":\"Creative: CTA='Shop Now', pet accessory image 600x396.\"},{\"source_id\":\"ad_91\",\"detail\":\"Peer creative: CTA='Shop Now', apparel-first-order image 512x386.\"}]",
+    "rationale": "Allocated $120 to ad_85 in scope_648 (leaving $0 of $120 unallocated) based on confirmed results by 2026-11-17 that satisfy first_order_delivery_failure_rate <= 10%. Applied the minimum threshold of 11 confirmed outcomes. ad_85's apparel creative with 'Shop Now' CTA outperformed ad_86's pet accessory creative ($4.46 vs $7.54 CPO). Peer ad_91's apparel-focused first-order offer achieved 154 outcomes in similar Hyderabad first-time shopper audience, validating the apparel creative direction. What would change the plan: If ad_85's creative proves insufficient for scaling beyond $120, testing a headline-enhanced apparel creative (borrowed from peer ad_91's proven approach) would be recommended."
+  }
+}

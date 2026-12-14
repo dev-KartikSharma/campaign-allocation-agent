@@ -1,0 +1,70 @@
+{
+  "case_id": "case_302",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_229"
+    ],
+    "ineligible_scopes": [
+      "scope_230"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_302"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_229"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7207,
+      "output_tokens": 1426,
+      "cost_usd": 0.0,
+      "latency_ms": 4677,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_302",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_229\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_229\"},\"spend_usd\":896.07,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":9.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_181\",\"scope\":{\"scope_id\":\"scope_229\"},\"spend_usd\":896.07,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_181\",\"element\":\"caption/opening line\",\"reference\":\"ad_181 (arm_02) changed_element: \\\"See how the clip sits around your ear before choosing a pair.\\\"\",\"proposed_change\":\"Do not apply the ad_181 caption edit to ad_117 before the next California flight.\",\"reason\":\"ad_181 is currently ineligible because its return-rate metric is pending. The deterministic baseline allocates $150 to ad_117, which has confirmed compliance with the <= 10.0% return limit.\",\"source_id\":\"ab-test_302\"},{\"ad_variant_id\":\"ad_117\",\"element\":\"visual_elements\",\"reference\":\"media/jbl/soundgear-sisters-getaway-1148597707925628.mp4\",\"proposed_change\":\"Continue using the existing 'getaway' video asset for ad_117 in scope_229.\",\"reason\":\"This asset is tied to the currently funded and compliant delivery.\",\"source_id\":\"delivery_678\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_302\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"arm_01 caption: “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.”\",\"arm_02 caption: “See how the clip sits around your ear before choosing a pair.”\"],\"held_fixed\":[\"shared audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label 'Shop now'\",\"total arm spend\"],\"finding\":\"arm_01 (ad_117): cost_per_outcome=$10.67, return_rate=9.32% (confirmed). arm_02 (ad_181): cost_per_outcome=$6.10, return_rate=pending.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"ab-test_302\",\"detail\":\"A/B test comparing ad_117 and ad_181 in scope_229; ad_181 secondary metric is pending.\"},{\"source_id\":\"case_302\",\"detail\":\"Case constraints including $150 budget and 10.0% secondary limit.\"},{\"source_id\":\"ad_117\",\"detail\":\"Control arm with confirmed 9.32% return rate and $10.67 cost_per_outcome.\"},{\"source_id\":\"secondary-report_774\",\"detail\":\"Report for ad_181 indicating the return rate is still pending as of the cutoff.\"},{\"source_id\":\"secondary-report_773\",\"detail\":\"Confirmed return rate of 9.32% for ad_117.\"}]",
+    "rationale": "The team should not apply the proposed ad_181 creative edit before the next California flight because its return-rate metric is still pending. The baseline allocates the full $150 to ad_117, which is confirmed compliant with the 10% secondary limit. Applying the ad_181 change would violate the requirement to use confirmed metrics for funded decisions. What would change the plan: if secondary-report_774 confirms a return rate <= 10%, the plan could be revisited to include ad_181 in a future budget cycle. Peer deliveries are noted but remain unavailable for outcome analysis."
+  }
+}

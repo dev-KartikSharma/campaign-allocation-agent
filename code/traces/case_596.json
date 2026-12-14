@@ -1,0 +1,71 @@
+{
+  "case_id": "case_596",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-03-27",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_162"
+    ],
+    "ineligible_scopes": [
+      "scope_163",
+      "scope_164"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [
+      "ab-test_596"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_162"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6280,
+      "output_tokens": 1523,
+      "cost_usd": 0.0,
+      "latency_ms": 28385,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_596",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_162\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_162\"},\"spend_usd\":349.44,\"qualifying_outcomes\":40,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_162\"},\"spend_usd\":582.48,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":8.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_156\",\"element\":\"body_copy\",\"proposed_change\":\"Add caption: \\\"See what happens to your group chats when you switch to the Fold8.\\\" before the original first sentence.\",\"reason\":\"This caption addition in arm_02 (ad_156) drove 168 qualifying outcomes at $3.47 CPO vs 80 outcomes at $7.28 CPO for arm_01 (ad_41), demonstrating 2.1x better efficiency.\",\"source_id\":\"ab-test_596\"},{\"ad_variant_id\":\"ad_156\",\"element\":\"video_asset\",\"proposed_change\":\"Use fold8-keep-group-chats video asset to reinforce group chat messaging theme.\",\"reason\":\"The winning arm_02 used ad_156 with fold8-quick-share video; however, the group chat video aligns with the core messaging of keeping conversations easy during switch.\",\"source_id\":\"delivery_578\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_596\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The incumbent retains the original first sentence.\"],\"held_fixed\":[\"Design controls and observed settings: offer and CTA\",\"same media and original body copy\",\"same market\",\"channel and delivery dates.\"],\"finding\":\"arm_01 (ad_41, spend=$582.48, outcomes=80): cost_per_outcome=7.28 USD; eligible_fold8_return_rate=8.7% (48/552, passed <= 10%). arm_02 (ad_156 (pooled across delivery_578, delivery_579), spend=$582.48, outcomes=168): cost_per_outcome=3.47 USD; eligible_fold8_return_rate=8.55% (80/936, passed <= 10%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_596\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit eligible_fold8_return_rate <= 10.0%, cutoff=2026-03-27.\"},{\"source_id\":\"samsung.md\",\"detail\":\"Campaign brief for campaign_09 (Samsung · Make the Galaxy switch feel easier).\"},{\"source_id\":\"scope_162\",\"detail\":\"Eligible placement in California ($160 cap).\"},{\"source_id\":\"ab-test_596\",\"detail\":\"Completed A/B comparison reported on 2026-03-27 with 2 arms.\"},{\"source_id\":\"delivery_578\",\"detail\":\"ad_156 ran in scope_162 on 2026-03-06 with spend=$349.44.\"},{\"source_id\":\"outcome-report_1212\",\"detail\":\"Qualifying outcome report for (ad_156, scope_162): status=confirmed, outcomes=40.\"},{\"source_id\":\"secondary-report_669\",\"detail\":\"eligible_fold8_return_rate for (ad_156, scope_162) was 8.0% (48/600).\"},{\"source_id\":\"delivery_577\",\"detail\":\"ad_41 ran in scope_162 on 2026-03-06 with spend=$582.48.\"},{\"source_id\":\"outcome-report_1210\",\"detail\":\"Qualifying outcome report for (ad_41, scope_162): status=confirmed, outcomes=80.\"},{\"source_id\":\"secondary-report_668\",\"detail\":\"eligible_fold8_return_rate for (ad_41, scope_162) was 8.7% (48/552).\"},{\"source_id\":\"ad_44\",\"detail\":\"Peer creative from Google Pixel with 'Learn more' CTA, image format, targeting Fold8 shoppers checking how to move photos and files.\"}]",
+    "rationale": "Allocated $160 to ad_41 in scope_162 (California) based on confirmed results by 2026-03-27 that satisfy eligible_fold8_return_rate <= 10%. However, arm_02 (ad_156) demonstrated 2.1x better cost efficiency ($3.47 vs $7.28 CPO) by adding the caption 'See what happens to your group chats when you switch to the Fold8.' What would change the plan: if household eligibility audit reveals overlap issues requiring rerun, or if the return window extends beyond current tracking, the allocation should shift to ad_156 to capture its superior efficiency."
+  }
+}

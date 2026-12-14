@@ -1,0 +1,86 @@
+{
+  "case_id": "case_375",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_113",
+          "ad_114"
+        ],
+        "effective_on": "2026-02-03",
+        "max_spend_usd": 130.0
+      }
+    ],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-02-04",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1415",
+      "scope_1416"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_554",
+      "ad-limit_555"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_1415"
+      },
+      "allocation_usd": 82
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_1416"
+      },
+      "allocation_usd": 48
+    }
+  ],
+  "baseline_unallocated_budget_usd": 15,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6040,
+      "output_tokens": 1371,
+      "cost_usd": 0.0,
+      "latency_ms": 30981,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_375",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1415\"},\"allocation_usd\":82},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1416\"},\"allocation_usd\":48}]",
+    "unallocated_budget_usd": "15",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1415\"},\"spend_usd\":664.2,\"qualifying_outcomes\":102,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1416\"},\"spend_usd\":664.2,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.06,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"workflow check timing\",\"proposed_change\":\"Test moving the workflow check visual/copy from the end of the video to the middle (e.g., 05:00–10:00) to see if earlier awareness of the verification step improves the quality of published projects.\",\"reason\":\"The client specifically asked 'when should the workflow check appear in the ad?' to address potential verification issues.\",\"source_id\":\"case_375\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_113 with workflow check at end\",\"ad_113 with workflow check at 05:00–10:00\"],\"varied\":[\"timing of workflow check visual/copy\"],\"held_fixed\":[\"Northeast audience\",\"ad_113 headline/CTA\",\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\"],\"decision_rule\":\"The variant with the earlier workflow check wins if it reduces post_publish_verification_failure_rate below 7.69% without increasing cost_per_outcome by >15%.\",\"estimated_cost_usd\":30.0,\"available_for_test_usd\":15,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_375\",\"detail\":\"Client question: 'when should the workflow check appear in the ad?'\"},{\"source_id\":\"ad-limit_554\",\"detail\":\"Active ad limit for ad_113 in scope_1415: $82.\"},{\"source_id\":\"ad-limit_555\",\"detail\":\"Active ad limit for ad_114 in scope_1416: $63.\"},{\"source_id\":\"secondary-report_2431\",\"detail\":\"ad_113 post_publish_verification_failure_rate is 7.69%, meeting the <= 10% limit.\"},{\"source_id\":\"secondary-report_2432\",\"detail\":\"ad_114 post_publish_verification_failure_rate is 7.45%, meeting the <= 10% limit.\"}]",
+    "rationale": "Allocated $82 to ad_113 and $48 to ad_114 to respect the $130 shared cap effective 2026-02-03, leaving $15 unallocated. Both ads meet the secondary limit of <= 10% verification failure rate. To answer the client's question about workflow check timing, I proposed an A/B test comparing end-of-video vs. mid-video placement. What would change the plan: If the proposed test cost exceeds the $15 unallocated budget, the test would need to be funded from the next allocation window (ad-limit_556)."
+  }
+}

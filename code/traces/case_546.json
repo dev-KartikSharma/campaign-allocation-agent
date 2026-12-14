@@ -1,0 +1,77 @@
+{
+  "case_id": "case_546",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-12",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-03-12",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1008",
+      "scope_1009"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_422",
+      "ad-limit_423"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_1008"
+      },
+      "allocation_usd": 72
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_1009"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 38,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5461,
+      "output_tokens": 1446,
+      "cost_usd": 0.0,
+      "latency_ms": 4486,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_546",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1008\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1009\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "38",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1008\"},\"spend_usd\":362.88,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1008\"},\"spend_usd\":362.88,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1009\"},\"spend_usd\":385.6,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_29\",\"element\":\"cta\",\"proposed_change\":\"Maintain current 'Learn More' CTA and video creative for Dallas-Fort Worth and Houston segments as the primary funded variant, avoiding a switch to 'Shop Now' until specific segment-level video segment metrics prove ad_28 or peer variants outperform ad_29.\",\"reason\":\"ad_29 (video with 'Learn More') achieved $4.12 cost_per_outcome in Dallas-Fort Worth and $7.42 in Houston, significantly outperforming ad_28 (static with 'Shop Now') at $5.67 in the same DFW market.\",\"source_id\":\"campaign_06\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_546\",\"detail\":\"Case objective is cost_per_outcome with a secondary limit of number_transfer_failure_rate <= 10.0% and a $145 budget.\"},{\"source_id\":\"campaign_06\",\"detail\":\"Campaign brief defines 'qualifying outcome' as one household activating four lines and completing transfers within seven days.\"},{\"source_id\":\"ad_29\",\"detail\":\"The winning creative is ad_29, which uses a video asset ('bring-your-phone-video-1001434886017838.mp4') with a 'Learn More' CTA.\"},{\"source_id\":\"ad_28\",\"detail\":\"The losing creative ad_28 uses a static image ('bring-your-phone-still-1448495016928983.jpg') with a 'Shop Now' CTA.\"},{\"source_id\":\"outcome-report_3888\",\"detail\":\"Ad 29 in DFW (scope_1008) generated 88 qualifying outcomes.\"},{\"source_id\":\"outcome-report_3886\",\"detail\":\"Ad 28 in DFW (scope_1008) generated only 64 qualifying outcomes for the same spend.\"}]",
+    "rationale": "Funding ad_29 exclusively in both markets leverages its superior $4.12 cost_per_outcome performance in DFW compared to ad_28's $5.67, while maintaining secondary compliance. The $38 unallocated budget represents the remaining headroom under the $145 cap after funding ad_29 to its $72 DFW and $35 Houston limits. We recommend holding the video creative and 'Learn More' CTA as the baseline; if the $38 is deployed, ad_30 (sharing the video asset) is the only structural match to test. What would change the plan: If video-segment analytics reveal that a specific MM:SS segment of ad_29 drives high drop-off in Houston, we would truncate the video to 15s or rework the call-to-action before scaling the unallocated budget."
+  }
+}

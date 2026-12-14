@@ -1,0 +1,98 @@
+{
+  "case_id": "case_68",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-27",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1092"
+    ],
+    "ineligible_scopes": [
+      "scope_1093"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_1092"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4876,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "latency_ms": 67577,
+      "guard_passed": false,
+      "guard_errors": [
+        "Field 'creative_recommendations' must be a JSON array of objects.",
+        "Field 'comparisons' must be a JSON array of objects.",
+        "Field 'evidence_refs' must be a JSON array of objects.",
+        "rationale must be a non-empty string."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5474,
+      "output_tokens": 1884,
+      "cost_usd": 0.0,
+      "latency_ms": 76209,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "llm_allocation_override_discarded": {
+    "llm_allocations": null,
+    "llm_unallocated_budget_usd": null,
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "baseline_unallocated_budget_usd": 0
+  },
+  "csv_row": {
+    "case_id": "case_68",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"spend_usd\":885.82,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_1092\"},\"spend_usd\":885.82,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"New Balance peer engagement reference\",\"reference\":\"Peer ad_95 \\\"Get Directions\\\" CTA, \\\"holiday-footwear-in-store\\\" visual, California scope_1091 delivery_1977\",\"proposed_change\":\"Benchmark New Balance ad_95 as the engagement reference point; do not use its unavailable metrics as a strict target, instead adopt its 'Get Directions' store-visit CTA pattern as a directional engagement proxy for the next Air Monarch IV creative test.\",\"reason\":\"ad_95 (delivery_1977, scope_1091, California, $603.54) has outcome_status and secondary_status both marked 'unavailable', so it cannot set a hard numeric engagement target. The CTA 'Get Directions' and the in-store holiday-footwear visual are concrete, borrowable elements that signal a store-visit intent loop relevant to Air Monarch IV shoppers who are already checking size availability.\",\"source_id\":\"ad_95\"},{\"ad_variant_id\":\"ad_93\",\"element\":\"CTA alignment with delivery intent\",\"reference\":\"ad_93 media_description summary \\\"cta='Shop Now'\\\" vs headline field \\\"See available sizes\\\"\",\"proposed_change\":\"Align the ad_93 CTA string to the on-screen text \\\"See available sizes\\\" so the CTA matches the size-checking audience in scope_1092 instead of the generic 'Shop Now' noted in the media description.\",\"reason\":\"ad_93's headline/CTA fields list 'See available sizes' while the cached media summary reports 'Shop Now'; resolving this mismatch before the next test will make the ad_93 arm's creative intent consistent with the 'Air Monarch IV shoppers checking size availability' audience and improve measurement integrity when comparing ad_92 vs ad_93 cost_per_outcome.\",\"source_id\":\"ad_93\"}]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"ad_92 (CTA 'Shop Now', media 'air-monarch-on-and-off-field')\",\"ad_93-cta-aligned (CTA 'See available sizes', media 'air-monarch-work')\"],\"varied\":[\"CTA wording ('Shop Now' vs 'See available sizes')\",\"creative image ('on-and-off-field' vs 'work' 600x600 JPEG)\"],\"held_fixed\":[\"scope_1092 California Facebook mobile iOS 18+\",\"success_event 'retained_eligible_air_monarch_iv_order'\",\"secondary limit eligible_air_monarch_iv_return_rate <= 10%\",\"delivery_date window post 2026-09-27\"],\"decision_rule\":\"Prefer the arm with lower confirmed cost_per_outcome; disqualify any arm whose secondary eligible_air_monarch_iv_return_rate exceeds 10% or whose outcome status is unavailable within the 3-day decision deadline.\",\"fits_budget\":true,\"available_for_test_usd\":0,\"estimated_cost_usd\":0,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_68\",\"detail\":\"Objective=cost_per_outcome, budget=$125, secondary limit eligible_air_monarch_iv_return_rate <= 10%, as_of=2026-09-27.\"},{\"source_id\":\"nike.md\",\"detail\":\"Campaign brief for campaign_20: sell Air Monarch IV to adults in California and New York; testing allowance up to $270.\"},{\"source_id\":\"scope_1092\",\"detail\":\"Eligible California Facebook mobile iOS 18+ placement with max_spend_usd=125.\"},{\"source_id\":\"scope_1093\",\"detail\":\"Ineligible New York Android scope (max_spend_usd=null); excluded from allocation.\"},{\"source_id\":\"delivery_1974\",\"detail\":\"ad_92 ran in scope_1092 on 2026-09-16 with spend=$885.82.\"},{\"source_id\":\"delivery_1975\",\"detail\":\"ad_93 ran in scope_1092 on 2026-09-16 with spend=$885.82.\"},{\"source_id\":\"outcome-report_4148\",\"detail\":\"Confirmed 195 qualifying retained Air Monarch IV outcomes for ad_92.\"},{\"source_id\":\"outcome-report_4150\",\"detail\":\"Confirmed 143 qualifying retained Air Monarch IV outcomes for ad_93.\"},{\"source_id\":\"secondary-report_2041\",\"detail\":\"ad_92 eligible_air_monarch_iv_return_rate=6.25% (26/416), meets <=10% limit.\"},{\"source_id\":\"secondary-report_2042\",\"detail\":\"ad_93 eligible_air_monarch_iv_return_rate=7.35% (60/816), meets <=10% limit.\"},{\"source_id\":\"ad_92\",\"detail\":\"Campaign creative: media 'air-monarch-on-and-off-field', CTA='Shop Now'.\"},{\"source_id\":\"ad_93\",\"detail\":\"Campaign creative: media 'air-monarch-work', headline/CTA field='See available sizes', media summary CTA='Shop Now'.\"},{\"source_id\":\"ad_95\",\"detail\":\"Peer New Balance ad: CTA='Get Directions', media 'holiday-footwear-in-store'.\"},{\"source_id\":\"delivery_1977\",\"detail\":\"Peer reference extract: ad_95 in scope_1091 California, spend=$603.54, outcome_status='unavailable', secondary_status='unavailable'.\"}]",
+    "rationale": "All $125 is allocated to ad_92 in scope_1092 because ad_92 has the confirmed lower cost_per_outcome ($4.54 vs $6.19 for ad_93) while both variants satisfy the secondary limit (return rates 6.25% and 7.35% are <= 10%). No budget remains for a funded test slot (unallocated_budget_usd=0), so the proposed ad_92 vs ad_93-cta-aligned comparison is a zero-cost creative realignment to run against the existing spend, not a new monetary test. Peer ad_95 (delivery_1977, $603.54, outcome/secondary unavailable) can set only a directional 'Get Directions' engagement proxy, not a hard target. What would change the plan: if ad_93's aligned-CTA run produces a confirmed cost_per_outcome < $4.54 within the 3-day deadline, or if ad_92's next-batch return rate exceeds 10%, the allocation would shift accordingly."
+  }
+}

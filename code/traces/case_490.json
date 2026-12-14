@@ -1,0 +1,76 @@
+{
+  "case_id": "case_490",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": 28.0,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": 56.0,
+    "start_date": "2026-04-22",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_317",
+      "scope_318"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_55"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_317"
+      },
+      "allocation_usd": 85
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_318"
+      },
+      "allocation_usd": 78
+    }
+  ],
+  "baseline_unallocated_budget_usd": 41,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6395,
+      "output_tokens": 2083,
+      "cost_usd": 0.0,
+      "latency_ms": 6084,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_490",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_317\"},\"allocation_usd\":85},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_318\"},\"allocation_usd\":78}]",
+    "unallocated_budget_usd": "41",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_317\"},\"spend_usd\":104.0,\"qualifying_outcomes\":23,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_317\"},\"spend_usd\":104.0,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":20.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_318\"},\"spend_usd\":104.0,\"qualifying_outcomes\":16,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.22,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"on-screen text & CTA\",\"proposed_change\":\"Update on-screen text in ad_75 to explicitly state 'Book a 30-min Kangoo E-Tech test drive' and change the CTA from 'Learn More' to 'Book Now'.\",\"reference\":\"media/renault/discover-kangoo-28046608111677272.jpg (338x600); current CTA 'Learn More'\",\"reason\":\"ad_76 (using CTA 'Book Now' and a different visual) outperformed ad_75 on cost_per_outcome ($3.47 vs $4.52) in scope_317. Aligning ad_75's booking cue with the higher-performing ad_76 format aims to improve booking clarity while retaining ad_75's compliant no-show rate (16.0%).\",\"source_id\":\"ad_76\"},{\"ad_variant_id\":\"ad_75\",\"element\":\"body_copy\",\"proposed_change\":\"Front-load the copy with eligibility and outcome: 'Eligible for a free Kangoo E-Tech test drive? Book your slot now.'\",\"reference\":\"ad_75 body_copy (null)\",\"reason\":\"The campaign objective is to drive attended test drives. Making the booking action and eligibility explicit in the copy reduces friction for small-fleet buyers and supports the primary success metric of cost_per_outcome.\",\"source_id\":\"campaign_17\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_75: CTA 'Learn More' + on-screen text 'Discover the Kangoo'\",\"ad_75 revised: CTA 'Book Now' + on-screen text 'Book a 30-min Kangoo E-Tech test drive'\"],\"varied\":[\"CTA button label\",\"Primary on-screen text / booking cue\"],\"held_fixed\":[\"ad_75 base creative visual (media/renault/discover-kangoo-28046608111677272.jpg)\",\"Greater London audience (scope_317)\",\"Facebook Feed placement\",\"Offer: Kangoo E-Tech test drive\"],\"decision_rule\":\"Switch to the 'Book Now' variant if it reduces cost_per_outcome by at least 10% relative to the 'Learn More' control, provided dealer_no_show_rate remains <= 18.0%.\",\"estimated_cost_usd\":56.0,\"available_for_test_usd\":41,\"fits_budget\":false,\"fits_deadline\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_490\",\"detail\":\"Budget $204.0, objective cost_per_outcome, secondary limit dealer_no_show_rate <= 18.0%.\"},{\"source_id\":\"campaign_17\",\"detail\":\"Renault campaign targeting small fleets in Greater London and West Midlands.\"},{\"source_id\":\"delivery_795\",\"detail\":\"ad_75 in scope_317: spend $104, 23 qualifying outcomes.\"},{\"source_id\":\"delivery_797\",\"detail\":\"ad_76 in scope_317: spend $104, 30 qualifying outcomes.\"},{\"source_id\":\"delivery_796\",\"detail\":\"ad_76 in scope_318: spend $104, 16 qualifying outcomes.\"},{\"source_id\":\"secondary-report_864\",\"detail\":\"ad_75 in scope_317 no-show rate 16.0% (compliant).\"},{\"source_id\":\"secondary-report_866\",\"detail\":\"ad_76 in scope_317 no-show rate 20.69% (non-compliant).\"},{\"source_id\":\"ad_75\",\"detail\":\"Creative: CTA 'Learn More', visual media/renault/discover-kangoo-28046608111677272.jpg.\"},{\"source_id\":\"ad_76\",\"detail\":\"Creative: CTA 'Book Now', visual media/renault/kangoo-electric-test-drive-958576530566999.jpg.\"}]",
+    "rationale": "Allocations of $85 (ad_75, scope_317) and $78 (ad_76, scope_318) are maintained to fund the approved rollout within the active ad-limit cap of $85 for ad_75. The proposed A/B test on ad_75 aims to improve the booking cue by aligning its CTA with the higher-performing ad_76 ('Book Now'). However, the test requires $56.00 (2 arms x $28.00) while only $41.00 of unallocated budget remains after the mandatory rollout allocations, meaning the test does not fit the budget. Additionally, ad_76 in scope_317 currently exceeds the no-show rate limit (20.69% > 18.0%), so the test must include a compliance check on dealer_no_show_rate to avoid scaling a non-compliant variant."
+  }
+}

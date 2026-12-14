@@ -1,0 +1,87 @@
+{
+  "case_id": "case_169",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-08-22",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_732",
+      "scope_733"
+    ],
+    "ineligible_scopes": [
+      "scope_734"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_733"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5078,
+      "output_tokens": 1776,
+      "cost_usd": 0.0,
+      "latency_ms": 4709,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='scope_733_cta_comparison'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5140,
+      "output_tokens": 2502,
+      "cost_usd": 0.0,
+      "latency_ms": 7234,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] proposed test must have comparison_id=null.",
+        "comparisons[1] unknown or post-cutoff comparison_id='ad_46_vs_ad_47_scope_733_analysis'.",
+        "comparisons[1] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_169",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_733\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_732\"},\"spend_usd\":231.81,\"qualifying_outcomes\":51,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_732\"},\"spend_usd\":231.81,\"qualifying_outcomes\":27,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_733\"},\"spend_usd\":231.81,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.63,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_733\"},\"spend_usd\":231.81,\"qualifying_outcomes\":63,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_46\",\"element\":\"cta\",\"proposed_change\":\"Update the call-to-action text from 'Learn more' to 'Download' to align with the specific conversion goal of guide acquisition.\",\"reference\":\"Ad creative text 'Learn more' in media/nvidia/ai-factory-build-1713723466935127.jpg\",\"reason\":\"In scope_733 (Northeast Desktop), ad_47 ('Download' CTA) produced 63 outcomes vs ad_46 ('Learn more' CTA) which produced 24 outcomes. A specific action verb is more effective for direct-response download campaigns than a generic discovery verb.\",\"source_id\":\"ad_46\"},{\"ad_variant_id\":\"ad_46\",\"element\":\"visual_elements\",\"proposed_change\":\"Transition visual focus from the 'ai-factory-build' asset to the 'ai-factory-roi' asset or incorporate ROI/infrastructure value props into the current creative.\",\"reference\":\"Asset difference between media/nvidia/ai-factory-build-1713723466935127.jpg and media/nvidia/ai-factory-roi-1124811817134233.jpg\",\"reason\":\"ad_46 utilized the 'build' image in all scopes and underperformed ad_47 in the only funded scope (scope_733). The ROI-themed visual of ad_47 likely resonated better with the 'Infrastructure teams pricing their first DGX deployment' audience.\",\"source_id\":\"ad_47\"},{\"ad_variant_id\":\"ad_47\",\"element\":\"on_screen_text\",\"proposed_change\":\"Test adding on-screen text that explicitly highlights 'DGX' or 'Infrastructure Capacity' to reinforce the specific audience targeting.\",\"reference\":\"Current visual is media/nvidia/ai-factory-roi-1124811817134233.jpg (600x600).\",\"reason\":\"While ad_47 is the winner on cost-per-outcome in scope_733, adding copy on the visual for 'Infrastructure architects' could further improve click-through quality by signaling relevance immediately.\",\"source_id\":\"ad_47\"}]",
+    "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"ad_47 with CTA 'Download' (current winner)\",\"ad_47 with CTA 'Get the Guide' (hypothesized variation)\"],\"varied\":[\"cta_text\"],\"held_fixed\":[\"ad_47_visual_asset (media/nvidia/ai-factory-roi-1124811817134233.jpg)\",\"scope_733_audience (Infrastructure teams, Northeast, Desktop, 45-54)\",\"ad_47_targeting_logic\"],\"decision_rule\":\"Prioritize the arm with the lowest cost_per_outcome provided failed_guide_delivery_rate remains <= 8.0%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true,\"finding\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_169\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff=2026-08-22.\"},{\"source_id\":\"nvidia.md\",\"detail\":\"Campaign brief for campaign_10 (NVIDIA · Get infrastructure teams to download the AI factory guide).\"},{\"source_id\":\"scope_732\",\"detail\":\"Eligible placement in Northeast ($0 cap).\"},{\"source_id\":\"scope_733\",\"detail\":\"Eligible placement in Northeast ($120 cap).\"},{\"source_id\":\"delivery_1428\",\"detail\":\"ad_46 ran in scope_732 on 2026-06-08 with spend=$231.81.\"},{\"source_id\":\"outcome-report_3007\",\"detail\":\"Qualifying outcome report for (ad_46, scope_732): status=confirmed, outcomes=51.\"},{\"source_id\":\"secondary-report_1497\",\"detail\":\"failed_guide_delivery_rate for (ad_46, scope_732) was 4.76% (9/189).\"},{\"source_id\":\"delivery_1429\",\"detail\":\"ad_47 ran in scope_732 on 2026-06-08 with spend=$231.81.\"},{\"source_id\":\"outcome-report_3009\",\"detail\":\"Qualifying outcome report for (ad_47, scope_732): status=confirmed, outcomes=27.\"},{\"source_id\":\"secondary-report_1498\",\"detail\":\"failed_guide_delivery_rate for (ad_47, scope_732) was 6.25% (9/144).\"},{\"source_id\":\"delivery_1430\",\"detail\":\"ad_46 ran in scope_733 on 2026-06-08 with spend=$231.81.\"},{\"source_id\":\"outcome-report_3011\",\"detail\":\"Qualifying outcome report for (ad_46, scope_733): status=confirmed, outcomes=24.\"},{\"source_id\":\"secondary-report_1499\",\"detail\":\"failed_guide_delivery_rate for (ad_46, scope_733) was 5.63% (24/426).\"},{\"source_id\":\"delivery_1431\",\"detail\":\"ad_47 ran in scope_733 on 2026-06-08 with spend=$231.81.\"},{\"source_id\":\"outcome-report_3013\",\"detail\":\"Qualifying outcome report for (ad_47, scope_733): status=confirmed, outcomes=63.\"},{\"source_id\":\"secondary-report_1500\",\"detail\":\"failed_guide_delivery_rate for (ad_47, scope_733) was 6.29% (27/429).\"}]",
+    "rationale": "The deterministic plan allocates the full $120 to ad_47 in scope_733 because it delivered the most efficient qualified results (3.68 USD/outcome) with a delivery failure rate of 6.29%, well under the 8.0% cap. The breakdown by ad variant and scope matters because the same creative (ad_47) performed worse in scope_732, but scope_732 has a $0 cap, forcing the allocation to scope_733 where ad_47 was the superior variant. Creative recommendations focus on replicating the 'Download' CTA and ROI-themed visuals of ad_47 onto other variants like ad_46 to potentially improve their performance in the future. If ad_47's delivery failure rate in scope_733 were to exceed 8.0% in future deliveries, the plan would need to pivot to ad_48 or a new variant that balances cost efficiency against the secondary limit."
+  }
+}

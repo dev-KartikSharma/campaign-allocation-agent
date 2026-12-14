@@ -1,0 +1,68 @@
+{
+  "case_id": "case_243",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-21",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_447"
+    ],
+    "ineligible_scopes": [
+      "scope_448"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_447"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4148,
+      "output_tokens": 1542,
+      "cost_usd": 0.0,
+      "latency_ms": 4150,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_243",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_447\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_447\"},\"spend_usd\":969.72,\"qualifying_outcomes\":192,\"primary\":{\"name\":\"net_value\",\"value\":7094.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_447\"},\"spend_usd\":969.72,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"net_value\",\"value\":4574.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_123\",\"element\":\"cta\",\"proposed_change\":\"Retain CTA 'Shop Now' as featured in ad_123 to maximize net contribution from retained Coastal Collection orders.\",\"reference\":\"Shop Now\",\"reason\":\"ad_123 achieved a higher net value ($7,094.28 vs $4,574.28) while respecting the coastal collection return rate ceiling of <= 8.0%.\",\"source_id\":\"ad_123\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_123\",\"ad_124\"],\"varied\":[\"cta: 'Shop Now' vs 'Check availability'\",\"media: coastal-sport-open-earbuds-2400310990780695.jpg vs coastal-quietcomfort-headphones-4530401040552792.mp4\"],\"held_fixed\":[\"scope_447\",\"budget allocation\"],\"decision_rule\":\"Select the creative variant that maximizes net contribution while maintaining coastal collection return rates at or below 8.0%.\",\"estimated_cost_usd\":0.0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_243\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-21.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 (Bose · Sell the Bose Coastal Collection before it sells out).\"},{\"source_id\":\"scope_447\",\"detail\":\"Eligible placement in New York ($155 cap).\"},{\"source_id\":\"delivery_994\",\"detail\":\"ad_123 ran in scope_447 on 2026-06-01 with spend=$969.72.\"},{\"source_id\":\"outcome-report_2043\",\"detail\":\"Qualifying outcome report for (ad_123, scope_447): status=confirmed, outcomes=192.\"},{\"source_id\":\"secondary-report_1063\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_447) was 8.0% (46/575).\"},{\"source_id\":\"delivery_995\",\"detail\":\"ad_124 ran in scope_447 on 2026-06-01 with spend=$969.72.\"},{\"source_id\":\"outcome-report_2045\",\"detail\":\"Qualifying outcome report for (ad_124, scope_447): status=confirmed, outcomes=132.\"},{\"source_id\":\"secondary-report_1064\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_447) was 6.0% (27/450).\"}]",
+    "rationale": "Allocated $155 to ad_123 in scope_447, leaving $0 unallocated, because it generated superior net value ($7,094.28) while successfully meeting the coastal collection return rate threshold of <= 8.0%. This fully satisfies the campaign's net contribution objective and return rate guardrail within the specified budget and cutoff date. What would change the plan: If ad_123's return rate exceeded the 8% limit or if ad_124 demonstrated significantly improved net contribution efficiency in subsequent reporting periods."
+  }
+}

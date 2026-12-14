@@ -1,0 +1,70 @@
+{
+  "case_id": "case_468",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-18",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_947",
+      "scope_948"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_365",
+      "ad-limit_367"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_947"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4325,
+      "output_tokens": 1064,
+      "cost_usd": 0.0,
+      "latency_ms": 17716,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_468",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_947\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_947\"},\"spend_usd\":804.1,\"qualifying_outcomes\":253,\"primary\":{\"name\":\"net_value\",\"value\":9821.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_948\"},\"spend_usd\":804.1,\"qualifying_outcomes\":187,\"primary\":{\"name\":\"net_value\",\"value\":7049.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_468\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-18.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 (Bose · Sell the Bose Coastal Collection before it sells out).\"},{\"source_id\":\"scope_947\",\"detail\":\"Eligible placement in New York ($155 cap).\"},{\"source_id\":\"scope_948\",\"detail\":\"Eligible placement in Massachusetts ($125 cap).\"},{\"source_id\":\"ad-limit_365\",\"detail\":\"Active ad limit for (ad_123, scope_947) effective 2026-06-17: max_spend_usd=$155.\"},{\"source_id\":\"ad-limit_367\",\"detail\":\"Active ad limit for (ad_124, scope_948) effective 2026-06-17: max_spend_usd=$77.\"},{\"source_id\":\"delivery_1764\",\"detail\":\"ad_123 ran in scope_947 on 2026-06-02 with spend=$804.1.\"},{\"source_id\":\"outcome-report_3707\",\"detail\":\"Qualifying outcome report for (ad_123, scope_947): status=confirmed, outcomes=253.\"},{\"source_id\":\"secondary-report_1833\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_947) was 4.76% (16/336).\"},{\"source_id\":\"delivery_1765\",\"detail\":\"ad_124 ran in scope_948 on 2026-06-02 with spend=$804.1.\"},{\"source_id\":\"outcome-report_3709\",\"detail\":\"Qualifying outcome report for (ad_124, scope_948): status=confirmed, outcomes=187.\"},{\"source_id\":\"secondary-report_1834\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_948) was 4.35% (11/253).\"}]",
+    "rationale": "Allocated $155 to ad_123 in scope_947 (leaving $0 of $155 unallocated) based on confirmed results by 2026-06-18 that satisfy coastal_collection_return_rate <= 8%. The campaign achieved net value of $9,821.90 from 253 retained eligible orders at $42 each, with returns at 4.76% well under the 8% cap. What would change the plan: if additional stock becomes available for Massachusetts scope_948 or if the next operating cutoff permits reallocation of the $77 remaining capacity under ad-limit_367."
+  }
+}

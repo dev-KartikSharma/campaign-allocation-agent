@@ -1,0 +1,86 @@
+{
+  "case_id": "case_332",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_46",
+          "ad_47"
+        ],
+        "effective_on": "2026-08-18",
+        "max_spend_usd": 105.0
+      }
+    ],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-08-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1411",
+      "scope_1412"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_546",
+      "ad-limit_547"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope": {
+        "scope_id": "scope_1411"
+      },
+      "allocation_usd": 70
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_1412"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 15,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5196,
+      "output_tokens": 1784,
+      "cost_usd": 0.0,
+      "latency_ms": 21875,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_332",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1411\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1412\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "15",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1411\"},\"spend_usd\":464.12,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":3.03,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1412\"},\"spend_usd\":464.12,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_46\",\"element\":\"opening headline and visual hook\",\"proposed_change\":\"Keep ad_46's winning offer and CTA (Learn more) and test a clearer eligibility/value opening line against the current headline (ad_46) in a controlled A/B test.\",\"reason\":\"ad_46 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_46\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_46 current headline (Learn more)\",\"ad_46 front-loaded eligibility & outcome hook\"],\"varied\":[\"opening headline/copy cue on ad_46\"],\"held_fixed\":[\"Northeast audience\",\"placement\",\"offer\",\"CTA (Learn more)\",\"spend per arm\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost per qualifying outcome while keeping failed_guide_delivery_rate <= 8% after both arms settle.\",\"estimated_cost_usd\":15.0,\"available_for_test_usd\":15,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_332\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff=2026-08-19.\"},{\"source_id\":\"nvidia.md\",\"detail\":\"Campaign brief for campaign_10 (NVIDIA · Get infrastructure teams to download the AI factory guide).\"},{\"source_id\":\"scope_1411\",\"detail\":\"Eligible placement in Northeast ($120 cap).\"},{\"source_id\":\"scope_1412\",\"detail\":\"Eligible placement in West Coast ($85 cap).\"},{\"source_id\":\"ad-limit_546\",\"detail\":\"Active ad limit for (ad_46, scope_1411) effective 2026-08-18: max_spend_usd=$70.\"},{\"source_id\":\"ad-limit_547\",\"detail\":\"Active ad limit for (ad_47, scope_1412) effective 2026-08-18: max_spend_usd=$50.\"},{\"source_id\":\"delivery_2416\",\"detail\":\"ad_46 ran in scope_1411 on 2026-05-27 with spend=$464.12.\"},{\"source_id\":\"outcome-report_5068\",\"detail\":\"Qualifying outcome report for (ad_46, scope_1411): status=confirmed, outcomes=96.\"},{\"source_id\":\"secondary-report_2427\",\"detail\":\"failed_guide_delivery_rate for (ad_46, scope_1411) was 3.03% (4/132).\"},{\"source_id\":\"delivery_2417\",\"detail\":\"ad_47 ran in scope_1412 on 2026-05-27 with spend=$464.12.\"},{\"source_id\":\"outcome-report_5070\",\"detail\":\"Qualifying outcome report for (ad_47, scope_1412): status=confirmed, outcomes=72.\"},{\"source_id\":\"secondary-report_2428\",\"detail\":\"failed_guide_delivery_rate for (ad_47, scope_1412) was 5.26% (20/380).\"},{\"source_id\":\"ad_46\",\"detail\":\"ad_46 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $70 to ad_46 in scope_1411, $35 to ad_47 in scope_1412 (leaving $15 of $120 unallocated) based on confirmed results by 2026-08-19 that satisfy failed_guide_delivery_rate <= 8%. Enforced the active shared cap of $105 (effective 2026-08-18) across ad_46, ad_47. The unallocated $15 is proposed for a test of ad_46's headline to address the client's question about explicit audience sizing."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "case_id": "case_569",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {
+      "ad_50": 18.0,
+      "ad_51": 25.0
+    },
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1444"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_1444"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4051,
+      "output_tokens": 687,
+      "cost_usd": 0.0,
+      "latency_ms": 2557,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_569",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1444\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1444\"},\"spend_usd\":921.05,\"qualifying_outcomes\":260,\"primary\":{\"name\":\"net_value\",\"value\":3758.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1444\"},\"spend_usd\":921.05,\"qualifying_outcomes\":208,\"primary\":{\"name\":\"net_value\",\"value\":4278.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_569\",\"detail\":\"Budget $125; objective net_value; secondary limit late_gift_delivery_rate <= 8.0%; as_of 2026-12-16.\"},{\"source_id\":\"campaign_11\",\"detail\":\"Campaign target: Calico Critters playsets (Cozy Cottage & Country Home) via Barnes & Noble.\"},{\"source_id\":\"outcome-report_5144\",\"detail\":\"ad_50 confirmed 260 qualifying outcomes; $18 per unit.\"},{\"source_id\":\"outcome-report_5146\",\"detail\":\"ad_51 confirmed 208 qualifying outcomes; $25 per unit.\"},{\"source_id\":\"secondary-report_2465\",\"detail\":\"ad_50 late delivery 4.29%.\"},{\"source_id\":\"secondary-report_2466\",\"detail\":\"ad_51 late delivery 4.84%.\"}]",
+    "rationale": "ad_51 generates a higher signed contribution per unit ($25 vs $18) and delivered greater total net value ($4,278.95 vs $3,758.95) on historical spend. Both variants satisfy the 8% late delivery service limit. The full $125 is allocated to ad_51 in scope_1444. Peer ads ad_52 and ad_53 use the same assets but have no distinct performance metrics provided to alter this allocation."
+  }
+}

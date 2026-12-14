@@ -1,0 +1,70 @@
+{
+  "case_id": "case_438",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-10",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_179"
+    ],
+    "ineligible_scopes": [
+      "scope_180"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_438"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_163",
+      "scope": {
+        "scope_id": "scope_179"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4523,
+      "output_tokens": 2281,
+      "cost_usd": 0.0,
+      "latency_ms": 6852,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_438",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_163\",\"scope\":{\"scope_id\":\"scope_179\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_163\",\"scope\":{\"scope_id\":\"scope_179\"},\"spend_usd\":597.9,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.81,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_179\"},\"spend_usd\":597.9,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":11.24,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_163\",\"element\":\"CTA and opening copy\",\"proposed_change\":\"Retain the CTA 'Learn More' and the opening line 'Open the preview and check both publishing destinations.' Do not revert to 'Schedule a test post' unless a follow-up test proves the original superior.\",\"reason\":\"The account team's claim of a 'single creative edit' is not supported: ad_163 varied BOTH the opening line and the CTA relative to ad_58. The 53% lift in outcomes and cost drop cannot be attributed to one element.\",\"reference\":\"ad_163 opening copy 'Open the preview and check both publishing destinations.' and CTA 'Learn More' vs ad_58 opening 'Schedule a test post' and CTA 'Schedule a test post'\",\"source_id\":\"ab-test_438\"},{\"ad_variant_id\":null,\"element\":\"A/B test design\",\"proposed_change\":\"Run two sequential one-variable tests: (1) Hold CTA='Learn More', vary opening line between 'Open the preview and check both publishing destinations.' and 'Schedule a test post'; (2) Hold opening line='Open the preview...', vary CTA between 'Learn More' and 'Schedule a test post'.\",\"reason\":\"This isolates which of the two changed elements drives the cost-per-outcome improvement, enabling a precise claim and a repeatable playbook.\",\"reference\":\"Held-fixed base from ab-test_438: shared audience, placement, media asset, and offer.\",\"source_id\":\"ab-test_438\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_438\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"arm_01 (ad_58): opening line 'Schedule a test post', CTA 'Schedule a test post'\",\"arm_02 (ad_163): opening line 'Open the preview and check both publishing destinations.', CTA 'Learn More'\"],\"held_fixed\":[\"Audience eligibility (Small marketing teams writing their first cross-post, US Eastern, age 18-24)\",\"Platform: Fanout, placement: workspace_home_prompt, device: desktop\",\"Media asset and offer\",\"Delivery date: 2025-09-29\",\"Total arm spend: $597.9 each\"],\"finding\":\"arm_01 (ad_58): cost_per_outcome = $8.30 (72 outcomes); secondary failure rate = 11.24% (60/534). arm_02 (ad_163): cost_per_outcome = $3.83 (156 outcomes); secondary failure rate = 10.81% (72/666). Ad_163 improved outcomes by 53% and reduced cost by 54%, but two elements were varied simultaneously.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Arm X: ad_163 base with opening line reverted to 'Schedule a test post' and CTA held at 'Learn More'\",\"Arm Y: ad_163 base with opening line held at 'Open the preview and check both publishing destinations.' and CTA reverted to 'Schedule a test post'\"],\"varied\":[\"Opening line (test 1): 'Schedule a test post' vs 'Open the preview and check both publishing destinations.'\",\"CTA (test 2): 'Learn More' vs 'Schedule a test post'\"],\"held_fixed\":[\"The non-varied copy element in each test\",\"Audience, platform, placement, media asset, offer, delivery window\"],\"decision_rule\":\"If either single-element variant outperforms the combined ad_163 on cost_per_outcome, that element is the true driver. If ad_163 remains best, the lift is synergistic and both elements must be retained together.\",\"fits_budget\":false,\"fits_deadline\":true,\"available_for_test_usd\":0,\"estimated_cost_usd\":1195.8}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_438\",\"detail\":\"Objective is cost_per_outcome with $135 budget; secondary limit two_channel_publication_failure_rate <= 12%.\"},{\"source_id\":\"campaign_briefs/fanout.md\",\"detail\":\"Campaign_13 brief: help small marketing teams schedule/publish their first launch announcement on two test channels.\"},{\"source_id\":\"scope_179\",\"detail\":\"Eligible scope: US Eastern, small marketing teams writing their first cross-post, Fanout workspace_home_prompt, desktop, $135 max spend.\"},{\"source_id\":\"ab-test_438\",\"detail\":\"A/B test reported 2025-10-08: ad_58 (control) vs ad_163 (treatment); both varied opening line and CTA simultaneously.\"},{\"source_id\":\"delivery_603\",\"detail\":\"ad_163 delivery in scope_179 on 2025-09-29, spend $597.9.\"},{\"source_id\":\"delivery_602\",\"detail\":\"ad_58 delivery in scope_179 on 2025-09-29, spend $597.9.\"},{\"source_id\":\"outcome-report_1262\",\"detail\":\"ad_163: 156 qualifying outcomes, confirmed.\"},{\"source_id\":\"outcome-report_1260\",\"detail\":\"ad_58: 72 qualifying outcomes, confirmed.\"},{\"source_id\":\"secondary-report_695\",\"detail\":\"ad_163 two_channel_publication_failure_rate = 10.81% (72/666), passed limit.\"},{\"source_id\":\"secondary-report_694\",\"detail\":\"ad_58 two_channel_publication_failure_rate = 11.24% (60/534), passed limit.\"}]",
+    "rationale": "The $135 is fully allocated to ad_163 in scope_179 because its confirmed cost_per_outcome ($3.83) and failure rate (10.81%) both meet the campaign's objectives and secondary limit by the 2026-04-10 as-of date. However, the team cannot claim a single creative edit is responsible: ab-test_438 varied both the opening line and the CTA, so the 54% cost improvement is confounded. A two-step, one-variable test is proposed to isolate the driver, but it cannot run now because the $135 budget is fully committed to ad_163 and unallocated_budget_usd is $0. What would change the plan: if additional testing budget were released or ad_163's spend reduced, the proposed isolation tests could proceed; if new outcome data showed ad_58 outperforming ad_163 in a future window, the allocation would shift back."
+  }
+}

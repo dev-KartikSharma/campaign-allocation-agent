@@ -1,0 +1,70 @@
+{
+  "case_id": "case_55",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-08-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_338"
+    ],
+    "ineligible_scopes": [
+      "scope_339"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_72"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_338"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "baseline_unallocated_budget_usd": 60,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4480,
+      "output_tokens": 1595,
+      "cost_usd": 0.0,
+      "latency_ms": 4722,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_55",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_338\"},\"allocation_usd\":60}]",
+    "unallocated_budget_usd": "60",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_338\"},\"spend_usd\":266.9,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_338\"},\"spend_usd\":316.95,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_47\",\"element\":\"headline and CTA pairing\",\"reference\":\"ad_47 creative: cta='Download', media=media/nvidia/ai-factory-roi-1124811817134233.jpg\",\"proposed_change\":\"Test a variant of ad_47 that pairs the specific 'ROI' visual cue from the current media asset with a value proposition about 'DGX capacity' to clarify the AI factory guide's benefit to infrastructure teams.\",\"reason\":\"ad_47 has confirmed results (60 outcomes, $5.28/op) and is currently funded. The visual asset specifically highlights 'ROI' which supports a test focused on clarifying the return on investment for infrastructure architects.\",\"source_id\":\"ad_47\"},{\"ad_variant_id\":\"ad_46\",\"element\":\"creative pause\",\"reference\":\"ad_46 status: 0 qualifying outcomes\",\"proposed_change\":\"Recommend a follow-up creative test for ad_46 because its current cohort has a settled count of zero qualifying outcomes, per client account note.\",\"reason\":\"ad_46 failed to generate confirmed downloads despite 266.9 spend. The account note mandates a test for ad_46 when the count is settled zero.\",\"source_id\":\"ad_46\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_47: CTA 'Download' + media/nvidia/ai-factory-roi-1124811817134233.jpg\",\"ad_46: CTA 'Learn more' + media/nvidia/ai-factory-build-1713723466935127.jpg\"],\"varied\":[\"CTA label\",\"Visual media asset\"],\"held_fixed\":[\"Scope scope_338 (Northeast/iOS)\",\"Audience: Infrastructure teams pricing DGX\",\"Budget allocation $60 (available_for_test_usd)\"],\"decision_rule\":\"Allocate budget to ad_47 if its cost_per_outcome remains < $5.28 or if ad_46's revised creative fails to beat ad_47's efficiency.\",\"estimated_cost_usd\":60.0,\"available_for_test_usd\":60,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_55\",\"detail\":\"Case objective is cost_per_outcome with secondary limit failed_guide_delivery_rate <= 8.0%.\"},{\"source_id\":\"ad_47\",\"detail\":\"Ad_47 uses CTA 'Download' and media/nvidia/ai-factory-roi-1124811817134233.jpg.\"},{\"source_id\":\"ad_46\",\"detail\":\"Ad_46 uses CTA 'Learn more' and media/nvidia/ai-factory-build-1713723466935127.jpg.\"},{\"source_id\":\"outcome-report_1659\",\"detail\":\"ad_47 has 60 confirmed outcomes.\"},{\"source_id\":\"outcome-report_1661\",\"detail\":\"ad_46 has 0 confirmed outcomes.\"},{\"source_id\":\"secondary-report_898\",\"detail\":\"ad_47 failed_guide_delivery_rate is 5.31% (meets limit).\"},{\"source_id\":\"secondary-report_897\",\"detail\":\"ad_46 failed_guide_delivery_rate is 5.52% (meets limit).\"}]",
+    "rationale": "The plan allocates $60 to ad_47, the only creative with confirmed efficiency ($5.28/op) within the $120 budget constraint, respecting the active limit on ad_47. We retain $60 unallocated to fund the proposed creative test mandated by the account note for ad_46, which has a settled zero outcome count. This approach isolates the winning ad_47 while using available budget to iterate on the failing ad_46. What would change the plan: if the secondary limit for ad_47 (failed_guide_delivery_rate) exceeded 8% in the next reporting cycle, the allocation would be suspended regardless of primary metric efficiency."
+  }
+}

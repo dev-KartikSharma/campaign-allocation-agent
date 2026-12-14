@@ -1,0 +1,73 @@
+{
+  "case_id": "case_454",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-06",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-06",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1299"
+    ],
+    "ineligible_scopes": [
+      "scope_1300"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_454"
+    ],
+    "active_ad_limits": [
+      "ad-limit_909",
+      "ad-limit_910"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_215",
+      "scope": {
+        "scope_id": "scope_1299"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6041,
+      "output_tokens": 2409,
+      "cost_usd": 0.0,
+      "latency_ms": 7306,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_454",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_215\",\"scope\":{\"scope_id\":\"scope_1299\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_214\",\"scope\":{\"scope_id\":\"scope_1299\"},\"spend_usd\":703.52,\"qualifying_outcomes\":74,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_215\",\"scope\":{\"scope_id\":\"scope_1299\"},\"spend_usd\":703.52,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.97,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_215\",\"element\":\"visual\",\"reference\":\"media/apple/iphone-trade-in-1446205074020714.jpg (visible light silver finish)\",\"proposed_change\":\"Keep the delivered light silver iPhone 18 Pro hero render exactly as served in the California placement; do not replace it with the Android trade-in creative (media/apple/android-trade-in-1059952120380116.jpg) used in the ad_214 arm, which produced a higher cost per outcome.\",\"reason\":\"ad_215 was the winner in ab-test_454 with a cost per outcome of 7.04 USD versus 9.51 USD for ad_214, and its media asset (iPhone trade-in image) matched the signed trafficking handoff requirement for a light silver device hero in the California slot.\",\"source_id\":\"ad_215\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_454\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad creative: arm_01 used ad_215 (iPhone hero, CTA 'Check trade-in value'), arm_02 used ad_214 (Android hero, CTA 'Check trade-in value')\"],\"held_fixed\":[\"California placement\",\"Android owner audience\",\"Offer and destination\",\"Delivery dates and qualifying cohort\"],\"finding\":\"arm_01 (ad_215) achieved 100 qualifying outcomes at $7.04/outcome with a 5.97% invalid estimate rate; arm_02 (ad_214) achieved 74 qualifying outcomes at $9.51/outcome with a 4.76% invalid estimate rate. Both met the <=8% secondary limit, but ad_215 was 25.8% more cost-efficient on the primary metric.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_215 as-served control (light silver iPhone hero, CTA 'Check trade-in value', no on-screen text or headline visible in creative summary)\",\"ad_215 copy variant A: add on-screen text overlay 'Your old iPhone has value. See your exact trade-in number in 60 seconds' while holding the light silver hero render and CTA button fixed\"],\"varied\":[\"On-screen text overlay and headline copy in the ad_215 creative\"],\"held_fixed\":[\"California placement\",\"Android owner audience (25-34)\",\"Light silver iPhone hero image\",\"CTA button 'Check trade-in value'\",\"Offer and destination URL\"],\"decision_rule\":\"Declare the variant winner if it lowers cost per completed eligible trade-in estimate while keeping the invalid estimate rate at or below 8.0%, with both arms spending at least $50 each before decision.\",\"estimated_cost_usd\":100.0,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_454\",\"detail\":\"California trade-in placement; objective is cost_per_outcome; secondary limit invalid_estimate_rate <= 8.0%; budget $155.00; as_of 2026-11-06.\"},{\"source_id\":\"ad_215\",\"detail\":\"Winner ad variant. CTA='Check trade-in value'. Media: media/apple/iphone-trade-in-1446205074020714.jpg (600x600, visible light silver iPhone hero). No headline, body copy, on-screen text, or video segments recorded in the creative summary. Cost per outcome $7.04; invalid estimate rate 5.97%.\"},{\"source_id\":\"media/apple/iphone-trade-in-1446205074020714.jpg\",\"detail\":\"The delivered iPhone hero image used in ad_215. The trafficking handoff (ad-limit_910) required the visible light silver finish to be matched, not a color claimed only in copy.\"},{\"source_id\":\"ad_214\",\"detail\":\"Loser ad variant in ab-test_454. CTA='Check trade-in value'. Media: media/apple/android-trade-in-1059952120380116.jpg. Cost per outcome $9.51; invalid estimate rate 4.76%.\"},{\"source_id\":\"ab-test_454\",\"detail\":\"Completed two-arm comparison reported 2026-11-05. arm_01=ad_215, arm_02=ad_214. Both arms had $703.52 spend, randomized eligible audience, and held-fixed offer/destination/placement.\"},{\"source_id\":\"ad-limit_909\",\"detail\":\"Signed trafficking handoff for ad_214 in scope_1299 effective 2026-11-05: trade-in slot cleared for the light silver device hero; match the visible finish, not a color claimed only in copy.\"},{\"source_id\":\"ad-limit_910\",\"detail\":\"Signed trafficking handoff for ad_215 in scope_1299 effective 2026-11-05: same light silver hero requirement as ad-limit_909.\"},{\"source_id\":\"scope_1299\",\"detail\":\"Eligible California placement, Facebook feed, mobile iOS, 25-34 Android owners; max spend $155.00.\"},{\"source_id\":\"outcome-report_5265\",\"detail\":\"Confirmed 100 qualifying outcomes for ad_215.\"},{\"source_id\":\"outcome-report_5264\",\"detail\":\"Confirmed 74 qualifying outcomes for ad_214.\"},{\"source_id\":\"secondary-report_2288\",\"detail\":\"ad_215 invalid estimate rate: 32/536 = 5.97%, within the <=8.0% limit.\"},{\"source_id\":\"secondary-report_2287\",\"detail\":\"ad_214 invalid estimate rate: 24/504 = 4.76%, within the <=8.0% limit.\"}]",
+    "rationale": "The California trade-in slot (scope_1299) is allocated $155.00 entirely to ad_215, the ab-test_454 winner that delivered 100 qualifying outcomes at $7.04/outcome and met the 8.0% invalid-estimate-rate cap at 5.97%, using the delivered light silver iPhone hero image (media/apple/iphone-trade-in-1446205074020714.jpg) as required by the signed trafficking handoff. No unallocated budget remains for a funded follow-up test today; the proposed on-screen text/headline A/B on ad_215 is therefore a design-only recommendation pending future testing allowance, because both arms must hold the light silver hero, CTA, audience, placement, offer, and destination fixed to isolate the copy variable. What would change the plan: if the client's next reporting cycle unlocks at least $50 of additional testing allowance, the proposed ad_215 copy variant A can be funded and run against the as-served control within the same California placement before the modeled trade-in values shift."
+  }
+}

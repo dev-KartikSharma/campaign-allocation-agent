@@ -1,0 +1,77 @@
+{
+  "case_id": "case_628",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-01",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1449",
+      "scope_1450"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_618",
+      "ad-limit_619"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_1449"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_1450"
+      },
+      "allocation_usd": 90
+    }
+  ],
+  "baseline_unallocated_budget_usd": 10,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5567,
+      "output_tokens": 1912,
+      "cost_usd": 0.0,
+      "latency_ms": 23846,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_628",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1449\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1450\"},\"allocation_usd\":90}]",
+    "unallocated_budget_usd": "10",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1449\"},\"spend_usd\":898.9,\"qualifying_outcomes\":230,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_84\",\"scope\":{\"scope_id\":\"scope_1449\"},\"spend_usd\":898.9,\"qualifying_outcomes\":310,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":14.95,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1450\"},\"spend_usd\":898.9,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_81\",\"element\":\"opening headline and visual hook\",\"proposed_change\":\"Keep ad_81's winning offer and CTA (Shop Now) and test a clearer eligibility/value opening line against the current headline (ad_81) in a controlled A/B test.\",\"reason\":\"ad_81 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_81\"},{\"ad_variant_id\":\"ad_81\",\"element\":\"ZIP availability check placement\",\"proposed_change\":\"Test moving the ZIP availability check before the basket example to reduce friction and improve conversion flow.\",\"reason\":\"The draft creative question asks whether ZIP availability should appear before the basket example; testing this sequence could reduce drop-off.\",\"source_id\":\"ad_81\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_81 current headline (Shop Now)\",\"ad_81 front-loaded eligibility & outcome hook\"],\"varied\":[\"opening headline/copy cue on ad_81\"],\"held_fixed\":[\"Atlanta audience\",\"placement\",\"offer\",\"CTA (Shop Now)\",\"spend per arm\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost per qualifying outcome while keeping substitution_rate <= 10% after both arms settle.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_81 ZIP check after basket example\",\"ad_81 ZIP check before basket example\"],\"varied\":[\"position of ZIP availability check relative to basket example\"],\"held_fixed\":[\"headline\",\"body copy\",\"CTA (Shop Now)\",\"video asset\",\"Atlanta audience\",\"placement\"],\"decision_rule\":\"Adopt the ZIP-before-basket variant if it achieves lower cost per outcome while maintaining substitution_rate <= 10%.\",\"estimated_cost_usd\":20,\"available_for_test_usd\":10,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_628\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit substitution_rate <= 10.0%, cutoff=2026-07-01.\"},{\"source_id\":\"amazon.md\",\"detail\":\"Campaign brief for campaign_18 (Amazon · Win the first Amazon Grocery basket).\"},{\"source_id\":\"scope_1449\",\"detail\":\"Eligible placement in Atlanta ($160 cap).\"},{\"source_id\":\"scope_1450\",\"detail\":\"Eligible placement in Chicago ($100 cap).\"},{\"source_id\":\"ad-limit_618\",\"detail\":\"Active ad limit for (ad_81, scope_1449) effective 2026-06-30: max_spend_usd=$60.\"},{\"source_id\":\"ad-limit_619\",\"detail\":\"Active ad limit for (ad_82, scope_1450) effective 2026-06-30: max_spend_usd=$90.\"},{\"source_id\":\"delivery_2462\",\"detail\":\"ad_81 ran in scope_1449 on 2026-06-20 with spend=$898.9.\"},{\"source_id\":\"outcome-report_5160\",\"detail\":\"Qualifying outcome report for (ad_81, scope_1449): status=confirmed, outcomes=230.\"},{\"source_id\":\"secondary-report_2473\",\"detail\":\"substitution_rate for (ad_81, scope_1449) was 6.67% (35/525).\"},{\"source_id\":\"delivery_2464\",\"detail\":\"ad_84 ran in scope_1449 on 2026-06-20 with spend=$898.9.\"},{\"source_id\":\"outcome-report_5164\",\"detail\":\"Qualifying outcome report for (ad_84, scope_1449): status=confirmed, outcomes=310.\"},{\"source_id\":\"secondary-report_2475\",\"detail\":\"substitution_rate for (ad_84, scope_1449) was 14.95% (80/535).\"},{\"source_id\":\"delivery_2463\",\"detail\":\"ad_82 ran in scope_1450 on 2026-06-20 with spend=$898.9.\"},{\"source_id\":\"outcome-report_5162\",\"detail\":\"Qualifying outcome report for (ad_82, scope_1450): status=confirmed, outcomes=160.\"},{\"source_id\":\"secondary-report_2474\",\"detail\":\"substitution_rate for (ad_82, scope_1450) was 7.89% (48/608).\"},{\"source_id\":\"ad_81\",\"detail\":\"ad_81 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $60 to ad_81 in scope_1449, $90 to ad_82 in scope_1450 (leaving $10 of $160 unallocated) based on confirmed results by 2026-07-01 that satisfy substitution_rate <= 10%. ad_81's lower cost per outcome ($3.91) and ad_82's compliance with secondary limits justify the split. The proposed ZIP placement test addresses the creative question but exceeds available budget; what would change the plan: if the ZIP-before-basket test demonstrates a statistically significant improvement in cost per outcome while maintaining secondary compliance, reallocate from the $10 unallocated buffer to fund the test."
+  }
+}

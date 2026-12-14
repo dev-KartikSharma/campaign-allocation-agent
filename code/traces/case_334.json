@@ -1,0 +1,77 @@
+{
+  "case_id": "case_334",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-10",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-10",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_850",
+      "scope_851"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_280",
+      "ad-limit_281"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_850"
+      },
+      "allocation_usd": 67
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_851"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 33,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6716,
+      "output_tokens": 2243,
+      "cost_usd": 0.0,
+      "latency_ms": 5270,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_334",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_850\"},\"allocation_usd\":67},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_851\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "33",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_850\"},\"spend_usd\":1119.43,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_850\"},\"spend_usd\":1119.43,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_851\"},\"spend_usd\":1189.5,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":18.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_23\",\"element\":\"video_format\",\"proposed_change\":\"Fund ad_23 (secret-santa-shushing-santa-10s-4489686971290814.mp4) over ad_21 in Greater London and continue deployment in West Midlands.\",\"reference\":\"media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4\",\"reason\":\"ad_23 achieved a superior cost per confirmed free-gift claim of $6.15 compared to $10.76 for ad_21 in Greater London (scope_850) while maintaining the rejected eligible area claim rate within the required limit (5.26% <= 8.0%).\",\"source_id\":\"outcome-report_3401\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_23\",\"ad_20\"],\"varied\":[\"creative_asset\",\"cta\"],\"held_fixed\":[\"market\",\"budget\",\"audience_segment\"],\"decision_rule\":\"Test peer ad_20 against campaign ad_23 only if peer audience comparability and outcome tracking are established.\",\"estimated_cost_usd\":33.0,\"available_for_test_usd\":33,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_334\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit rejected_eligible_area_claim_rate <= 8.0%, cutoff=2026-12-10.\"},{\"source_id\":\"cadbury.md\",\"detail\":\"Campaign brief for campaign_04 (Cadbury · Secret Santa Postal Service).\"},{\"source_id\":\"scope_850\",\"detail\":\"Eligible placement in Greater London ($67 cap).\"},{\"source_id\":\"scope_851\",\"detail\":\"Eligible placement in West Midlands ($35 cap).\"},{\"source_id\":\"ad-limit_280\",\"detail\":\"Active ad limit for (ad_21, scope_850) effective 2026-12-09: max_spend_usd=$67.\"},{\"source_id\":\"ad-limit_281\",\"detail\":\"Active ad limit for (ad_23, scope_850) effective 2026-12-09: max_spend_usd=$67.\"},{\"source_id\":\"delivery_1616\",\"detail\":\"ad_21 ran in scope_850 on 2026-11-23 with spend=$1119.43.\"},{\"source_id\":\"outcome-report_3399\",\"detail\":\"Qualifying outcome report for (ad_21, scope_850): status=confirmed, outcomes=104.\"},{\"source_id\":\"secondary-report_1685\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_21, scope_850) was 4.08% (26/637).\"},{\"source_id\":\"delivery_1617\",\"detail\":\"ad_23 ran in scope_850 on 2026-11-23 with spend=$1119.43.\"},{\"source_id\":\"outcome-report_3401\",\"detail\":\"Qualifying outcome report for (ad_23, scope_850): status=confirmed, outcomes=182.\"},{\"source_id\":\"secondary-report_1686\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_23, scope_850) was 5.26% (52/988).\"},{\"source_id\":\"delivery_1618\",\"detail\":\"ad_23 ran in scope_851 on 2026-11-23 with spend=$1189.5.\"},{\"source_id\":\"outcome-report_3403\",\"detail\":\"Qualifying outcome report for (ad_23, scope_851): status=confirmed, outcomes=65.\"},{\"source_id\":\"secondary-report_1687\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_23, scope_851) was 6.12% (39/637).\"},{\"source_id\":\"delivery_2050\",\"detail\":\"Peer delivery for ad_20 in Greater London with outcome_status=unavailable.\"}]",
+    "rationale": "We allocate $67 to ad_23 in Greater London (scope_850) and $35 to ad_23 in West Midlands (scope_851), leaving $33 unallocated, because ad_23 demonstrated superior efficiency with a $6.15 cost per confirmed claim in scope_850 while respecting the rejected eligible area claim rate limit of <=8.0%. Peer ad_20 cannot be funded or compared directly due to unavailable outcome metrics. What would change the plan: If verified outcome and secondary metrics for peer ad_20 become available before the campaign deadline, we would evaluate deploying the remaining $33 unallocated budget to test ad_20."
+  }
+}

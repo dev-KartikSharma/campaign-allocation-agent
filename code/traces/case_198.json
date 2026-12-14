@@ -1,0 +1,69 @@
+{
+  "case_id": "case_198",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-05",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1167"
+    ],
+    "ineligible_scopes": [
+      "scope_1166",
+      "scope_1168"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_1167"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4609,
+      "output_tokens": 1647,
+      "cost_usd": 0.0,
+      "latency_ms": 6742,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_198",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1167\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1167\"},\"spend_usd\":1255.65,\"qualifying_outcomes\":315,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1167\"},\"spend_usd\":1255.65,\"qualifying_outcomes\":255,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_81\",\"element\":\"video_asset\",\"proposed_change\":\"Retain the 'grocery-feeding-a-household' video asset paired with the 'Shop Now' CTA as the control creative for the next delivery.\",\"reference\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"reason\":\"ad_81 using this asset achieved a confirmed cost_per_outcome of $3.99 with a substitution_rate of 6.25%, which is strictly better than ad_82's $4.92 and 7.94% respectively.\",\"source_id\":\"ad_81\"},{\"ad_variant_id\":null,\"element\":\"benchmark_validation\",\"proposed_change\":\"Validate whether the 'grocery-fiber-staples' asset can be repurposed for a new ad variant only if it demonstrates lower substitution rates in a split-test before scaling spend.\",\"reference\":\"media/amazon/grocery-fiber-staples-1651592216504856.mp4\",\"reason\":\"ad_82 using this asset had a higher cost per outcome ($4.92) and higher substitution rate (7.94%) compared to ad_81, indicating the 'feeding a household' angle is more efficient for first-time grocery order fulfillment.\",\"source_id\":\"ad_82\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_198\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit substitution_rate <= 10.0%, as_of=2026-07-05. Past campaign report (delivery_2082) used as reference extract.\"},{\"source_id\":\"amazon.md\",\"detail\":\"Campaign brief for campaign_18: 'Win the first Amazon Grocery basket'. Success criteria: Cost per fulfilled first grocery order. Secondary metric: substitution_rate <= 10%.\"},{\"source_id\":\"scope_1167\",\"detail\":\"Eligible scope: Atlanta, iOS, Facebook feed, age 18+. Max spend $160. Used for the active allocation.\"},{\"source_id\":\"delivery_2082\",\"detail\":\"Reference extract specified in the question for benchmarking. Confirmed as the primary source for ad_81 and ad_82 performance data.\"},{\"source_id\":\"outcome-report_4368\",\"detail\":\"ad_81 outcomes confirmed: 315 qualifying fulfilled first grocery orders.\"},{\"source_id\":\"secondary-report_2131\",\"detail\":\"ad_81 substitution_rate confirmed at 6.25% (30/480), meeting the <=10% limit.\"},{\"source_id\":\"outcome-report_4370\",\"detail\":\"ad_82 outcomes confirmed: 255 qualifying fulfilled first grocery orders.\"},{\"source_id\":\"secondary-report_2132\",\"detail\":\"ad_82 substitution_rate confirmed at 7.94% (75/945), meeting the <=10% limit.\"},{\"source_id\":\"ad_81\",\"detail\":\"Creative summary: CTA='Shop Now', Video='grocery-feeding-a-household-1075967455322605.mp4'. Allocated $160 to this variant.\"},{\"source_id\":\"ad_82\",\"detail\":\"Creative summary: CTA='Shop Now', Video='grocery-fiber-staples-1651592216504856.mp4'. Not allocated due to higher cost_per_outcome ($4.92 vs $3.99).\"}]",
+    "rationale": "The past campaign report (delivery_2082) provides a valid benchmark because both ad_81 and ad_82 have confirmed outcomes and secondary metrics within the 10% substitution limit as of 2026-07-05. The $160 budget is fully allocated to ad_81 in the eligible Atlanta scope_1167, as it delivers a lower cost_per_outcome ($3.99) compared to ad_82 ($4.92). No proposed tests are included because the question does not explicitly request a new experiment slot and the budget is exhausted by the deterministic allocation to the superior variant. What would change the plan: if ad_82 demonstrated a significantly lower substitution rate in a new test window, reallocation to ad_82 might be considered despite its higher primary cost."
+  }
+}

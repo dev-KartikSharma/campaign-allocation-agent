@@ -1,0 +1,82 @@
+{
+  "case_id": "case_179",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_409"
+    ],
+    "ineligible_scopes": [
+      "scope_410"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_409"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5673,
+      "output_tokens": 1558,
+      "cost_usd": 0.0,
+      "latency_ms": 84196,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='ad_09_vs_ad_11'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5736,
+      "output_tokens": 1293,
+      "cost_usd": 0.0,
+      "latency_ms": 3479,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_179",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_409\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_409\"},\"spend_usd\":870.39,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":198,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_409\"},\"spend_usd\":870.39,\"qualifying_outcomes\":153,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":153,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"Visual focus and on-screen claim\",\"proposed_change\":\"Retain the Apple Watch Series 12 image with on-screen text 'The most accurate heart rate sensing in a wearable.' and CTA 'Shop Now'.\",\"reference\":\"media/target/apple-watch-series-12-1413050974101019.jpg, on-screen text: 'The most accurate heart rate sensing in a wearable.'\",\"reason\":\"ad_09 is the top performer in scope_409 with 198 confirmed outcomes, meeting the secondary limit exactly.\",\"source_id\":\"ad_09\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_179\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff=2026-12-20.\"},{\"source_id\":\"campaign_briefs/target.md\",\"detail\":\"Campaign brief for campaign_02 (Target · Sell more Apple gifts).\"},{\"source_id\":\"scope_409\",\"detail\":\"Eligible placement in Twin Cities for scope_409.\"},{\"source_id\":\"delivery_937\",\"detail\":\"ad_09 ran in scope_409 on 2026-12-09 with spend=$870.39.\"},{\"source_id\":\"outcome-report_1913\",\"detail\":\"Qualifying outcome report for (ad_09, scope_409): status=confirmed, outcomes=198.\"},{\"source_id\":\"secondary-report_1006\",\"detail\":\"late_gift_fulfillment_rate for (ad_09, scope_409) was 6.0% (36/600).\"},{\"source_id\":\"delivery_938\",\"detail\":\"ad_11 ran in scope_409 on 2026-12-09 with spend=$870.39.\"},{\"source_id\":\"outcome-report_1915\",\"detail\":\"Qualifying outcome report for (ad_11, scope_409): status=confirmed, outcomes=153.\"},{\"source_id\":\"secondary-report_1007\",\"detail\":\"late_gift_fulfillment_rate for (ad_11, scope_409) was 4.0% (30/750).\"}]",
+    "rationale": "The $125 allocation is directed to ad_09 in scope_409 because it is the top performer for confirmed outcomes (198 vs. ad_11's 153) while meeting the secondary constraint of a late gift fulfillment rate of 6.0% (limit <= 6.0%). Peer deliveries are excluded as they lack confirmed metrics. What would change the plan: if ad_11's fulfillment rate was an error and ad_09's actual rate exceeded 6.0%, the plan would shift to ad_11, but currently ad_09 is the valid choice."
+  }
+}

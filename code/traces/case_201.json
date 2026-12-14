@@ -1,0 +1,90 @@
+{
+  "case_id": "case_201",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-03-25",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_760",
+      "scope_761"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_208",
+      "ad-limit_209"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_760"
+      },
+      "allocation_usd": 80
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_761"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 45,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6566,
+      "output_tokens": 1323,
+      "cost_usd": 0.0,
+      "latency_ms": 3661,
+      "guard_passed": false,
+      "guard_errors": [
+        "evidence_refs must cite case_201 or the campaign brief (campaign_09)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6266,
+      "output_tokens": 1464,
+      "cost_usd": 0.0,
+      "latency_ms": 84216,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_201",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_760\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_761\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "45",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_760\"},\"spend_usd\":1242.56,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_760\"},\"spend_usd\":1242.56,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_761\"},\"spend_usd\":1320.16,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":16.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_41\",\"element\":\"Video CTA/End Card\",\"proposed_change\":\"Replace the generic 'Learn More' CTA with a more decisive action prompt like 'Switch to Z Fold8' or 'Start Your Switch'.\",\"reference\":\"Current CTA: 'Learn More'\",\"reason\":\"A more direct CTA aligns with the primary goal of driving a Fold8 switch order. The video asset 'fold8-keep-group-chats-1127073049896464.mp4' is already performing, so a stronger CTA could lift conversion rates further in scope_760.\",\"source_id\":\"ad_41\"},{\"ad_variant_id\":\"ad_42\",\"element\":\"Video Hook/Intro\",\"proposed_change\":\"Front-load the 'Quick Share' value proposition to better engage 'Fold8 shoppers who opened the Smart Switch guide' in the Texas market.\",\"reference\":\"Video asset: 'fold8-quick-share-2640137879781161.mp4'\",\"reason\":\"Texas (scope_761) shows a higher cost per outcome ($16.50) than California. Emphasizing the specific 'quick share' utility earlier may improve relevance and reduce cost for this audience.\",\"source_id\":\"ad_42\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_201\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit eligible_fold8_return_rate <= 10.0%, cutoff=2026-03-25.\"},{\"source_id\":\"campaign_09\",\"detail\":\"Campaign brief for Samsung Z Fold8: increase switcher orders in CA and TX, success = cost per retained Fold8 switcher order.\"},{\"source_id\":\"ad_41\",\"detail\":\"Ad 41 uses 'fold8-keep-group-chats-1127073049896464.mp4' with CTA 'Learn More'.\"},{\"source_id\":\"ad_42\",\"detail\":\"Ad 42 uses 'fold8-quick-share-2640137879781161.mp4' with CTA 'Learn More'.\"},{\"source_id\":\"scope_760\",\"detail\":\"Eligible placement in California ($80 cap), audience 'Fold8 shoppers who opened the Smart Switch guide'.\"},{\"source_id\":\"scope_761\",\"detail\":\"Eligible placement in Texas ($35 cap), audience 'Fold8 shoppers who opened the Smart Switch guide'.\"}]",
+    "rationale": "We fund ad_41 in scope_760 (California) and ad_42 in scope_761 (Texas) because ad_41 shows the lowest cost per outcome ($5.55) and ad_42 is the only funded option for the Texas market ($16.50). Both variants meet the secondary limit of <=10% return rate (7.06% and 7.25%). The $45 unallocated budget is retained as the deterministic baseline does not allow reallocation to other variants without explicit test slots. What would change the plan: If ad_42's cost per outcome in Texas exceeds the $16.50 benchmark in future data, we would pause it and redirect funds if a new eligible variant with lower CPO became available."
+  }
+}

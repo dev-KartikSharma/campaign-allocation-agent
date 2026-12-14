@@ -1,0 +1,96 @@
+{
+  "case_id": "case_614",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-11",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1373"
+    ],
+    "ineligible_scopes": [
+      "scope_1374"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_680",
+      "ad-limit_683"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_1373"
+      },
+      "allocation_usd": 116
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_1373"
+      },
+      "allocation_usd": 19
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6801,
+      "output_tokens": 1807,
+      "cost_usd": 0.0,
+      "latency_ms": 25586,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='comparison_21_vs_23'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6881,
+      "output_tokens": 1551,
+      "cost_usd": 0.0,
+      "latency_ms": 17286,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='comparison_21_vs_23'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_614",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1373\"},\"allocation_usd\":116},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1373\"},\"allocation_usd\":19}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1373\"},\"spend_usd\":770.24,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1373\"},\"spend_usd\":770.24,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"video opening\",\"reference\":\"00:01.5–00:03.3\",\"proposed_change\":\"Test a cut of ad_21 that opens with the 00:01.5–00:03.3 segment while holding copy, CTA, offer, and audience fixed.\",\"reason\":\"Segment video-segment_464 (00:01.5–00:03.3) retained 91.68% of viewers (14948/16305 playbacks).\",\"source_id\":\"video-segment_464\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_614\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit rejected_eligible_area_claim_rate <= 8.0%, cutoff=2026-12-11.\"},{\"source_id\":\"cadbury.md\",\"detail\":\"Campaign brief for campaign_04 (Cadbury · Secret Santa Postal Service).\"},{\"source_id\":\"scope_1373\",\"detail\":\"Eligible placement in Greater London ($135 cap).\"},{\"source_id\":\"ad-limit_680\",\"detail\":\"Active ad limit for (ad_21, scope_1373) effective 2026-12-10: max_spend_usd=$116.\"},{\"source_id\":\"ad-limit_683\",\"detail\":\"Active ad limit for (ad_23, scope_1373) effective 2026-12-10: max_spend_usd=$135.\"},{\"source_id\":\"delivery_2363\",\"detail\":\"ad_21 ran in scope_1373 on 2026-11-23 with spend=$770.24.\"},{\"source_id\":\"outcome-report_4962\",\"detail\":\"Qualifying outcome report for (ad_21, scope_1373): status=confirmed, outcomes=144.\"},{\"source_id\":\"secondary-report_2374\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_21, scope_1373) was 5.0% (24/480).\"},{\"source_id\":\"delivery_2364\",\"detail\":\"ad_23 ran in scope_1373 on 2026-11-23 with spend=$770.24.\"},{\"source_id\":\"outcome-report_4964\",\"detail\":\"Qualifying outcome report for (ad_23, scope_1373): status=confirmed, outcomes=144.\"},{\"source_id\":\"secondary-report_2375\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_23, scope_1373) was 4.55% (16/352).\"},{\"source_id\":\"video-segment_464\",\"detail\":\"Segment video-segment_464 (00:01.5–00:03.3) retained 91.68% of viewers (14948/16305 playbacks).\"}]",
+    "rationale": "Allocated $116 to ad_21 in scope_1373, $19 to ad_23 in scope_1373 (leaving $0 of $135 unallocated) based on confirmed results by 2026-12-11 that satisfy rejected_eligible_area_claim_rate <= 8%. Both variants achieved identical cost_per_outcome ($5.35) with ad_23 showing lower rejection rate (4.55% vs 5.0%). What would change the plan: if new footage shows significantly different retention patterns in the opening segment, a shorter cut starting at 00:01.5–00:03.3 should be tested to maximize viewer engagement while preserving the Postal Service sign and purple gift message board as required by ad-limit_680 and ad-limit_683."
+  }
+}

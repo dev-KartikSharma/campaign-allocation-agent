@@ -1,0 +1,68 @@
+{
+  "case_id": "case_554",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-02-06",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_617"
+    ],
+    "ineligible_scopes": [
+      "scope_618"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_617"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4689,
+      "output_tokens": 1583,
+      "cost_usd": 0.0,
+      "latency_ms": 5263,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_554",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_617\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_617\"},\"spend_usd\":689.76,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_617\"},\"spend_usd\":689.76,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_114\",\"element\":\"cta\",\"proposed_change\":\"Replace default CTA with 'Publish my project' to better align with the success event of verified first published working project\",\"reason\":\"ad_114 has the lowest cost_per_outcome ($4.79) and highest qualifying outcomes (144). The client question highlights a disagreement between starter projects created and final verified results. A direct 'Publish my project' CTA reduces friction between creation and the prescribed verification workflow, potentially reducing post_publish_verification_failure_rate and increasing the ratio of created to verified projects.\",\"source_id\":\"outcome-report_2632\"},{\"ad_variant_id\":\"ad_114\",\"element\":\"body_copy\",\"proposed_change\":\"Add copy element: 'Verify your URL to complete your first published project'\",\"reference\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"reason\":\"Since creative_summaries lack explicit body copy, this recommendation is a brief for a new element. The client question specifically asks to 'count one first published project per builder after its URL and prescribed workflow are verified'. Including verification instructions in the ad copy ensures users understand the final step required for the success event, addressing the discrepancy between project creation and final verification.\",\"source_id\":\"case_554\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_114_current: 'Tools that fit' video asset with default CTA\",\"ad_114_variant_1: 'Tools that fit' video asset with CTA 'Publish my project' and body copy 'Verify your URL to complete your first published project'\"],\"varied\":[\"cta_text\",\"body_copy_verification_instruction\"],\"held_fixed\":[\"media_asset: media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"targeting_scope: scope_617\",\"platform: instagram_feed\",\"os: iOS\"],\"decision_rule\":\"Select the arm with the lower cost_per_outcome while maintaining post_publish_verification_failure_rate <= 10.0%. If ad_114_variant_1 reduces the verification failure rate and maintains or lowers cost_per_outcome, adopt it for the next $145 allocation cycle.\",\"estimated_cost_usd\":145,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_554\",\"detail\":\"Objective=cost_per_outcome, budget=$145, secondary limit post_publish_verification_failure_rate <= 10.0%, cutoff=2026-02-06. Client question asks why starter projects created disagree with final result.\"},{\"source_id\":\"outcome-report_2632\",\"detail\":\"ad_114 confirmed qualifying outcomes=144, spend=$689.76, cost_per_outcome=$4.79.\"},{\"source_id\":\"secondary-report_1324\",\"detail\":\"ad_114 post_publish_verification_failure_rate=7.0% (84/1200), which meets the <=10.0% limit.\"},{\"source_id\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"detail\":\"The primary video asset shared by ad_113, ad_114, ad_116, ad_179, ad_180, ad_198, and ad_199.\"}]",
+    "rationale": "Allocated $145 to ad_114 in scope_617, the winner with the lowest cost_per_outcome ($4.79) and compliant secondary metric (7.0% failure rate). The creative recommendation addresses the client's question about the discrepancy between created and verified projects by proposing a CTA and body copy change that explicitly instructs users on the verification step. A proposed comparison isolates these copy changes to validate their impact. What would change the plan: If the new verification-instructing copy significantly increases the post_publish_verification_failure_rate or does not lower cost_per_outcome, revert to the original ad_114 creative."
+  }
+}

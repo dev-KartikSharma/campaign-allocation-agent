@@ -1,0 +1,68 @@
+{
+  "case_id": "case_545",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 9,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-14",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_608"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_119"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_608"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "baseline_unallocated_budget_usd": 65,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3901,
+      "output_tokens": 1342,
+      "cost_usd": 0.0,
+      "latency_ms": 3563,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_545",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_608\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_608\"},\"spend_usd\":118.68,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_608\"},\"spend_usd\":118.68,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.95,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_98\",\"element\":\"cta\",\"proposed_change\":\"Retain 'Install Now' as the primary action; consider A/B testing a more transaction-oriented CTA (e.g., 'Shop Exclusive Drop') if the goal shifts to reducing install-to-order friction.\",\"reason\":\"ad_98 achieved 11 confirmed outcomes with a cost of $10.79, proving the current CTA and visual are effective for this specific audience.\",\"source_id\":\"outcome-report_2600\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_545\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff=2026-10-14.\"},{\"source_id\":\"puma.md\",\"detail\":\"Campaign brief for campaign_21 (PUMA · Turn early-access interest into a first PUMA app order).\"},{\"source_id\":\"scope_608\",\"detail\":\"Eligible placement in Colorado ($130 cap).\"},{\"source_id\":\"ad-limit_119\",\"detail\":\"Active ad limit for (ad_98, scope_608) effective 2026-10-13: max_spend_usd=$65.\"},{\"source_id\":\"delivery_1240\",\"detail\":\"ad_97 ran in scope_608 on 2026-10-03 with spend=$118.68.\"},{\"source_id\":\"outcome-report_2601\",\"detail\":\"Qualifying outcome report for (ad_97, scope_608): status=pending, outcomes=None.\"},{\"source_id\":\"secondary-report_1309\",\"detail\":\"seven_day_uninstall_rate for (ad_97, scope_608) was 7.25% (5/69).\"},{\"source_id\":\"delivery_1241\",\"detail\":\"ad_98 ran in scope_608 on 2026-10-03 with spend=$118.68.\"},{\"source_id\":\"outcome-report_2600\",\"detail\":\"Qualifying outcome report for (ad_98, scope_608): status=confirmed, outcomes=11.\"},{\"source_id\":\"secondary-report_1310\",\"detail\":\"seven_day_uninstall_rate for (ad_98, scope_608) was 7.95% (7/88).\"}]",
+    "rationale": "Allocated $65 to ad_98 in scope_608 (leaving $65 of $130 unallocated) based on confirmed results by 2026-10-14 that satisfy seven_day_uninstall_rate <= 10%. The minimum threshold of 9 confirmed outcomes was met by ad_98 (11 outcomes), while ad_97 remains pending and unproven. What would change the plan: if pending reports for ad_97 (scope_608) settle with seven_day_uninstall_rate <= 10% and meet the 9-outcome threshold with better cost efficiency than ad_98, the unallocated $65 can be redirected to ad_97 before the booking deadline."
+  }
+}

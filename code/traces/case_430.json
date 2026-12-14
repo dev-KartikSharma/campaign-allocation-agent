@@ -1,0 +1,92 @@
+{
+  "case_id": "case_430",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_913",
+      "scope_914"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_338",
+      "ad-limit_339"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_913"
+      },
+      "allocation_usd": 72
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_914"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 38,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4774,
+      "output_tokens": 1769,
+      "cost_usd": 0.0,
+      "latency_ms": 22095,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='cpn_ad67_vs_ad68_london'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4918,
+      "output_tokens": 1598,
+      "cost_usd": 0.0,
+      "latency_ms": 4434,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_430",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_913\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_914\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "38",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_913\"},\"spend_usd\":1076.18,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":4.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_913\"},\"spend_usd\":1076.18,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_914\"},\"spend_usd\":1143.38,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_67\",\"element\":\"media\",\"proposed_change\":\"Fund ad_67 using media asset festive-plans-1-1141689365129194.mp4 in scope_913\",\"reference\":\"ad_67\",\"reason\":\"Ad_67 achieves the lowest confirmed cost per outcome ($4.80) with a stock cancellation rate (4.65%) well within the limit.\",\"source_id\":\"ad_67\"},{\"ad_variant_id\":\"ad_68\",\"element\":\"media\",\"proposed_change\":\"Fund ad_68 using media asset festive-plans-2-4732549503647523.mp4 in scope_914\",\"reference\":\"ad_68\",\"reason\":\"Ad_68 is the only variant with confirmed performance data in the West Midlands (scope_914).\",\"source_id\":\"ad_68\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_67\",\"ad_68\"],\"varied\":[\"media asset (festive-plans-1 vs festive-plans-2)\"],\"held_fixed\":[\"CTA 'Learn more'\",\"Target scope_913 (Greater London, iOS, 25-34)\"],\"decision_rule\":\"Allocate to the ad variant with the lowest cost per outcome (primary metric) while keeping stock_related_cancellation_rate <= 8.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_430\",\"detail\":\"Objective=cost_per_outcome, budget=$145, secondary limit stock_related_cancellation_rate <= 8.0%, cutoff=2026-12-17.\"},{\"source_id\":\"scope_913\",\"detail\":\"Eligible placement in Greater London ($72 cap).\"},{\"source_id\":\"scope_914\",\"detail\":\"Eligible placement in West Midlands ($35 cap).\"},{\"source_id\":\"outcome-report_3600\",\"detail\":\"Qualifying outcome report for (ad_67, scope_913): status=confirmed, outcomes=224.\"},{\"source_id\":\"secondary-report_1782\",\"detail\":\"stock_related_cancellation_rate for (ad_67, scope_913) was 4.65%.\"},{\"source_id\":\"outcome-report_3604\",\"detail\":\"Qualifying outcome report for (ad_68, scope_914): status=confirmed, outcomes=98.\"}]",
+    "rationale": "The plan allocates $72 to ad_67 in scope_913 and $35 to ad_68 in scope_914 to maximize outcomes within budget and secondary constraints. Ad_67 is favored in London due to its superior cost-per-outcome performance compared to ad_68. The allocation leaves $38 unallocated, which could be used for a further test if the deadline permits. What would change the plan: if the stock cancellation rate for ad_67 were to exceed 8.0% or if a new ad variant outperformed the current metrics, the allocation would be adjusted accordingly."
+  }
+}

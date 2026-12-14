@@ -1,0 +1,81 @@
+{
+  "case_id": "case_390",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 9,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-14",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_529"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_107"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_529"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "baseline_unallocated_budget_usd": 75,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6045,
+      "output_tokens": 1134,
+      "cost_usd": 0.0,
+      "latency_ms": 8427,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='cmp_1'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6091,
+      "output_tokens": 1879,
+      "cost_usd": 0.0,
+      "latency_ms": 5508,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_390",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_529\"},\"allocation_usd\":75}]",
+    "unallocated_budget_usd": "75",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_529\"},\"spend_usd\":82.11,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_529\"},\"spend_usd\":82.11,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"headline\",\"proposed_change\":\"Introduce a benefit-led headline such as 'All-day comfort, zero earblock' for the training context ad_118\",\"reference\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"reason\":\"Current ad_118 relies on the training lifestyle video without a distinct headline; a clear benefit-led hook can improve retention among JBL shoppers opening the clips fit guide.\",\"source_id\":\"ad_118\"},{\"ad_variant_id\":\"ad_118\",\"element\":\"video_visuals\",\"proposed_change\":\"Ensure the video prominently shows the clips in use during training within the first 2 seconds\",\"reference\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"reason\":\"Visual clarity of product use in early frames supports fit-and-retention messaging relevant to the audience.\",\"source_id\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\"},{\"ad_variant_id\":null,\"element\":\"cta\",\"proposed_change\":\"Evaluate a fit-guide CTA 'See the clips fit guide' to complement 'Shop now'\",\"reference\":\"ad_118 CTA\",\"reason\":\"Since the target audience is 'JBL shoppers who opened the clips fit guide', reinforcing the fit guide in CTA may improve engagement and reduce returns.\",\"source_id\":\"scope_529\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_118 - current with 'Shop now' CTA\",\"ad_118 - CTA changed to 'See the clips fit guide'\"],\"varied\":[\"ad_118 CTA text\"],\"held_fixed\":[\"ad_118 video asset media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"ad_118 scope_529 placement on instagram_feed iOS 18-24 en-US California\",\"ad_118 media visual elements\",\"ad_118 body copy\"],\"decision_rule\":\"Prefer the arm with lower cost_per_outcome while maintaining return rate <= 10% and >= 9 confirmed outcomes\",\"estimated_cost_usd\":75.0,\"available_for_test_usd\":75,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_390\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit eligible_soundgear_clips_return_rate <= 10.0%, cutoff=2026-07-14.\"},{\"source_id\":\"jbl.md\",\"detail\":\"Campaign brief for campaign_25 (JBL · Sell Soundgear Clips for everyday plans), success event and eligible delivery area.\"},{\"source_id\":\"scope_529\",\"detail\":\"Eligible placement in California with cap $150, targeting JBL shoppers who opened the clips fit guide.\"},{\"source_id\":\"ad-limit_107\",\"detail\":\"Active ad limit for (ad_118, scope_529) effective 2026-07-13: max_spend_usd=$75.\"},{\"source_id\":\"delivery_1120\",\"detail\":\"ad_118 ran in scope_529 with spend=$82.11; confirmed outcomes=11.\"},{\"source_id\":\"outcome-report_2332\",\"detail\":\"Qualifying outcome report for (ad_118, scope_529): confirmed, 11 outcomes.\"},{\"source_id\":\"secondary-report_1189\",\"detail\":\"eligible_soundgear_clips_return_rate for (ad_118, scope_529) was 8.0% (4/50), meets <=10% limit.\"},{\"source_id\":\"delivery_1119\",\"detail\":\"ad_117 ran in scope_529 with spend=$82.11; outcomes pending.\"},{\"source_id\":\"outcome-report_2333\",\"detail\":\"Qualifying outcome report for (ad_117, scope_529): pending, outcomes=None.\"},{\"source_id\":\"secondary-report_1188\",\"detail\":\"eligible_soundgear_clips_return_rate for (ad_117, scope_529) was 7.14% (3/42).\"}]",
+    "rationale": "The plan allocates $75 to ad_118 in scope_529 because it is the only variant meeting the 9+ confirmed outcomes and secondary limit within the budget and ad limit. Peer data is unavailable, and ad_117 is pending, so the unallocated $75 can be used to test a CTA improvement on ad_118 before the deadline. What would change the plan: if ad_117's pending outcomes are confirmed at cost_per_outcome < $7.46 and meet the secondary limit, budget could shift to ad_117."
+  }
+}

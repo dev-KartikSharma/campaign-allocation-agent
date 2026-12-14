@@ -1,0 +1,68 @@
+{
+  "case_id": "case_298",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 11,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-13",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_477"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_101"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_477"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "baseline_unallocated_budget_usd": 75,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7310,
+      "output_tokens": 1461,
+      "cost_usd": 0.0,
+      "latency_ms": 8235,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_298",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_477\"},\"allocation_usd\":75}]",
+    "unallocated_budget_usd": "75",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_477\"},\"spend_usd\":115.66,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_477\"},\"spend_usd\":115.66,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_34\",\"element\":\"visual_elements\",\"proposed_change\":\"Maintain the 480x600 image asset 'stack-leatherette-fit-and-finish-2566306807184176-03.jpg' as the primary visual to preserve the proven $8.90 cost per outcome while maximizing spend against the $75 limit.\",\"reference\":\"media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\",\"reason\":\"ad_34 is the only variant with confirmed qualifying outcomes (13 >= 11) and a confirmed cost_per_outcome of $8.90, satisfying the primary objective and secondary return rate constraint.\",\"source_id\":\"outcome-report_2151\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_34 (stack-leatherette-fit-and-finish-2566306807184176-03.jpg)\",\"ad_35 (stack-leatherette-camera-control-1737526587462512.mp4 with CTA 'Shop now')\"],\"varied\":[\"media_format\",\"cta\"],\"held_fixed\":[\"scope_477\",\"audience_segment\",\"product_offering\"],\"decision_rule\":\"Fund ad_35 with the $75 unallocated budget if ad_34's return rate trends toward the 10% limit or if ad_35 achieves <= 11 confirmed outcomes at a cost_per_outcome <= $12.00 in the next reporting cycle.\",\"estimated_cost_usd\":75.0,\"available_for_test_usd\":75,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_298\",\"detail\":\"As of 2026-05-13, campaign_07 has a total budget of $150.00, with a strict minimum threshold of 11 confirmed outcomes before funding an unproven option.\"},{\"source_id\":\"outcome-report_2151\",\"detail\":\"ad_34 in scope_477 has confirmed outcomes=13, meeting the minimum threshold of 11 for confirmed retention.\"},{\"source_id\":\"secondary-report_1110\",\"detail\":\"ad_34 has a confirmed eligible_case_return_rate of 8.0%, which is below the 10.0% limit.\"},{\"source_id\":\"ad-limit_101\",\"detail\":\"ad_34 is capped at $75.00 max spend in scope_477, forcing $75.00 of the $150.00 budget to remain unallocated.\"},{\"source_id\":\"outcome-report_2152\",\"detail\":\"ad_33 has status=pending for qualifying outcomes, preventing it from meeting the 11-outcome threshold required for new funding.\"}]",
+    "rationale": "The $75 allocation to ad_34 is committed based on 13 confirmed outcomes, which satisfies the client's minimum threshold of 11 and achieves a cost per outcome of $8.90. The remaining $75 is kept unallocated because ad_33 is pending outcome confirmation and cannot be funded yet. This approach ensures the primary objective of cost per outcome is met while strictly adhering to the secondary limit of eligible_case_return_rate <= 10.0%. What would change the plan: If ad_33's pending outcomes resolve to a confirmed count of 11 or more with a cost_per_outcome lower than $8.90, the unallocated $75 should be reallocated to ad_33 to maximize overall campaign efficiency."
+  }
+}

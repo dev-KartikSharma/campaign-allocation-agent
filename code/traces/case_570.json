@@ -1,0 +1,71 @@
+{
+  "case_id": "case_570",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-04",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1335"
+    ],
+    "ineligible_scopes": [
+      "scope_1336"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_632",
+      "ad-limit_635"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_1335"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7358,
+      "output_tokens": 1606,
+      "cost_usd": 0.0,
+      "latency_ms": 27546,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_570",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1335\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1335\"},\"spend_usd\":732.08,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1335\"},\"spend_usd\":732.08,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_12\",\"element\":\"caption copy\",\"proposed_change\":\"Revise caption to explicitly state: \\\"Order ahead and pick your time: 3-6 mins or schedule 11:10-11:15.\\\" CTA remains \\\"Install Now\\\". Remove all attached image/video assets to comply with caption-only placement.\",\"reference\":\"ad-limit_632 requirement; ad_13 on-screen text \\\"ASAP in 3-6 mins\\\", \\\"11:10-11:15\\\"\",\"reason\":\"ad_12 meets the active caption-only limit (ad-limit_632) and has the lowest confirmed seven_day_uninstall_rate (6.52%), while ad_13 fails the limit because it attaches a video asset.\",\"source_id\":\"ad-limit_632\"},{\"ad_variant_id\":\"ad_12\",\"element\":\"copy wording\",\"proposed_change\":\"Test a single wording variant that changes \\\"Order ahead in the app\\\" to \\\"Grab coffee now, skip the line\\\" to directly address the pickup time promise.\",\"reason\":\"If ad_12 is tested in this placement later, isolating the pickup-time urgency phrase will clarify if the install conversion driver is the time-savings benefit versus the order-ahead feature.\",\"source_id\":\"ad_12\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_12 with caption \\\"Order ahead in the app, pickup in 3-6 mins. Install Now\\\"\",\"ad_12 with caption \\\"Grab coffee now, skip the line. Install Now\\\"\"],\"varied\":[\"pickup-time copy phrase\"],\"held_fixed\":[\"ad_12 caption-only format\",\"Install Now CTA\",\"no attached media\",\"scope_1335 Seattle audience\"],\"decision_rule\":\"Primary: lower cost_per_outcome. Secondary: seven_day_uninstall_rate must remain <= 10.0%.\",\"estimated_cost_usd\":null,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_570\",\"detail\":\"Question asks to confirm ad_12 as compliant version for caption-only placement and suggest one wording change for future testing.\"},{\"source_id\":\"ad-limit_632\",\"detail\":\"Active limit for ad_12: caption-only placement, no attached image/video, max_spend_usd $130.\"},{\"source_id\":\"ad-limit_635\",\"detail\":\"Active limit for ad_13: caption-only placement, no attached image/video, max_spend_usd $130. ad_13 has attached video, so it is non-compliant.\"},{\"source_id\":\"secondary-report_2330\",\"detail\":\"ad_12 seven_day_uninstall_rate confirmed at 6.52%, meeting the <=10.0% limit.\"},{\"source_id\":\"secondary-report_2329\",\"detail\":\"ad_13 seven_day_uninstall_rate confirmed at 7.84%, meeting the <=10.0% limit, but ad_13 is non-compliant with ad-limit_635 due to attached video.\"},{\"source_id\":\"ad_13\",\"detail\":\"On-screen text includes \\\"ASAP in 3-6 mins\\\" and \\\"11:10-11:15\\\" which confirms the pickup-time promise referenced in the question.\"}]",
+    "rationale": "ad_12 is confirmed as the compliant version for Seattle's caption-only pickup placement because it has no attached media, satisfying ad-limit_632, while ad_13 violates ad-limit_635 due to its video asset. ad_12 also has the lower confirmed seven_day_uninstall_rate (6.52% vs 7.84%), making it the stronger candidate for the $130 budget. The proposed wording change to \"Grab coffee now, skip the line\" directly addresses the pickup-time promise found in ad_13's on-screen text. What would change the plan: if ad_12's caption-only format underperforms on cost_per_outcome in a future test with no unallocated budget, a new budget request or reallocation from ad_13 (if its video is removed to comply with ad-limit_635) would be required."
+  }
+}

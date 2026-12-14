@@ -1,0 +1,85 @@
+{
+  "case_id": "case_467",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-03",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-03",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_945",
+      "scope_946"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_361",
+      "ad-limit_363"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_945"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6780,
+      "output_tokens": 2023,
+      "cost_usd": 0.0,
+      "latency_ms": 24009,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='comparison_001'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6857,
+      "output_tokens": 1521,
+      "cost_usd": 0.0,
+      "latency_ms": 19634,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_467",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_945\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_945\"},\"spend_usd\":1320.44,\"qualifying_outcomes\":209,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_946\"},\"spend_usd\":1320.44,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"on_screen_text\",\"proposed_change\":\"Add urgency-focused copy 'Order ahead, skip the line' to complement existing 'Coffee break?' messaging\",\"reason\":\"The current on-screen text 'Coffee break?' is vague; adding specific benefit copy could improve conversion clarity\",\"source_id\":\"ad_13\"},{\"ad_variant_id\":\"ad_13\",\"element\":\"visual_elements\",\"proposed_change\":\"Highlight the 'Download the app and join' CTA with visual emphasis (larger text, contrasting background)\",\"reason\":\"The CTA 'Download the app and join' is currently less prominent than other on-screen text\",\"source_id\":\"ad_13\"},{\"ad_variant_id\":\"ad_14\",\"element\":\"on_screen_text\",\"proposed_change\":\"Test 'Order in the app & pay your way' as primary headline instead of 'Order in the app'\",\"reason\":\"ad_14's 'Order in the app & pay your way' offers broader appeal by highlighting payment flexibility\",\"source_id\":\"ad_14\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_467\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff=2026-06-03.\"},{\"source_id\":\"starbucks.md\",\"detail\":\"Campaign brief for campaign_03 (Starbucks · From ad click to first app order).\"},{\"source_id\":\"scope_945\",\"detail\":\"Eligible placement in Seattle ($130 cap).\"},{\"source_id\":\"scope_946\",\"detail\":\"Eligible placement in Boston ($130 cap).\"},{\"source_id\":\"ad-limit_361\",\"detail\":\"Active ad limit for (ad_13, scope_945) effective 2026-06-02: max_spend_usd=$130.\"},{\"source_id\":\"ad-limit_363\",\"detail\":\"Active ad limit for (ad_12, scope_946) effective 2026-06-02: max_spend_usd=$65.\"},{\"source_id\":\"delivery_1762\",\"detail\":\"ad_13 ran in scope_945 on 2026-05-12 with spend=$1320.44.\"},{\"source_id\":\"outcome-report_3703\",\"detail\":\"Qualifying outcome report for (ad_13, scope_945): status=confirmed, outcomes=209.\"},{\"source_id\":\"secondary-report_1831\",\"detail\":\"seven_day_uninstall_rate for (ad_13, scope_945) was 7.41% (54/729).\"},{\"source_id\":\"delivery_1763\",\"detail\":\"ad_12 ran in scope_946 on 2026-05-12 with spend=$1320.44.\"},{\"source_id\":\"outcome-report_3705\",\"detail\":\"Qualifying outcome report for (ad_12, scope_946): status=confirmed, outcomes=143.\"},{\"source_id\":\"secondary-report_1832\",\"detail\":\"seven_day_uninstall_rate for (ad_12, scope_946) was 6.45% (22/341).\"},{\"source_id\":\"delivery_2218\",\"detail\":\"ad_17 (peer) in scope_1265 (Seattle) with spend=$555.20, outcomes=80, CPO=$6.94.\"},{\"source_id\":\"delivery_2348\",\"detail\":\"ad_17 (peer) in scope_1360 (Seattle) with spend=$486.43, outcomes=70, CPO=$6.95.\"},{\"source_id\":\"delivery_724\",\"detail\":\"ad_17 (peer) in scope_261 (Boston) with spend=$840.19, outcomes=156, CPO=$5.39.\"},{\"source_id\":\"delivery_725\",\"detail\":\"ad_17 (peer) in scope_262 (Providence) with spend=$1058.64, outcomes=168, CPO=$6.30.\"}]",
+    "rationale": "Allocated $130 to ad_13 in scope_945 (Seattle) based on confirmed results by 2026-06-03 showing $6.32 CPO and 7.41% uninstall rate (within 10% limit). The peer ad_17 achieved $5.39-$6.94 CPO across markets, suggesting similar efficiency is achievable. What would change the plan: if additional spend becomes available before cutoff, ad_14's 'Order in the app & pay your way' creative could be tested against ad_13's scheduled pickup messaging."
+  }
+}

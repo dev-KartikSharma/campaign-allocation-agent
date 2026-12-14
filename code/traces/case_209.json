@@ -1,0 +1,81 @@
+{
+  "case_id": "case_209",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-15",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_425"
+    ],
+    "ineligible_scopes": [
+      "scope_426"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_425"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4147,
+      "output_tokens": 1690,
+      "cost_usd": 0.0,
+      "latency_ms": 4833,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='implicit_ad_54_vs_ad_55'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4200,
+      "output_tokens": 1533,
+      "cost_usd": 0.0,
+      "latency_ms": 5200,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_209",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_425\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_425\"},\"spend_usd\":425.46,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":77.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":80.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_425\"},\"spend_usd\":425.46,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":82.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":80.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_55\",\"element\":\"cta\",\"proposed_change\":\"Maintain 'Request a demo'\",\"reason\":\"ad_55 meets the secondary constraint (82.5% >= 80%) despite higher cost per outcome. The explicit demo CTA aligns with the 'attended demo' success event and ensures buyers are pre-qualified for the audit.\",\"source_id\":\"ad_55\"},{\"ad_variant_id\":\"ad_54\",\"element\":\"cta\",\"proposed_change\":\"Replace 'Learn More' with 'Request a demo'\",\"reason\":\"ad_54 fails the secondary constraint (77.5% < 80%). The generic 'Learn More' CTA likely attracts unqualified traffic that books but doesn't attend or lacks a budget owner. Aligning the CTA to 'Request a demo' may improve booking quality.\",\"source_id\":\"ad_54\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_54_current\",\"ad_54_updated_cta\"],\"varied\":[\"ad_54 CTA text: 'Learn More' vs 'Request a demo'\"],\"held_fixed\":[\"ad_54 Media: media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"ad_54 Headline: None\",\"ad_54 Body Copy: None\",\"Scope: scope_425\"],\"decision_rule\":\"Select variant with target_company_share_of_booked_demos >= 80% AND lower cost_per_outcome. If both meet 80%, choose lower cost_per_outcome.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_209\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit target_company_share_of_booked_demos >= 80.0%, cutoff=2026-01-15.\"},{\"source_id\":\"campaign_12\",\"detail\":\"Ramp AI-spend demo campaign targeting Northeast finance/ops leads.\"},{\"source_id\":\"ad_55\",\"detail\":\"Uses CTA 'Request a demo' and media/ramp/ai-spend-visibility-29895819873336825.jpg. Secondary metric 82.5% meets limit.\"},{\"source_id\":\"ad_54\",\"detail\":\"Uses CTA 'Learn More' and media/ramp/ai-cost-ownership-2699190287187759.jpg. Secondary metric 77.5% fails limit.\"},{\"source_id\":\"secondary-report_2508\",\"detail\":\"ad_55 target_company_share_of_booked_demos is 82.5% (99/120).\"},{\"source_id\":\"secondary-report_2506\",\"detail\":\"ad_54 target_company_share_of_booked_demos is 77.5% (93/120).\"}]",
+    "rationale": "Allocated $130 to ad_55 in scope_425 as it is the only variant meeting the secondary constraint (82.5% >= 80%), despite a higher cost per outcome ($3.73 vs $2.84). ad_54 fails the audit threshold, likely due to its generic 'Learn More' CTA attracting unqualified bookers. The recommendation is to maintain ad_55 and test replacing ad_54's CTA with 'Request a demo' to potentially lift its booking quality to the required 80% threshold. What would change the plan: if ad_54's updated CTA 'Request a demo' achieves >=80% audit rate and lower cost per outcome than ad_55 in a future test with available budget, ad_54 would become the preferred allocation target."
+  }
+}

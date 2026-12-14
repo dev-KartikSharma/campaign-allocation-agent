@@ -1,0 +1,76 @@
+{
+  "case_id": "case_91",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": 24.0,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": 48.0,
+    "start_date": "2026-04-07",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_313",
+      "scope_314"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_49"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_313"
+      },
+      "allocation_usd": 83
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope": {
+        "scope_id": "scope_314"
+      },
+      "allocation_usd": 64
+    }
+  ],
+  "baseline_unallocated_budget_usd": 27,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4341,
+      "output_tokens": 2288,
+      "cost_usd": 0.0,
+      "latency_ms": 5995,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_91",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_313\"},\"allocation_usd\":83},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_314\"},\"allocation_usd\":64}]",
+    "unallocated_budget_usd": "27",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_313\"},\"spend_usd\":109.0,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.43,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_313\"},\"spend_usd\":109.0,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":14.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_314\"},\"spend_usd\":109.0,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_58\",\"element\":\"opening headline and visual hook\",\"reference\":\"ad_58 copy/CTA (Schedule a test post)\",\"proposed_change\":\"Keep ad_58's winning offer and CTA (Schedule a test post) and test a clearer eligibility/value opening line against the current headline (ad_58) in a controlled A/B test.\",\"reason\":\"ad_58 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_58\"},{\"ad_variant_id\":null,\"element\":\"A/B test slot for US Eastern workspace prompt\",\"reference\":\"arms: ['ad_58 current headline (Schedule a test post)', 'ad_58 front-loaded eligibility & outcome hook'] (US Eastern, scope_313)\",\"proposed_change\":\"Run a $48 text-only A/B test ($24 per arm) comparing ad_58's current workspace prompt against a revised variant that front-loads the specific eligibility cue ('For your first launch') and confirms dual-channel outcome ('confirmed live on both assigned channels') while holding the CTA 'Schedule a test post' fixed.\",\"reason\":\"ad_58 is the only variant in scope_313 that meets the secondary publication failure limit (9.43% <= 12%); ad_61 in scope_313 fails the limit (14.75%). The test validates if copy clarity can further reduce cost_per_outcome without breaking the secondary constraint.\",\"source_id\":\"secondary-report_858\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_58 current headline (Schedule a test post)\",\"ad_58 front-loaded eligibility & outcome hook\"],\"varied\":[\"opening headline/copy cue on ad_58\"],\"held_fixed\":[\"US Eastern audience\",\"placement\",\"offer\",\"CTA (Schedule a test post)\",\"spend per arm\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost per qualifying outcome while keeping two_channel_publication_failure_rate <= 12% after both arms settle.\",\"estimated_cost_usd\":48,\"available_for_test_usd\":27,\"fits_budget\":false,\"fits_deadline\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_91\",\"detail\":\"Objective=cost_per_outcome, budget=$174, secondary limit two_channel_publication_failure_rate <= 12.0%, cutoff=2026-04-07.\"},{\"source_id\":\"fanout.md\",\"detail\":\"Campaign brief for campaign_13 (Fanout · Publish the first cross-post).\"},{\"source_id\":\"scope_313\",\"detail\":\"Eligible placement in US Eastern ($101 cap).\"},{\"source_id\":\"scope_314\",\"detail\":\"Eligible placement in US Pacific ($64 cap).\"},{\"source_id\":\"ad-limit_49\",\"detail\":\"Active ad limit for (ad_58, scope_313) effective 2026-04-06: max_spend_usd=$83.\"},{\"source_id\":\"delivery_789\",\"detail\":\"ad_58 ran in scope_313 on 2026-03-27 with spend=$109.\"},{\"source_id\":\"outcome-report_1577\",\"detail\":\"Qualifying outcome report for (ad_58, scope_313): status=confirmed, outcomes=26.\"},{\"source_id\":\"secondary-report_858\",\"detail\":\"two_channel_publication_failure_rate for (ad_58, scope_313) was 9.43% (5/53).\"},{\"source_id\":\"delivery_791\",\"detail\":\"ad_61 ran in scope_313 on 2026-03-27 with spend=$109.\"},{\"source_id\":\"outcome-report_1581\",\"detail\":\"Qualifying outcome report for (ad_61, scope_313): status=confirmed, outcomes=33.\"},{\"source_id\":\"secondary-report_860\",\"detail\":\"two_channel_publication_failure_rate for (ad_61, scope_313) was 14.75% (9/61).\"},{\"source_id\":\"delivery_790\",\"detail\":\"ad_61 ran in scope_314 on 2026-03-27 with spend=$109.\"},{\"source_id\":\"outcome-report_1579\",\"detail\":\"Qualifying outcome report for (ad_61, scope_314): status=confirmed, outcomes=20.\"},{\"source_id\":\"secondary-report_859\",\"detail\":\"two_channel_publication_failure_rate for (ad_61, scope_314) was 10.0% (5/50).\"},{\"source_id\":\"ad_58\",\"detail\":\"ad_58 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $83 to ad_58 in scope_313 and $64 to ad_61 in scope_314, leaving $27 unallocated out of $174, based on confirmed results satisfying the two_channel_publication_failure_rate <= 12% limit. ad_61 was excluded from US Eastern allocation because it fails the secondary limit (14.75%), while ad_58 passes (9.43%). The proposed $48 A/B test for US Eastern exceeds the $27 available balance, so it cannot be fully funded with current unallocated budget; the campaign must prioritize rollout or defer testing. If a future budget increase or reallocation provides at least $48 in the US Eastern test slot, the test could proceed within the stated decision deadline."
+  }
+}

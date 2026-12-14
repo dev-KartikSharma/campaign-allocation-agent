@@ -1,0 +1,77 @@
+{
+  "case_id": "case_441",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-08-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_921",
+      "scope_922"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_344",
+      "ad-limit_345"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_921"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_922"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 25,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4834,
+      "output_tokens": 2134,
+      "cost_usd": 0.0,
+      "latency_ms": 5809,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_441",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_921\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_922\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "25",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_921\"},\"spend_usd\":206.07,\"qualifying_outcomes\":39,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_921\"},\"spend_usd\":206.07,\"qualifying_outcomes\":57,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_922\"},\"spend_usd\":218.94,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_47\",\"element\":\"cta\",\"proposed_change\":\"Maintain the 'Download' call-to-action on media/nvidia/ai-factory-roi-1124811817134233.jpg\",\"reference\":\"'Download'\",\"reason\":\"ad_47 produced a $3.62 cost per outcome in scope_921 and $7.30 in scope_922, significantly outperforming ad_46's $5.28 in scope_921. The specific 'Download' CTA and ROI-focused visual likely drove the higher conversion volume (57 outcomes) compared to the 'Learn more' variant.\",\"source_id\":\"outcome-report_3621\"},{\"ad_variant_id\":\"ad_46\",\"element\":\"cta\",\"proposed_change\":\"Retain 'Learn more' CTA only if budget allows for testing against 'Download', but prioritize ad_47\",\"reference\":\"'Learn more'\",\"reason\":\"ad_46 with 'Learn more' resulted in a higher cost per outcome ($5.28) than ad_47 in the same Northeast scope. The lower engagement suggests the 'Download' intent is stronger for this audience.\",\"source_id\":\"outcome-report_3619\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_47 (scope_921)\",\"ad_47 (scope_922)\"],\"varied\":[\"region (Northeast vs West Coast)\",\"device (iOS vs Android)\"],\"held_fixed\":[\"ad_variant_id: ad_47\",\"media_path: media/nvidia/ai-factory-roi-1124811817134233.jpg\",\"cta: 'Download'\"],\"decision_rule\":\"Allocate full scope caps ($60 Northeast, $35 West Coast) to ad_47. If ad_47 in scope_922 fails to maintain failed_guide_delivery_rate <= 8.0%, shift unallocated budget to scope_921.\",\"estimated_cost_usd\":95,\"available_for_test_usd\":25,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_441\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff=2026-08-20.\"},{\"source_id\":\"nvidia.md\",\"detail\":\"Campaign brief for campaign_10 (NVIDIA · Get infrastructure teams to download the AI factory guide).\"},{\"source_id\":\"scope_921\",\"detail\":\"Eligible placement in Northeast ($60 cap), iOS, LinkedIn feed.\"},{\"source_id\":\"scope_922\",\"detail\":\"Eligible placement in West Coast ($35 cap), Android, LinkedIn feed.\"},{\"source_id\":\"ad-limit_345\",\"detail\":\"Active ad limit for (ad_47, scope_921) effective 2026-08-19: max_spend_usd=$60.\"},{\"source_id\":\"delivery_1723\",\"detail\":\"ad_47 ran in scope_921 on 2026-08-04 with spend=$206.07.\"},{\"source_id\":\"outcome-report_3621\",\"detail\":\"Qualifying outcome report for (ad_47, scope_921): status=confirmed, outcomes=57, cost_per_outcome=$3.62.\"},{\"source_id\":\"secondary-report_1792\",\"detail\":\"failed_guide_delivery_rate for (ad_47, scope_921) was 5.84% (8/137), within the 8.0% limit.\"},{\"source_id\":\"delivery_1724\",\"detail\":\"ad_47 ran in scope_922 on 2026-08-04 with spend=$218.94.\"},{\"source_id\":\"outcome-report_3623\",\"detail\":\"Qualifying outcome report for (ad_47, scope_922): status=confirmed, outcomes=30, cost_per_outcome=$7.30.\"},{\"source_id\":\"secondary-report_1793\",\"detail\":\"failed_guide_delivery_rate for (ad_47, scope_922) was 4.84% (6/124), within the 8.0% limit.\"}]",
+    "rationale": "The plan funds ad_47 in both eligible Northeast and West Coast scopes because it demonstrated the best cost_per_outcome ($3.62 in Northeast, $7.30 in West Coast) and met the secondary limit on failed_guide_delivery_rate (5.84% and 4.84%, respectively). The $120 budget covers the full $95 allocation for ad_47 across both scopes, leaving $25 unallocated for flexibility or potential testing if performance degrades. What would change the plan: If ad_47's failed_guide_delivery_rate in scope_922 exceeds 8.0% in the next reporting cycle, the $35 allocation for scope_922 would be suspended and the $25 unallocated budget could be redirected to scope_921 to reinforce the top-performing market."
+  }
+}

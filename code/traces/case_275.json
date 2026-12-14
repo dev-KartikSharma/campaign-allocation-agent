@@ -1,0 +1,68 @@
+{
+  "case_id": "case_275",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-26",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_257"
+    ],
+    "ineligible_scopes": [
+      "scope_258"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_257"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 25,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5867,
+      "output_tokens": 1252,
+      "cost_usd": 0.0,
+      "latency_ms": 22994,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_275",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_257\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "25",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_257\"},\"spend_usd\":120.0,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":33.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_257\"},\"spend_usd\":120.0,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":13.64,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"still-image ad brief\",\"proposed_change\":\"Create a still-image ad for Greater London featuring a Kangoo E-Tech in a small-fleet context (e.g., parked at a business or loading goods). The copy should explicitly mention the test drive offer and include a clear CTA like 'Book Now'. Borrow the '72-hour test drive' concept from Ford Pro UK (ad_77) to emphasize the duration/depth of the experience, which may increase commitment and reduce no-shows.\",\"reference\":\"ad_77 media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg\",\"reason\":\"ad_76 is the current top performer in Greater London (scope_257) with a 13.64% no-show rate, meeting the <18% limit. Borrowing the specific duration/offer detail from Ford Pro UK's ad_77 (72-hour test drive) can differentiate the Renault offer and drive higher-intent test drive bookings.\",\"source_id\":\"ad_77\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"arms\":[\"ad_76 (current)\",\"new still-image ad (72-hour test drive focus)\"],\"varied\":[\"creative format (video/existing vs new still-image)\",\"offer detail (general test drive vs 72-hour test drive)\"],\"held_fixed\":[\"audience (Greater London small fleets)\",\"CTA (Book Now)\"],\"decision_rule\":\"lower cost_per_outcome and dealer_no_show_rate <= 18%\",\"estimated_cost_usd\":130,\"available_for_test_usd\":25,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"ad_76\",\"detail\":\"ad_76 is the top performer in Greater London (scope_257) with a 13.64% no-show rate.\"},{\"source_id\":\"ad_77\",\"detail\":\"Ford Pro UK ad_77 features a '72-hour test drive' offer.\"},{\"source_id\":\"campaign_briefs/renault.md\",\"detail\":\"Campaign objective is to get small fleets to a Kangoo E-Tech test drive.\"}]",
+    "rationale": "Allocated $130 to ad_76 in Greater London as it is the only current ad meeting the <18% no-show limit. The proposed new still-image ad borrows the '72-hour test drive' detail from Ford Pro UK (ad_77) to potentially increase test drive commitment. What would change the plan: if the new ad's cost per outcome is lower than $6.32 and its no-show rate is <= 18%."
+  }
+}

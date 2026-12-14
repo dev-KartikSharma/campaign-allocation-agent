@@ -1,0 +1,105 @@
+{
+  "case_id": "case_77",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-08-22",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_167"
+    ],
+    "ineligible_scopes": [
+      "scope_168"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_77"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_158",
+      "scope": {
+        "scope_id": "scope_167"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4655,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "latency_ms": 80791,
+      "guard_passed": false,
+      "guard_errors": [
+        "Field 'creative_recommendations' must be a JSON array of objects.",
+        "Field 'comparisons' must be a JSON array of objects.",
+        "Field 'evidence_refs' must be a JSON array of objects.",
+        "rationale must be a non-empty string."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4736,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "latency_ms": 78051,
+      "guard_passed": false,
+      "guard_errors": [
+        "Field 'creative_recommendations' must be a JSON array of objects.",
+        "Field 'comparisons' must be a JSON array of objects.",
+        "Field 'evidence_refs' must be a JSON array of objects.",
+        "rationale must be a non-empty string."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "llm_allocation_override_discarded": {
+    "llm_allocations": null,
+    "llm_unallocated_budget_usd": null,
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "baseline_unallocated_budget_usd": 0
+  },
+  "csv_row": {
+    "case_id": "case_77",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_158\",\"scope\":{\"scope_id\":\"scope_167\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_158\",\"scope\":{\"scope_id\":\"scope_167\"},\"spend_usd\":720.12,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_167\"},\"spend_usd\":720.12,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.23,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_158\",\"element\":\"opening headline and visual hook\",\"reference\":\"ad_158 copy/CTA (See Details)\",\"proposed_change\":\"Keep ad_158's winning offer and CTA (See Details) and test a clearer eligibility/value opening line against the current headline (ad_158) in a controlled A/B test.\",\"reason\":\"ad_158 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_158\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_77\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn more” to “See Details”.\"],\"held_fixed\":[\"Both arms shared audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"and total arm spend. The NVIDIA control ran on Facebook feed in Northeast on 2026-03-30.\"],\"finding\":\"arm_01 (ad_46, spend=$720.12, outcomes=78): cost_per_outcome=9.23 USD; failed_guide_delivery_rate=7.14% (36/504, passed <= 8%). arm_02 (ad_158, spend=$720.12, outcomes=162): cost_per_outcome=4.45 USD; failed_guide_delivery_rate=7.14% (48/672, passed <= 8%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_77\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff=2026-08-22.\"},{\"source_id\":\"nvidia.md\",\"detail\":\"Campaign brief for campaign_10 (NVIDIA · Get infrastructure teams to download the AI factory guide).\"},{\"source_id\":\"scope_167\",\"detail\":\"Eligible placement in Northeast ($120 cap).\"},{\"source_id\":\"ab-test_77\",\"detail\":\"Completed A/B comparison reported on 2026-04-08 with 2 arms.\"},{\"source_id\":\"delivery_585\",\"detail\":\"ad_158 ran in scope_167 on 2026-03-30 with spend=$720.12.\"},{\"source_id\":\"outcome-report_1226\",\"detail\":\"Qualifying outcome report for (ad_158, scope_167): status=confirmed, outcomes=162.\"},{\"source_id\":\"secondary-report_676\",\"detail\":\"failed_guide_delivery_rate for (ad_158, scope_167) was 7.14% (48/672).\"},{\"source_id\":\"delivery_584\",\"detail\":\"ad_46 ran in scope_167 on 2026-03-30 with spend=$720.12.\"},{\"source_id\":\"outcome-report_1224\",\"detail\":\"Qualifying outcome report for (ad_46, scope_167): status=confirmed, outcomes=78.\"},{\"source_id\":\"secondary-report_675\",\"detail\":\"failed_guide_delivery_rate for (ad_46, scope_167) was 7.14% (36/504).\"},{\"source_id\":\"ad_158\",\"detail\":\"ad_158 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $120 to ad_158 in scope_167 (leaving $0 of $120 unallocated) based on confirmed results by 2026-08-22 that satisfy failed_guide_delivery_rate <= 8%."
+  }
+}

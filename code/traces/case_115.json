@@ -1,0 +1,70 @@
+{
+  "case_id": "case_115",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_704",
+      "scope_705"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_155",
+      "ad-limit_157"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_704"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6098,
+      "output_tokens": 1272,
+      "cost_usd": 0.0,
+      "latency_ms": 4039,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_115",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_704\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_704\"},\"spend_usd\":801.44,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":128,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":1.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_705\"},\"spend_usd\":801.44,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":80,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"cta\",\"proposed_change\":\"Update CTA from \\\"Shop Now\\\" to \\\"Reserve Pickup\\\"\",\"reference\":\"On-screen text: \\\"The most accurate heart rate sensing in a wearable.\\\"\",\"reason\":\"The ad highlights a specific health feature but the generic CTA fails to leverage the campaign's promise of local pickup dates. \\\"Reserve Pickup\\\" aligns with the brief's focus on order fulfillment by a promised date.\",\"source_id\":\"ad_09\"},{\"ad_variant_id\":\"ad_09\",\"element\":\"body_copy\",\"proposed_change\":\"Add local pickup availability note\",\"reference\":\"Visual element: \\\"Two interconnected Apple Watch Series 12 units with brown Milanese loop bands\\\"\",\"reason\":\"The visual shows a premium accessory; adding copy about local pickup dates addresses the specific audience of \\\"Gift buyers checking local pickup dates\\\" in the Twin Cities scope.\",\"source_id\":\"ad_09\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_115\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff=2026-12-17.\"},{\"source_id\":\"ad_09\",\"detail\":\"Campaign ad featuring Apple Watch Series 12 with on-screen text 'The most accurate heart rate sensing in a wearable.'\"},{\"source_id\":\"outcome-report_2930\",\"detail\":\"Qualifying outcome report for (ad_09, scope_704): status=confirmed, outcomes=128.\"},{\"source_id\":\"secondary-report_1460\",\"detail\":\"late_gift_fulfillment_rate for (ad_09, scope_704) was 1.96% (8/408).\"},{\"source_id\":\"ad-limit_155\",\"detail\":\"Active ad limit for (ad_09, scope_704) effective 2026-12-16: max_spend_usd=$125.\"},{\"source_id\":\"ad-limit_156\",\"detail\":\"Future ad limit for (ad_09, scope_704) effective 2026-12-21: max_spend_usd=$125.\"}]",
+    "rationale": "The plan allocates the full $125 budget to ad_09 in scope_704, which is the only active ad limit with sufficient capacity to use the entire budget. This ad has confirmed 128 net fulfilled featured Apple units and meets the secondary metric of late_gift_fulfillment_rate <= 6.0% (current value 1.96%). The recommended creative changes aim to improve conversion by aligning the CTA and copy with the specific 'local pickup' audience segment. What would change the plan: If ad-limit_156 became effective before the next cutoff, it might allow additional spend, but currently only $125 is available; if the late_gift_fulfillment_rate for ad_09 exceeded 6.0%, the allocation would need to be paused or shifted."
+  }
+}

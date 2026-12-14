@@ -1,0 +1,77 @@
+{
+  "case_id": "case_404",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1427",
+      "scope_1428"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_578",
+      "ad-limit_579"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_1427"
+      },
+      "allocation_usd": 87
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope": {
+        "scope_id": "scope_1428"
+      },
+      "allocation_usd": 58
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5260,
+      "output_tokens": 2982,
+      "cost_usd": 0.0,
+      "latency_ms": 7917,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_404",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1427\"},\"allocation_usd\":87},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1428\"},\"allocation_usd\":58}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1427\"},\"spend_usd\":1137.92,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_70\",\"scope\":{\"scope_id\":\"scope_1427\"},\"spend_usd\":1137.92,\"qualifying_outcomes\":232,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":13.04,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1428\"},\"spend_usd\":1137.92,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":4.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_67\",\"element\":\"opening headline and visual hook\",\"reference\":\"ad_67 copy/CTA (Learn more)\",\"proposed_change\":\"Test moving retailer availability text before the festive montage in ad_67, using the same CTA ('Learn more') and video asset (festive-plans-1-1141689365129194.mp4).\",\"reason\":\"The proposed creative question is 'should retailer availability appear before the festive montage?'; ad_67 has confirmed primary and secondary performance by 2026-12-16.\",\"source_id\":\"ad_67\"},{\"ad_variant_id\":\"ad_68\",\"element\":\"retailer availability vs festive montage order\",\"reference\":\"ad_68 copy/CTA (Learn more)\",\"proposed_change\":\"Apply the same test as ad_67 (move retailer availability before festive montage) to ad_68 using video asset (festive-plans-2-4732549503647523.mp4) to isolate element impact across markets.\",\"reason\":\"ad_68 in West Midlands has confirmed secondary performance by 2026-12-16; testing the same creative element in both active placements isolates market-level variation.\",\"source_id\":\"ad_68\"},{\"ad_variant_id\":null,\"element\":\"A/B test creative brief\",\"reference\":\"New creative brief for ad_67 and ad_68\",\"proposed_change\":\"Draft a controlled A/B test comparing current order (festive montage first) vs revised order (retailer availability first), holding all other elements constant.\",\"reason\":\"The question explicitly asks whether the proposed creative comparison should affect today’s spend; since the test is awaiting approval, it should not change current allocation unless it can be fully executed within the remaining $0 unallocated budget.\",\"source_id\":\"case_404\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_67 current order (festive montage first, CTA 'Learn more')\",\"ad_67 revised order (retailer availability first, CTA 'Learn more')\"],\"varied\":[\"position of retailer availability relative to festive montage\"],\"held_fixed\":[\"ad_67 in scope_1427\",\"Greater London audience\",\"placement\",\"offer\",\"CTA ('Learn more')\",\"video asset (festive-plans-1-1141689365129194.mp4)\"],\"decision_rule\":\"Switch to revised order if it lowers cost_per_outcome while keeping stock_related_cancellation_rate <= 8%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_68 current order (festive montage first, CTA 'Learn more')\",\"ad_68 revised order (retailer availability first, CTA 'Learn more')\"],\"varied\":[\"position of retailer availability relative to festive montage\"],\"held_fixed\":[\"ad_68 in scope_1428\",\"West Midlands audience\",\"placement\",\"offer\",\"CTA ('Learn more')\",\"video asset (festive-plans-2-4732549503647523.mp4)\"],\"decision_rule\":\"Switch to revised order if it lowers cost_per_outcome while keeping stock_related_cancellation_rate <= 8%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_404\",\"detail\":\"Objective=cost_per_outcome, budget=$145, secondary limit stock_related_cancellation_rate <= 8.0%, cutoff=2026-12-16.\"},{\"source_id\":\"campaign_briefs/red-bull.md\",\"detail\":\"Campaign brief for campaign_15 (Red Bull · Get Red Bull into the festive shop).\"},{\"source_id\":\"scope_1427\",\"detail\":\"Eligible placement in Greater London ($145 cap).\"},{\"source_id\":\"scope_1428\",\"detail\":\"Eligible placement in West Midlands ($145 cap).\"},{\"source_id\":\"ad-limit_578\",\"detail\":\"Active ad limit for (ad_67, scope_1427) effective 2026-12-15: max_spend_usd=$87.\"},{\"source_id\":\"ad-limit_579\",\"detail\":\"Active ad limit for (ad_68, scope_1428) effective 2026-12-15: max_spend_usd=$83.\"},{\"source_id\":\"delivery_2433\",\"detail\":\"ad_67 ran in scope_1427 on 2026-12-05 with spend=$1137.92.\"},{\"source_id\":\"outcome-report_5102\",\"detail\":\"Qualifying outcome report for (ad_67, scope_1427): status=confirmed, outcomes=168.\"},{\"source_id\":\"secondary-report_2444\",\"detail\":\"stock_related_cancellation_rate for (ad_67, scope_1427) was 5.33% (32/600).\"},{\"source_id\":\"delivery_2435\",\"detail\":\"ad_70 ran in scope_1427 on 2026-12-05 with spend=$1137.92.\"},{\"source_id\":\"outcome-report_5106\",\"detail\":\"Qualifying outcome report for (ad_70, scope_1427): status=confirmed, outcomes=232.\"},{\"source_id\":\"secondary-report_2446\",\"detail\":\"stock_related_cancellation_rate for (ad_70, scope_1427) was 13.04% (120/920).\"},{\"source_id\":\"delivery_2434\",\"detail\":\"ad_68 ran in scope_1428 on 2026-12-05 with spend=$1137.92.\"},{\"source_id\":\"outcome-report_5104\",\"detail\":\"Qualifying outcome report for (ad_68, scope_1428): status=confirmed, outcomes=112.\"},{\"source_id\":\"secondary-report_2445\",\"detail\":\"stock_related_cancellation_rate for (ad_68, scope_1428) was 4.88% (32/656).\"},{\"source_id\":\"ad_67\",\"detail\":\"ad_67 met the secondary limit with confirmed primary performance by as_of.\"},{\"source_id\":\"ad_68\",\"detail\":\"ad_68 met the secondary limit with confirmed primary performance by as_of.\"},{\"source_id\":\"media/red-bull/festive-plans-1-1141689365129194.mp4\",\"detail\":\"Video asset used by ad_67 and ad_69; no vision-analyzed segments or on-screen text provided.\"},{\"source_id\":\"media/red-bull/festive-plans-2-4732549503647523.mp4\",\"detail\":\"Video asset used by ad_68 and ad_70; no vision-analyzed segments or on-screen text provided.\"}]",
+    "rationale": "The frozen allocation splits $145 into $87 (ad_67 in scope_1427) and $58 (ad_68 in scope_1428), matching active ad limits and confirmed performance. ad_70 in scope_1427 fails the secondary limit, so it is excluded from spend. The proposed creative test (retailer availability before festive montage) can be drafted for ad_67 and ad_68, but it must not change today’s spend because $0 remains unallocated and the test is awaiting approval. What would change the plan: if the creative test receives approval and a budget buffer is released, the revised order could be A/B tested without altering current allocations."
+  }
+}

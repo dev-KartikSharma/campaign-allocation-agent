@@ -1,0 +1,86 @@
+{
+  "case_id": "case_588",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-25",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1353"
+    ],
+    "ineligible_scopes": [
+      "scope_1354"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_588"
+    ],
+    "active_ad_limits": [
+      "ad-limit_934",
+      "ad-limit_933"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_219",
+      "scope": {
+        "scope_id": "scope_1353"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6669,
+      "output_tokens": 1643,
+      "cost_usd": 0.0,
+      "latency_ms": 27372,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6715,
+      "output_tokens": 1510,
+      "cost_usd": 0.0,
+      "latency_ms": 15434,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_588",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1353\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_218\",\"scope\":{\"scope_id\":\"scope_1353\"},\"spend_usd\":518.14,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1353\"},\"spend_usd\":518.14,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_219\",\"element\":\"opening headline and visual hook\",\"reference\":\"ad_219 copy/CTA (Shop Now)\",\"proposed_change\":\"Keep ad_219's winning offer and CTA (Shop Now) and test a clearer eligibility/value opening line against the current headline (ad_219) in a controlled A/B test.\",\"reason\":\"ad_219 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_219\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_588\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_218 vs ad_219 presentation (image asset: media/nike/air-monarch-on-and-off-field-1362780035846833.jpg vs media/nike/air-monarch-work-3422506447952881.jpg)\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates and qualifying cohort\",\"Offer and destination held fixed\"],\"finding\":\"arm_01 (ad_218, spend=$518.14, outcomes=69): cost_per_outcome=7.51 USD; eligible_air_monarch_iv_return_rate=7.14% (23/322, passed <= 10%). arm_02 (ad_219, spend=$518.14, outcomes=93): cost_per_outcome=5.57 USD; eligible_air_monarch_iv_return_rate=7.02% (28/399, passed <= 10%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_588\",\"detail\":\"Objective=cost_per_outcome, budget=$125, secondary limit eligible_air_monarch_iv_return_rate <= 10.0%, cutoff=2026-09-25.\"},{\"source_id\":\"nike.md\",\"detail\":\"Campaign brief for campaign_20 (Nike · Sell the Air Monarch IV on and off the field).\"},{\"source_id\":\"scope_1353\",\"detail\":\"Eligible placement in California ($125 cap).\"},{\"source_id\":\"ab-test_588\",\"detail\":\"Completed A/B comparison reported on 2026-09-24 with 2 arms.\"},{\"source_id\":\"ad-limit_934\",\"detail\":\"Active ad limit for (ad_218, scope_1353) effective 2026-09-24: max_spend_usd=$125.\"},{\"source_id\":\"ad-limit_933\",\"detail\":\"Active ad limit for (ad_219, scope_1353) effective 2026-09-24: max_spend_usd=$125.\"},{\"source_id\":\"delivery_2337\",\"detail\":\"ad_218 ran in scope_1353 on 2026-07-26 with spend=$518.14.\"},{\"source_id\":\"outcome-report_5273\",\"detail\":\"Qualifying outcome report for (ad_218, scope_1353): status=confirmed, outcomes=69.\"},{\"source_id\":\"secondary-report_2351\",\"detail\":\"eligible_air_monarch_iv_return_rate for (ad_218, scope_1353) was 7.14% (23/322).\"},{\"source_id\":\"delivery_2336\",\"detail\":\"ad_219 ran in scope_1353 on 2026-07-26 with spend=$518.14.\"},{\"source_id\":\"outcome-report_5272\",\"detail\":\"Qualifying outcome report for (ad_219, scope_1353): status=confirmed, outcomes=93.\"},{\"source_id\":\"secondary-report_2350\",\"detail\":\"eligible_air_monarch_iv_return_rate for (ad_219, scope_1353) was 7.02% (28/399).\"},{\"source_id\":\"ad_219\",\"detail\":\"ad_219 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $125 to ad_219 in scope_1353 (leaving $0 of $125 unallocated) based on confirmed results by 2026-09-25 that satisfy eligible_air_monarch_iv_return_rate <= 10%. ad_219 achieved lower cost_per_outcome ($5.57 vs $7.51) and slightly better secondary metric (7.02% vs 7.14%). What would change the plan: if ad_219's retained order count were unavailable or the secondary metric exceeded 10%."
+  }
+}

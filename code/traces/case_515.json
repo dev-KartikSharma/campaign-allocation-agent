@@ -1,0 +1,86 @@
+{
+  "case_id": "case_515",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_71",
+          "ad_72"
+        ],
+        "effective_on": "2026-05-18",
+        "max_spend_usd": 150.0
+      }
+    ],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1437",
+      "scope_1438"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_598",
+      "ad-limit_599"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1437"
+      },
+      "allocation_usd": 85
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1438"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4936,
+      "output_tokens": 1580,
+      "cost_usd": 0.0,
+      "latency_ms": 17049,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_515",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1437\"},\"allocation_usd\":85},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1438\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1437\"},\"spend_usd\":531.88,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1438\"},\"spend_usd\":531.88,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.65,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_72\",\"element\":\"opening headline and visual hook\",\"proposed_change\":\"Test a clearer eligibility/value opening line that leads with the correct parlour name first to reduce location errors, using the same 'Learn more' CTA and image creative.\",\"reason\":\"The draft creative question asks whether showing the correct parlour name first reduces location errors; this test directly addresses that hypothesis while keeping the winning offer and CTA intact.\",\"source_id\":\"ad_72\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_72 current (headline=None, CTA='Learn more', image=parbhani-parlour)\",\"ad_72 revised (headline with correct parlour name first, CTA='Learn more', image=parbhani-parlour)\"],\"varied\":[\"opening headline/copy cue on ad_72\"],\"held_fixed\":[\"Parbhani audience\",\"placement\",\"offer\",\"CTA 'Learn more'\",\"image creative\",\"spend per arm\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost per qualifying outcome while keeping invalid_campaign_code_rate <= 10% after both arms settle.\",\"estimated_cost_usd\":150,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_515\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit invalid_campaign_code_rate <= 10.0%, cutoff=2026-05-19, asks for proposed test.\"},{\"source_id\":\"amul.md\",\"detail\":\"Campaign brief for campaign_16 (Amul · Bring people to a new Amul parlour).\"},{\"source_id\":\"scope_1437\",\"detail\":\"Eligible placement in Parbhani (no scope cap).\"},{\"source_id\":\"scope_1438\",\"detail\":\"Eligible placement in Nashik ($150 cap).\"},{\"source_id\":\"ad-limit_598\",\"detail\":\"Active ad limit for (ad_72, scope_1437) effective 2026-05-18: max_spend_usd=$85.\"},{\"source_id\":\"ad-limit_599\",\"detail\":\"Active ad limit for (ad_71, scope_1438) effective 2026-05-18: max_spend_usd=$65.\"},{\"source_id\":\"delivery_2445\",\"detail\":\"ad_72 ran in scope_1437 on 2026-05-05 with spend=$531.88.\"},{\"source_id\":\"outcome-report_5126\",\"detail\":\"Qualifying outcome report for (ad_72, scope_1437): status=confirmed, outcomes=104.\"},{\"source_id\":\"secondary-report_2456\",\"detail\":\"invalid_campaign_code_rate for (ad_72, scope_1437) was 8.0% (24/300).\"},{\"source_id\":\"delivery_2446\",\"detail\":\"ad_71 ran in scope_1438 on 2026-05-05 with spend=$531.88.\"},{\"source_id\":\"outcome-report_5128\",\"detail\":\"Qualifying outcome report for (ad_71, scope_1438): status=confirmed, outcomes=80.\"},{\"source_id\":\"secondary-report_2457\",\"detail\":\"invalid_campaign_code_rate for (ad_71, scope_1438) was 9.09% (12/132).\"},{\"source_id\":\"ad_72\",\"detail\":\"ad_72 creative: headline=None, CTA='Learn more', image=parbhani-parlour-1705825387657865.jpg.\"}]",
+    "rationale": "Allocated $85 to ad_72 in scope_1437 and $65 to ad_71 in scope_1438, using the full $150 shared cap effective 2026-05-18 with $0 unallocated. Both variants met the secondary limit (invalid_campaign_code_rate <= 10%) and achieved confirmed primary performance by as_of. The proposed A/B test compares the current ad_72 creative against a revised version that leads with the correct parlour name to address the client's question about reducing location errors. What would change the plan: if the revised headline test shows a statistically significant improvement in cost per outcome while maintaining secondary metric compliance, the allocation could shift toward the winning variant for next week's rollout."
+  }
+}

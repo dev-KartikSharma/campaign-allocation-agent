@@ -1,0 +1,89 @@
+{
+  "case_id": "case_192",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1161"
+    ],
+    "ineligible_scopes": [
+      "scope_1162"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_192"
+    ],
+    "active_ad_limits": [
+      "ad-limit_825",
+      "ad-limit_826"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_201",
+      "scope": {
+        "scope_id": "scope_1161"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8298,
+      "output_tokens": 1782,
+      "cost_usd": 0.0,
+      "latency_ms": 26530,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8802,
+      "output_tokens": 1266,
+      "cost_usd": 0.0,
+      "latency_ms": 5937,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] analyzed comparison missing finding.",
+        "evidence_refs must cite case_192 or the campaign brief (campaign_25)."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_192",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_201\",\"scope\":{\"scope_id\":\"scope_1161\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_200\",\"scope\":{\"scope_id\":\"scope_1161\"},\"spend_usd\":685.71,\"qualifying_outcomes\":51,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_201\",\"scope\":{\"scope_id\":\"scope_1161\"},\"spend_usd\":685.71,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_200\",\"element\":\"video opening\",\"proposed_change\":\"Recut ad_200 to start with the 00:03.2–00:04.4 segment.\",\"reason\":\"The 00:03.2–00:04.4 segment in ad_200 achieved an 88.71% retention rate, significantly outperforming the initial 00:00.4–00:01.7 segment (79.0% retention).\",\"source_id\":\"video-segment_566\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_192\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates and qualifying cohort. Offer and destination held fixed.\"],\"finding\":\"arm_01 (ad_201, spend=$685.71, outcomes=69): cost_per_outcome=9.94 USD; eligible_soundgear_clips_return_rate=6.35% (20/315, passed <= 10%). arm_02 (ad_200, spend=$685.71, outcomes=51): cost_per_outcome=13.45 USD; eligible_soundgear_clips_return_rate=6.67% (20/300, passed <= 10%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_200 original\",\"ad_200 recut (00:03.2–00:04.4 as opener)\"],\"varied\":[\"opening video segment\"],\"held_fixed\":[\"California audience\",\"placement\",\"offer\",\"CTA\"],\"decision_rule\":\"Adopt the recut if cost per outcome is lower than 13.45 USD while maintaining return rate <= 10%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_192\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit eligible_soundgear_clips_return_rate <= 10.0%, cutoff=2026-07-16.\"},{\"source_id\":\"jbl.md\",\"detail\":\"Campaign brief for campaign_25 (JBL · Sell Soundgear Clips for everyday plans).\"},{\"source_id\":\"scope_1161\",\"detail\":\"Eligible placement in California ($150 cap).\"},{\"source_id\":\"ab-test_192\",\"detail\":\"Completed A/B comparison reported on 2026-07-15 with 2 arms.\"},{\"source_id\":\"ad-limit_825\",\"detail\":\"Active ad limit for (ad_200, scope_1161) effective 2026-07-15: max_spend_usd=$150.\"},{\"source_id\":\"ad-limit_826\",\"detail\":\"Active ad limit for (ad_201, scope_1161) effective 2026-07-15: max_spend_usd=$150.\"},{\"source_id\":\"delivery_2072\",\"detail\":\"ad_200 ran in scope_1161 on 2026-06-23 with spend=$685.71.\"},{\"source_id\":\"outcome-report_5236\",\"detail\":\"Qualifying outcome report for (ad_200, scope_1161): status=confirmed, outcomes=51.\"},{\"source_id\":\"secondary-report_2125\",\"detail\":\"eligible_soundgear_clips_return_rate for (ad_200, scope_1161) was 6.67% (20/300).\"},{\"source_id\":\"delivery_2073\",\"detail\":\"ad_201 ran in scope_1161 on 2026-06-23 with spend=$685.71.\"},{\"source_id\":\"outcome-report_5237\",\"detail\":\"Qualifying outcome report for (ad_201, scope_1161): status=confirmed, outcomes=69.\"},{\"source_id\":\"secondary-report_2126\",\"detail\":\"eligible_soundgear_clips_return_rate for (ad_201, scope_1161) was 6.35% (20/315).\"},{\"source_id\":\"video-segment_566\",\"detail\":\"Segment video-segment_566 (00:03.2–00:04.4) retained 88.71% of viewers (7455/8404 playbacks).\"}]",
+    "rationale": "The campaign plan allocates the full $150 to ad_201, which demonstrated a superior cost per outcome of 9.94 USD compared to 13.45 USD for ad_200. Both variants met the secondary return rate limit of <= 10%. What would change the plan: If the return rate for ad_201 exceeds 10% in the next reporting cycle, the allocation would be re-evaluated against the recut ad_200 variant."
+  }
+}

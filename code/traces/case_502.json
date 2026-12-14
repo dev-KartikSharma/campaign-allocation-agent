@@ -1,0 +1,69 @@
+{
+  "case_id": "case_502",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-31",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-31",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1321"
+    ],
+    "ineligible_scopes": [
+      "scope_1320",
+      "scope_1322"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_1321"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5635,
+      "output_tokens": 1498,
+      "cost_usd": 0.0,
+      "latency_ms": 4420,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_502",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1321\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1321\"},\"spend_usd\":341.72,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_1321\"},\"spend_usd\":341.72,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_01\",\"element\":\"on_screen_text\",\"proposed_change\":\"Retain current on-screen text \\\"Anchoring furniture keeps homes safer\\\" and the visual of a woman holding a power drill with a child playing nearby.\",\"reference\":\"media/ikea/free-kit-family-context-1336231831609815.jpg\",\"reason\":\"ad_01 demonstrates the lowest cost per outcome ($5.34) and meets the secondary limit (9.09% < 12.0%). The family-context visual with the drill and child effectively communicates the safety benefit of anchoring, driving high-quality eligible requests.\",\"source_id\":\"outcome-report_4812\"},{\"ad_variant_id\":\"ad_05\",\"element\":\"on_screen_text\",\"proposed_change\":\"Do not prioritize; consider adding on-screen text to address higher rejection rate compared to ad_01.\",\"reference\":\"media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\",\"reason\":\"ad_05 has a higher cost per outcome ($7.12) and a slightly higher rejection rate (9.23%) than ad_01, indicating less efficient engagement or clearer mismatch in audience expectation.\",\"source_id\":\"secondary-report_2312\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_502\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit kit_eligibility_rejection_rate <= 12.0%, cutoff=2026-01-31.\"},{\"source_id\":\"ikea.md\",\"detail\":\"Campaign brief for campaign_01 (IKEA · Get the free wall-anchoring kit).\"},{\"source_id\":\"scope_1321\",\"detail\":\"Eligible placement in New York City ($120 cap).\"},{\"source_id\":\"delivery_2291\",\"detail\":\"ad_01 ran in scope_1321 on 2026-01-20 with spend=$341.72.\"},{\"source_id\":\"outcome-report_4812\",\"detail\":\"Qualifying outcome report for (ad_01, scope_1321): status=confirmed, outcomes=64.\"},{\"source_id\":\"secondary-report_2311\",\"detail\":\"kit_eligibility_rejection_rate for (ad_01, scope_1321) was 9.09% (16/176).\"},{\"source_id\":\"delivery_2292\",\"detail\":\"ad_05 ran in scope_1321 on 2026-01-20 with spend=$341.72.\"},{\"source_id\":\"outcome-report_4814\",\"detail\":\"Qualifying outcome report for (ad_05, scope_1321): status=confirmed, outcomes=48.\"},{\"source_id\":\"secondary-report_2312\",\"detail\":\"kit_eligibility_rejection_rate for (ad_05, scope_1321) was 9.23% (18/195).\"}]",
+    "rationale": "The plan allocates the entire $120 budget to ad_01 in scope_1321 because it delivers the lowest confirmed cost per outcome ($5.34) and meets the secondary limit (9.09% rejection rate). ad_05 is less efficient ($7.12 cost per outcome, 9.23% rejection rate), so no budget is allocated to it. The visual context of ad_01 (woman with drill, child playing) aligns with the campaign's safety messaging, driving high-quality eligible requests. No pending metrics or peer data alter this decision."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "case_id": "case_451",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-18",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1294"
+    ],
+    "ineligible_scopes": [
+      "scope_1295"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1294"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4269,
+      "output_tokens": 1662,
+      "cost_usd": 0.0,
+      "latency_ms": 5264,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_451",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1294\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1294\"},\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"net_value\",\"value\":1568.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1294\"},\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"net_value\",\"value\":1568.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_50\",\"element\":\"Visual focus and CTA\",\"reference\":\"ad_50 video asset 'calico-critters-cozy-cottage-1540755104503237.mp4' and CTA 'Shop now'\",\"proposed_change\":\"Fund ad_50 for the Northeast placement review. Ensure the visual element clearly displays the 'Cozy Cottage' unboxing to satisfy the placement approval requirement for Cozy Cottage unboxing or gift-focused copy. Maintain the 'Shop now' CTA.\",\"reason\":\"ad_50 meets the secondary limit (5.77% <= 8.0%) and has confirmed positive net value. The question specifically asks which existing ad to fund under placement review requiring Cozy Cottage unboxing or gift-focused copy. ad_50 uses the Cozy Cottage asset.\",\"source_id\":\"ad_50\"},{\"ad_variant_id\":null,\"element\":\"Delivery Promise Callout\",\"reference\":\"Proposed new text overlay or end-card element: 'Ships by [Date] for guaranteed gift delivery'\",\"proposed_change\":\"Test a delivery promise callout specifically targeting late gift shoppers to mitigate the secondary metric (late_gift_delivery_rate). Since ad_50 has a 5.77% late delivery rate, adding a clear delivery promise may increase conversion confidence for gift buyers concerned about timing.\",\"reason\":\"The question asks if a delivery promise callout would help late gift shoppers. Both ad_50 and ad_51 have late delivery rates below the limit but non-zero. A callout could potentially reduce perceived risk of late delivery for gift shoppers.\",\"source_id\":\"case_451\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_50 (current, Cozy Cottage video, 'Shop now' CTA, no delivery callout)\",\"ad_50_modified (Cozy Cottage video, 'Shop now' CTA, added delivery promise callout)\"],\"varied\":[\"Presence of delivery promise callout text\"],\"held_fixed\":[\"Video asset 'calico-critters-cozy-cottage-1540755104503237.mp4'\",\"CTA 'Shop now'\",\"Targeting: scope_1294 (Northeast, 55+, iPad)\"],\"decision_rule\":\"Select the arm with higher net_value per dollar spent, provided late_gift_delivery_rate remains <= 8.0%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_451\",\"detail\":\"Question asks which existing ad to fund under placement review requiring Cozy Cottage unboxing or gift-focused copy, and if delivery promise callout helps late gift shoppers.\"},{\"source_id\":\"ad_50\",\"detail\":\"ad_50 uses 'calico-critters-cozy-cottage-1540755104503237.mp4' and CTA 'Shop now'. Met secondary limit with confirmed primary performance.\"},{\"source_id\":\"ad_51\",\"detail\":\"ad_51 uses 'calico-critters-country-home-1589523562945412.mp4' and CTA 'Shop Now'. Also met secondary limit, but ad_50 is preferred for Cozy Cottage placement requirement.\"},{\"source_id\":\"outcome-report_4741\",\"detail\":\"Qualifying outcome report for (ad_50, scope_1294): status=confirmed, outcomes=88.\"},{\"source_id\":\"secondary-report_2281\",\"detail\":\"late_gift_delivery_rate for (ad_50, scope_1294) was 5.77%, within the <= 8.0% limit.\"}]",
+    "rationale": "The plan allocates the full $125 budget to ad_50 in scope_1294, as ad_50 utilizes the Cozy Cottage asset required for placement approval and has confirmed positive net value while meeting the late delivery rate limit. While ad_51 also meets limits, ad_50 is the specific asset aligned with the 'Cozy Cottage unboxing' placement requirement. A proposed test is included to evaluate if a delivery promise callout can further improve results for late gift shoppers, though no budget is allocated for testing in this phase due to the zero unallocated budget. What would change the plan: if a delivery promise callout test showed a significant reduction in late_gift_delivery_rate or increased net_value per dollar, it would justify future reallocation or creative update for subsequent campaigns."
+  }
+}

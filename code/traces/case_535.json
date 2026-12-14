@@ -1,0 +1,86 @@
+{
+  "case_id": "case_535",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 10,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-15",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_605"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_118"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_605"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4006,
+      "output_tokens": 1415,
+      "cost_usd": 0.0,
+      "latency_ms": 16830,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_63_vs_64'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4086,
+      "output_tokens": 1308,
+      "cost_usd": 0.0,
+      "latency_ms": 22681,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_63_vs_64'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_535",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_605\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_605\"},\"spend_usd\":99.16,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_605\"},\"spend_usd\":99.16,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_63\",\"element\":\"cta\",\"proposed_change\":\"Maintain 'Install Now' CTA which achieved $4.72 CPO with 21 outcomes\",\"reason\":\"ad_63's 'Install Now' CTA delivered best cost per outcome among tested variants\",\"source_id\":\"outcome-report_2591\"},{\"ad_variant_id\":\"ad_64\",\"element\":\"media\",\"proposed_change\":\"Replace football-season-app image with battle-royale-app image to match ad_63's proven creative\",\"reason\":\"ad_63's battle-royale-app creative achieved 21 outcomes at $4.72 CPO vs ad_64's 12 outcomes at $8.26 CPO\",\"source_id\":\"delivery_1235\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_535\",\"detail\":\"Objective=cost_per_outcome, budget=$140, secondary limit install_eligibility_rejection_rate <= 5.0%, cutoff=2026-09-15.\"},{\"source_id\":\"draftkings.md\",\"detail\":\"Campaign brief for campaign_14 (DraftKings · Get football fans through their first app session).\"},{\"source_id\":\"scope_605\",\"detail\":\"Eligible placement in designated area A ($140 cap).\"},{\"source_id\":\"ad-limit_118\",\"detail\":\"Active ad limit for (ad_64, scope_605) effective 2026-09-14: max_spend_usd=$70.\"},{\"source_id\":\"delivery_1235\",\"detail\":\"ad_63 ran in scope_605 on 2026-09-04 with spend=$99.16.\"},{\"source_id\":\"outcome-report_2591\",\"detail\":\"Qualifying outcome report for (ad_63, scope_605): status=confirmed, outcomes=21.\"},{\"source_id\":\"secondary-report_1304\",\"detail\":\"install_eligibility_rejection_rate for (ad_63, scope_605) was 2.31% (3/130).\"},{\"source_id\":\"delivery_1236\",\"detail\":\"ad_64 ran in scope_605 on 2026-09-04 with spend=$99.16.\"},{\"source_id\":\"outcome-report_2589\",\"detail\":\"Qualifying outcome report for (ad_64, scope_605): status=confirmed, outcomes=12.\"},{\"source_id\":\"secondary-report_1305\",\"detail\":\"install_eligibility_rejection_rate for (ad_64, scope_605) was 2.0% (2/100).\"}]",
+    "rationale": "Allocated $140 to ad_63 in scope_605 (leaving $0 of $140 unallocated) based on confirmed results by 2026-09-15 that satisfy install_eligibility_rejection_rate <= 5%. Applied the minimum threshold of 10 confirmed outcomes. ad_63's battle-royale-app creative with 'Install Now' CTA achieved $4.72 CPO vs ad_64's $8.26 CPO. What would change the plan: if ad_63's creative elements prove replicable across additional placements or if new variants demonstrate superior CPO while maintaining secondary metric compliance."
+  }
+}

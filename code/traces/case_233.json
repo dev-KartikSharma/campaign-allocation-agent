@@ -1,0 +1,76 @@
+{
+  "case_id": "case_233",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": 32.0,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": 64.0,
+    "start_date": "2026-03-11",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_301",
+      "scope_302"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_31"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_301"
+      },
+      "allocation_usd": 96
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_302"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "baseline_unallocated_budget_usd": 44,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5517,
+      "output_tokens": 2134,
+      "cost_usd": 0.0,
+      "latency_ms": 6755,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_233",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_301\"},\"allocation_usd\":96},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_302\"},\"allocation_usd\":75}]",
+    "unallocated_budget_usd": "44",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_301\"},\"spend_usd\":93.0,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_301\"},\"spend_usd\":93.0,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":13.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_302\"},\"spend_usd\":93.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_28\",\"element\":\"headline and body copy\",\"proposed_change\":\"Revise the headline and body copy to explicitly address households with fewer than four eligible phones, clarifying the eligibility criteria and the process for activating four lines.\",\"reference\":\"ad_28 copy/CTA (Shop Now)\",\"reason\":\"To qualify households with fewer than four eligible phones earlier, the creative must clearly communicate the eligibility requirements and the steps to activate four lines.\",\"source_id\":\"ad_28\"},{\"ad_variant_id\":\"ad_29\",\"element\":\"video segments\",\"proposed_change\":\"Add a segment to the video that explains the eligibility criteria and the process for activating four lines, specifically addressing households with fewer than four eligible phones.\",\"reference\":\"ad_29 video (bring-your-phone-video-1001434886017838.mp4)\",\"reason\":\"The video format allows for a more detailed explanation of the eligibility criteria and the activation process, which can help qualify households with fewer than four eligible phones earlier.\",\"source_id\":\"ad_29\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_28 current headline (Shop Now)\",\"ad_28 revised headline addressing fewer than four eligible phones\"],\"varied\":[\"headline and body copy on ad_28\"],\"held_fixed\":[\"Dallas–Fort Worth audience\",\"placement\",\"offer\",\"CTA (Shop Now)\",\"spend per arm\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost per qualifying outcome while keeping number_transfer_failure_rate <= 10% after both arms settle.\",\"estimated_cost_usd\":64,\"available_for_test_usd\":44,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_233\",\"detail\":\"Objective=cost_per_outcome, budget=$215, secondary limit number_transfer_failure_rate <= 10.0%, cutoff=2026-03-11.\"},{\"source_id\":\"att.md\",\"detail\":\"Campaign brief for campaign_06 (AT&T · Switch the whole household).\"},{\"source_id\":\"scope_301\",\"detail\":\"Eligible placement in Dallas–Fort Worth ($114 cap).\"},{\"source_id\":\"scope_302\",\"detail\":\"Eligible placement in Houston ($75 cap).\"},{\"source_id\":\"ad-limit_31\",\"detail\":\"Active ad limit for (ad_28, scope_301) effective 2026-03-10: max_spend_usd=$96.\"},{\"source_id\":\"delivery_771\",\"detail\":\"ad_28 ran in scope_301 on 2026-02-27 with spend=$93.\"},{\"source_id\":\"outcome-report_1541\",\"detail\":\"Qualifying outcome report for (ad_28, scope_301): status=confirmed, outcomes=26.\"},{\"source_id\":\"secondary-report_840\",\"detail\":\"number_transfer_failure_rate for (ad_28, scope_301) was 7.55% (4/53).\"},{\"source_id\":\"delivery_773\",\"detail\":\"ad_29 ran in scope_301 on 2026-02-27 with spend=$93.\"},{\"source_id\":\"outcome-report_1545\",\"detail\":\"Qualifying outcome report for (ad_29, scope_301): status=confirmed, outcomes=33.\"},{\"source_id\":\"secondary-report_842\",\"detail\":\"number_transfer_failure_rate for (ad_29, scope_301) was 13.11% (8/61).\"},{\"source_id\":\"delivery_772\",\"detail\":\"ad_29 ran in scope_302 on 2026-02-27 with spend=$93.\"},{\"source_id\":\"outcome-report_1543\",\"detail\":\"Qualifying outcome report for (ad_29, scope_302): status=confirmed, outcomes=21.\"},{\"source_id\":\"secondary-report_841\",\"detail\":\"number_transfer_failure_rate for (ad_29, scope_302) was 7.84% (4/51).\"},{\"source_id\":\"ad_28\",\"detail\":\"ad_28 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $96 to ad_28 in scope_301, $75 to ad_29 in scope_302 (leaving $44 of $215 unallocated) based on confirmed results by 2026-03-11 that satisfy number_transfer_failure_rate <= 10%. The proposed A/B test costs $64, which exceeds the $44 available after rollout. What would change the plan: If the budget were increased to at least $64, the proposed A/B test could be conducted to qualify households with fewer than four eligible phones earlier."
+  }
+}

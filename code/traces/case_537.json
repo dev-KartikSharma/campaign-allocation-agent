@@ -1,0 +1,92 @@
+{
+  "case_id": "case_537",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-14",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-14",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_996",
+      "scope_997"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_414",
+      "ad-limit_415"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_996"
+      },
+      "allocation_usd": 65
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_997"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 30,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4811,
+      "output_tokens": 1737,
+      "cost_usd": 0.0,
+      "latency_ms": 17765,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='ab_test_001'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4978,
+      "output_tokens": 1916,
+      "cost_usd": 0.0,
+      "latency_ms": 5616,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_537",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_996\"},\"allocation_usd\":65},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_997\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "30",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_996\"},\"spend_usd\":480.15,\"qualifying_outcomes\":35,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.97,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_996\"},\"spend_usd\":480.15,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.39,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":15.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_997\"},\"spend_usd\":510.15,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":25.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_55\",\"element\":\"cta\",\"proposed_change\":\"Retain 'Request a demo'\",\"reference\":\"'Request a demo'\",\"reason\":\"ad_55 significantly outperforms ad_54 in cost_per_outcome ($7.39 vs $13.72) in scope_996, suggesting the specific CTA/creative combination is more effective at driving attended qualified demos.\",\"source_id\":\"outcome-report_3846\"},{\"ad_variant_id\":\"ad_55\",\"element\":\"visual_elements\",\"proposed_change\":\"Prioritize 'ai-spend-visibility' imagery over 'ai-cost-ownership'\",\"reference\":\"media/ramp/ai-spend-visibility-29895819873336825.jpg\",\"reason\":\"ad_55 uses the 'ai-spend-visibility' visual and achieves higher outcomes than ad_54 which uses 'ai-cost-ownership' visual, indicating spend visibility resonates better with the audience.\",\"source_id\":\"outcome-report_3846\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_55 with 'Request a demo' CTA\",\"ad_54 with 'Learn More' CTA\"],\"varied\":[\"creative_variant\",\"cta_text\"],\"held_fixed\":[\"audience_segment\",\"placement_scope_996\"],\"decision_rule\":\"Allocate remaining budget to the arm with lower confirmed cost_per_outcome while maintaining qualified_demo_no_show_rate <= 20%.\",\"estimated_cost_usd\":30,\"available_for_test_usd\":30,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_537\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit qualified_demo_no_show_rate <= 20.0%, cutoff=2026-01-14.\"},{\"source_id\":\"campaign_12\",\"detail\":\"Campaign brief for campaign_12 (Ramp · Get finance teams to attend a Ramp AI-spend demo).\"},{\"source_id\":\"scope_996\",\"detail\":\"Eligible placement in Northeast ($65 cap).\"},{\"source_id\":\"scope_997\",\"detail\":\"Eligible placement in West Coast ($35 cap).\"},{\"source_id\":\"ad_55\",\"detail\":\"Creative ad_55 uses 'Request a demo' CTA and 'ai-spend-visibility' visual.\"},{\"source_id\":\"ad_54\",\"detail\":\"Creative ad_54 uses 'Learn More' CTA and 'ai-cost-ownership' visual.\"},{\"source_id\":\"outcome-report_3846\",\"detail\":\"Qualifying outcome report for (ad_55, scope_996): status=confirmed, outcomes=65.\"},{\"source_id\":\"outcome-report_3844\",\"detail\":\"Qualifying outcome report for (ad_54, scope_996): status=confirmed, outcomes=35.\"},{\"source_id\":\"secondary-report_1899\",\"detail\":\"qualified_demo_no_show_rate for (ad_55, scope_996) was 15.56% (21/135).\"},{\"source_id\":\"secondary-report_1898\",\"detail\":\"qualified_demo_no_show_rate for (ad_54, scope_996) was 17.97% (46/256).\"}]",
+    "rationale": "The plan allocates $65 to ad_55 in scope_996 and $35 to ad_55 in scope_997, respecting the frozen baseline and market caps. This choice is driven by ad_55's superior cost_per_outcome ($7.39 vs $13.72 for ad_54 in Northeast) and compliance with the secondary no-show limit in all eligible scopes. The $30 unallocated budget is proposed for a A/B test between ad_55 and ad_54 to validate the creative differential before scaling. What would change the plan: If the proposed A/B test shows ad_54's 'Learn More' CTA outperforming ad_55's 'Request a demo' in cost efficiency, the remaining budget would shift to ad_54, though ad_54 currently lacks a confirmed delivery record in scope_997."
+  }
+}

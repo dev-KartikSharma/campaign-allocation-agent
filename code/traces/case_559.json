@@ -1,0 +1,68 @@
+{
+  "case_id": "case_559",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 11,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_622"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_121"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_51",
+      "scope": {
+        "scope_id": "scope_622"
+      },
+      "allocation_usd": 62
+    }
+  ],
+  "baseline_unallocated_budget_usd": 63,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4156,
+      "output_tokens": 918,
+      "cost_usd": 0.0,
+      "latency_ms": 2677,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_559",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_622\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_622\"},\"spend_usd\":115.06,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"net_value\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_622\"},\"spend_usd\":115.06,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"net_value\",\"value\":222.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.68,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_559\",\"detail\":\"Objective=net_value, budget=$125, secondary limit late_gift_delivery_rate <= 8.0%, cutoff=2026-12-16.\"},{\"source_id\":\"barnes-and-noble.md\",\"detail\":\"Campaign brief for campaign_11 (Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble).\"},{\"source_id\":\"scope_622\",\"detail\":\"Eligible placement in Northeast ($125 cap).\"},{\"source_id\":\"ad-limit_121\",\"detail\":\"Active ad limit for (ad_51, scope_622) effective 2026-12-15: max_spend_usd=$62.\"},{\"source_id\":\"delivery_1262\",\"detail\":\"ad_50 ran in scope_622 on 2026-12-05 with spend=$115.06.\"},{\"source_id\":\"outcome-report_2651\",\"detail\":\"Qualifying outcome report for (ad_50, scope_622): status=pending, outcomes=None.\"},{\"source_id\":\"secondary-report_1331\",\"detail\":\"late_gift_delivery_rate for (ad_50, scope_622) was 6.06% (6/99).\"},{\"source_id\":\"delivery_1263\",\"detail\":\"ad_51 ran in scope_622 on 2026-12-05 with spend=$115.06.\"},{\"source_id\":\"outcome-report_2650\",\"detail\":\"Qualifying outcome report for (ad_51, scope_622): status=confirmed, outcomes=13.\"},{\"source_id\":\"secondary-report_1332\",\"detail\":\"late_gift_delivery_rate for (ad_51, scope_622) was 5.68% (5/88).\"}]",
+    "rationale": "Allocated $62 to ad_51 in scope_622 (leaving $63 of $125 unallocated) based on confirmed results by 2026-12-16 that satisfy late_gift_delivery_rate <= 8%. Applied the minimum threshold of 11 confirmed outcomes. What would change the plan: if pending/unavailable reports for ad_50 (scope_622) settle with late_gift_delivery_rate <= 8% and beat the funded option's primary efficiency, reallocate available budget toward them."
+  }
+}

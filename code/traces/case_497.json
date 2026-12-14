@@ -1,0 +1,68 @@
+{
+  "case_id": "case_497",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-02-08",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_581"
+    ],
+    "ineligible_scopes": [
+      "scope_582"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_581"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4703,
+      "output_tokens": 1798,
+      "cost_usd": 0.0,
+      "latency_ms": 5484,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_497",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_581\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_581\"},\"spend_usd\":680.48,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_581\"},\"spend_usd\":680.48,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_114\",\"element\":\"CTA / Verification Workflow\",\"proposed_change\":\"Adopt ad_114's superior post-publish verification performance for future testing\",\"reference\":\"Post-publish verification failure rate of 8.0% vs. ad_113's 10.0% cap\",\"reason\":\"ad_114 yields an 8.0% failure rate, safely under the 10.0% limit, whereas ad_113 sits exactly at the 10.0% cap (80/800 verified vs. 40/500 failed). Even though ad_113 has lower cost per outcome ($4.48 vs. $6.08), ad_114's lower failure rate reduces risk of losing qualified outcomes to verification rejections, which is critical for the client's cost-per-verified-outcome goal.\",\"source_id\":\"secondary-report_1268\"},{\"ad_variant_id\":null,\"element\":\"Video Length\",\"proposed_change\":\"Evaluate 35s video assets for longer-attention Northeast builders vs. 15s assets\",\"reference\":\"media/lovable/tools-that-fit-35s-1553684446562893.mp4 (used in ad_115) vs. media/lovable/tools-that-fit-15s-2671352843267916.mp4 (used in ad_113, ad_114, ad_116, ad_179, ad_180, ad_198, ad_199)\",\"reason\":\"Ad_115 uses a 35-second video while most other variants use the 15-second asset. There is no confirmed outcome data for ad_115 yet, so it's a candidate for creative testing to see if the longer video drives more 'verified first published working projects' among the eligible Northeast audience.\",\"source_id\":\"ad_115\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_497\",\"detail\":\"Objective=cost_per_outcome, budget=$145, secondary limit post_publish_verification_failure_rate <= 10.0%, cutoff=2026-02-08.\"},{\"source_id\":\"lovable.md\",\"detail\":\"Campaign brief for campaign_24 (Lovable · Get first-time builders to publish a working project), targeting Northeast US mobile iOS LinkedIn feed.\"},{\"source_id\":\"scope_581\",\"detail\":\"Eligible placement: US Northeast, LinkedIn feed, iOS mobile, New Lovable users with unpublished drafts, ages 25-44.\"},{\"source_id\":\"delivery_1198\",\"detail\":\"ad_113 ran in scope_581 on 2025-09-25 with spend=$680.48.\"},{\"source_id\":\"outcome-report_2506\",\"detail\":\"Qualifying outcome report for (ad_113, scope_581): status=confirmed, outcomes=152, cost_per_outcome=$4.48.\"},{\"source_id\":\"secondary-report_1267\",\"detail\":\"Post-publish verification failure rate for (ad_113, scope_581) was 10.0% (80/800), meeting the <= 10.0% limit exactly at the cap.\"},{\"source_id\":\"delivery_1199\",\"detail\":\"ad_114 ran in scope_581 on 2025-09-25 with spend=$680.48.\"},{\"source_id\":\"outcome-report_2508\",\"detail\":\"Qualifying outcome report for (ad_114, scope_581): status=confirmed, outcomes=112, cost_per_outcome=$6.08.\"},{\"source_id\":\"secondary-report_1268\",\"detail\":\"Post-publish verification failure rate for (ad_114, scope_581) was 8.0% (40/500), comfortably within the <= 10.0% limit.\"}]",
+    "rationale": "The frozen baseline allocates the full $145 to ad_113 in scope_581 because ad_113 achieves the lowest confirmed cost-per-outcome ($4.48 vs. $6.08) while still meeting the post-publish verification failure rate limit (10.0% <= 10.0%). ad_114 is a strong secondary candidate because its 8.0% failure rate leaves more headroom under the 10% cap, which matters when counting only verified first projects—each failure represents a lost qualified outcome that still incurred ad spend. Because ad_113's verification rate sits exactly at the limit, the plan is fragile to any slight uptick in failure rate; if ad_113's rate were confirmed above 10.0%, the budget would shift to ad_114. No $145 test slot remains (unallocated_budget_usd = 0) and the $300 testing allowance in the campaign brief does not apply to this specific $145 decision window."
+  }
+}

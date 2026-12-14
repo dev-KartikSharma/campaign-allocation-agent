@@ -1,0 +1,83 @@
+{
+  "case_id": "case_128",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_133"
+    ],
+    "ineligible_scopes": [
+      "scope_134"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_128"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_133"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6846,
+      "output_tokens": 1467,
+      "cost_usd": 0.0,
+      "latency_ms": 4876,
+      "guard_passed": false,
+      "guard_errors": [
+        "evidence_refs must cite case_128 or the campaign brief (campaign_02)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6895,
+      "output_tokens": 1652,
+      "cost_usd": 0.0,
+      "latency_ms": 5196,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_128",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"spend_usd\":814.87,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":91,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":5.49,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_145\",\"scope\":{\"scope_id\":\"scope_133\"},\"spend_usd\":814.87,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":154,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":null}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"Caption opening\",\"proposed_change\":\"Replace ad_09's opening with ad_145's proven copy: \\\"Check holiday pickup availability for this Apple Watch before you order.\\\"\",\"reason\":\"ad_145 yielded 154 confirmed outcomes compared to ad_09's 91 on the same budget and audience (scope_133). The specific value-add of verifying pickup availability addresses a core friction point for holiday shoppers and significantly improved conversion efficiency.\",\"reference\":\"\\\"Check holiday pickup availability for this Apple Watch before you order.\\\"\",\"source_id\":\"ad_145\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_128\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Caption opening: arm_01 used \\\"Apple Watch Series 12. Buy now & save 5% with Target Circle Card...\\\" while arm_02 used \\\"Check holiday pickup availability for this Apple Watch before you order.\\\"\"],\"held_fixed\":[\"Target Circle Card offer\",\"\\\"Shop Now\\\" CTA button\",\"Apple Watch Series 12 image (media/target/apple-watch-series-12-1413050974101019.jpg)\",\"scope_133 audience and placement\",\"$814.87 spend per arm\"],\"finding\":\"arm_02 (ad_145) generated 154 confirmed outcomes vs. arm_01 (ad_09)'s 91 outcomes. However, ad_09's late_gift_fulfillment_rate (5.49%) is confirmed to pass the <=6.0% limit, whereas ad_145's secondary metric is currently pending.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_128\",\"detail\":\"Objective: max_confirmed_outcomes, budget $125.00, deadline 2026-12-19, secondary limit late_gift_fulfillment_rate <= 6.0%.\"},{\"source_id\":\"target.md\",\"detail\":\"Campaign 02 (Target: Apple Gifts) focuses on maximizing net fulfilled Apple units for Twin Cities holiday shoppers within a $650 total budget.\"},{\"source_id\":\"ab-test_128\",\"detail\":\"Reported 2026-12-17; arm_02 (ad_145) showed superior primary outcomes (154 vs 91) but pending secondary fulfillment data.\"},{\"source_id\":\"outcome-report_1120\",\"detail\":\"Confirmed ad_09 achieved 91 qualifying outcomes in scope_133.\"},{\"source_id\":\"outcome-report_1122\",\"detail\":\"Confirmed ad_145 achieved 154 qualifying outcomes in scope_133.\"},{\"source_id\":\"secondary-report_621\",\"detail\":\"ad_09 late_gift_fulfillment_rate is 5.49% (35/637), meeting the <=6.0% limit.\"},{\"source_id\":\"secondary-report_622\",\"detail\":\"ad_145 late_gift_fulfillment_rate status is pending, preventing confirmation of limit compliance.\"},{\"source_id\":\"delivery_2024\",\"detail\":\"Peer ad_10 (Best Buy Garmin) in Twin Cities shows unavailable outcome/secondary data as of 2026-12-19.\"},{\"source_id\":\"ad_09\",\"detail\":\"Current baseline creative in the frozen plan; meets secondary limit but has lower primary outcome volume than ad_145.\"},{\"source_id\":\"ad_145\",\"detail\":\"Treatment creative with improved copy; higher outcome volume but currently blocked by pending secondary verification.\"}]",
+    "rationale": "The plan allocates the full $125 to ad_09 because it is the only variant with confirmed secondary metrics meeting the 6.0% late fulfillment limit. While ad_145's opening line demonstrated a significant 69.2% increase in primary outcomes, its secondary report is pending, creating operational risk. We recommend applying the proven ad_145 copy to the ad_09 template as a creative edit to test in the next flight. What would change the plan: if secondary-report_622 for ad_145 confirms a late_gift_fulfillment_rate <= 6.0%, ad_145 should be adopted as the primary variant for the next flight given its superior net fulfilled unit volume."
+  }
+}

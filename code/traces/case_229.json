@@ -1,0 +1,81 @@
+{
+  "case_id": "case_229",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-13",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-13",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1177"
+    ],
+    "ineligible_scopes": [
+      "scope_1178"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope": {
+        "scope_id": "scope_1177"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6021,
+      "output_tokens": 1163,
+      "cost_usd": 0.0,
+      "latency_ms": 6312,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] proposed arm='ad_21 (current control)' is a generic placeholder; name a concrete ad_id, copy/CTA quote, visual detail, or timestamp."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5272,
+      "output_tokens": 3175,
+      "cost_usd": 0.0,
+      "latency_ms": 51261,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_229",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1177\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1177\"},\"spend_usd\":1011.24,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1177\"},\"spend_usd\":1011.24,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"CTA and visual framing\",\"reference\":\"Peer ad_20 CTA 'Shop Now', image 'christmas-gifts-delivered-1155160400293009.jpg' (480x600)\",\"proposed_change\":\"Test a 'Shop Now' CTA on ad_21 (currently 'Learn More') and add a 'gifts delivered' end-frame visual inspired by peer ad_20's christmas-gifts-delivered image, while keeping ad_21's 6s Jeff video, scope_1177 audience, and Facebook feed placement fixed.\",\"reason\":\"Peer ad_20 (Lindt) uses a direct purchase-oriented CTA and a 'gifts delivered' visual that may drive higher intent among Christmas gift shoppers; ad_21's current 'Learn More' is exploratory. Peer audience overlaps (Greater London, Christmas gift shoppers) but peer outcomes are unavailable so treat as directional only.\",\"source_id\":\"ad_20\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_21 with CTA 'Learn More', video 'secret-santa-jeff-6s-1654608049659933.mp4'\",\"ad_21 variant with CTA 'Shop Now' (from peer ad_20), video 'secret-santa-jeff-6s-1654608049659933.mp4'\"],\"varied\":[\"CTA ('Learn More' vs 'Shop Now')\"],\"held_fixed\":[\"scope_1177 audience\",\"Facebook feed placement\",\"6s Jeff video asset\",\"spend per arm\"],\"decision_rule\":\"If the 'Shop Now' arm achieves CPO <= $8.03 (ad_21's confirmed baseline) and rejected_eligible_area_claim_rate <= 8%, scale the 'Shop Now' variant; otherwise retain ad_21 with 'Learn More'.\",\"estimated_cost_usd\":135,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_229\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit rejected_eligible_area_claim_rate <= 8.0%, cutoff=2026-12-13.\"},{\"source_id\":\"cadbury.md\",\"detail\":\"Campaign brief for campaign_04 (Cadbury · Secret Santa Postal Service); promotion closes 2026-12-20, testing allowance up to $320 of $640 total.\"},{\"source_id\":\"scope_1177\",\"detail\":\"Eligible placement in Greater London, iOS, Facebook feed, $135 cap.\"},{\"source_id\":\"delivery_2096\",\"detail\":\"Reference extract: peer ad_20 (Lindt) in scope_1176, Greater London, spend=$895.70, outcome_status=unavailable, qualifying_outcomes=null.\"},{\"source_id\":\"delivery_2093\",\"detail\":\"ad_21 ran in scope_1177 on 2026-12-02, spend=$1011.24.\"},{\"source_id\":\"outcome-report_4397\",\"detail\":\"ad_21 in scope_1177: confirmed outcomes=126, CPO=$8.03.\"},{\"source_id\":\"secondary-report_2143\",\"detail\":\"ad_21 rejected_eligible_area_claim_rate=4.0% (16/400), meets <=8% limit.\"},{\"source_id\":\"delivery_2094\",\"detail\":\"ad_23 ran in scope_1177 on 2026-12-02, spend=$1011.24.\"},{\"source_id\":\"outcome-report_4399\",\"detail\":\"ad_23 in scope_1177: confirmed outcomes=90, CPO=$11.24.\"},{\"source_id\":\"secondary-report_2144\",\"detail\":\"ad_23 rejected_eligible_area_claim_rate=5.77% (27/468), meets <=8% limit.\"},{\"source_id\":\"ad_20\",\"detail\":\"Peer creative ad_20 (Lindt): CTA='Shop Now', image='christmas-gifts-delivered-1155160400293009.jpg' (480x600).\"},{\"source_id\":\"ad_21\",\"detail\":\"Campaign creative ad_21: CTA='Learn More', video='secret-santa-jeff-6s-1654608049659933.mp4' (6s, 184.6 KB).\"},{\"source_id\":\"ad_23\",\"detail\":\"Campaign creative ad_23: CTA='Learn More', video='secret-santa-shushing-santa-10s-4489686971290814.mp4' (10s, 195.8 KB).\"}]",
+    "rationale": "Allocated $135 to ad_21 in scope_1177 (CPO $8.03, 126 confirmed claims, rejection rate 4.0%) because it outperforms ad_23 ($11.24 CPO, 90 claims) while both meet the <=8% rejection limit. Lindt (peer ad_20, delivery_2096) cannot set a concrete engagement target because its outcome_status is unavailable and qualifying_outcomes are null; only its $895.70 spend is observable. The proposed CTA test ('Shop Now' vs 'Learn More') is inspired by peer ad_20's 'Shop Now' CTA and 'christmas-gifts-delivered' image, but available_for_test_usd is $0 so the test cannot be funded from this case's budget. What would change the plan: if peer ad_20's outcome metrics become available, a concrete Lindt CPO benchmark could be set as the engagement target for the next creative test, and if additional test budget is freed from the $320 testing allowance, the proposed CTA comparison could be funded."
+  }
+}

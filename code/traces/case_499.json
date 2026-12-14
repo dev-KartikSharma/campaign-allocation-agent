@@ -1,0 +1,70 @@
+{
+  "case_id": "case_499",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-03-25",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_970",
+      "scope_971"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_393",
+      "ad-limit_395"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope": {
+        "scope_id": "scope_970"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5801,
+      "output_tokens": 1648,
+      "cost_usd": 0.0,
+      "latency_ms": 4750,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_499",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_970\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_970\"},\"spend_usd\":1212.64,\"qualifying_outcomes\":273,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_971\"},\"spend_usd\":1212.64,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":4.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_41\",\"element\":\"video_asset\",\"proposed_change\":\"Maintain current video asset 'fold8-keep-group-chats-1127073049896464.mp4' as it drives the lowest cost per retained order ($4.44) and meets the secondary return rate limit (7.94% < 10.0%).\",\"reference\":\"media/samsung/fold8-keep-group-chats-1127073049896464.mp4\",\"reason\":\"Confirmed performance in scope_970 outperforms ad_42 in scope_971 on cost efficiency ($4.44 vs $6.22).\",\"source_id\":\"delivery_1792\"},{\"ad_variant_id\":\"ad_42\",\"element\":\"video_asset\",\"proposed_change\":\"Hold allocation to $0 due to no remaining unallocated budget; monitor for potential reallocation if ad_41 inventory is exhausted before the 2026-03-29 limit update.\",\"reference\":\"media/samsung/fold8-quick-share-2640137879781161.mp4\",\"reason\":\"ad_42 is more expensive per outcome ($6.22) and has no available budget headroom in the frozen plan.\",\"source_id\":\"delivery_1793\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_499\",\"detail\":\"Objective is cost_per_outcome with $160 budget; secondary limit is eligible_fold8_return_rate <= 10.0%.\"},{\"source_id\":\"campaign_briefs/samsung.md\",\"detail\":\"Campaign focuses on Galaxy Z Fold8 switchers in CA/TX, emphasizing chat/file transfer ease.\"},{\"source_id\":\"ad-limit_393\",\"detail\":\"Active limit for ad_41 in scope_970 caps spend at $160 effective 2026-03-24.\"},{\"source_id\":\"ad-limit_395\",\"detail\":\"Active limit for ad_42 in scope_971 caps spend at $80 effective 2026-03-24.\"},{\"source_id\":\"delivery_1792\",\"detail\":\"ad_41 spend of $1212.64 yielded 273 outcomes in scope_970.\"},{\"source_id\":\"outcome-report_3765\",\"detail\":\"Confirmed 273 qualifying outcomes for ad_41 in scope_970.\"},{\"source_id\":\"secondary-report_1861\",\"detail\":\"Return rate for ad_41 is 7.94%, within the 10.0% limit.\"},{\"source_id\":\"delivery_1793\",\"detail\":\"ad_42 spend of $1212.64 yielded 195 outcomes in scope_971.\"},{\"source_id\":\"outcome-report_3767\",\"detail\":\"Confirmed 195 qualifying outcomes for ad_42 in scope_971.\"},{\"source_id\":\"secondary-report_1862\",\"detail\":\"Return rate for ad_42 is 4.88%, within the 10.0% limit.\"},{\"source_id\":\"ad-limit_394\",\"detail\":\"Future limit for ad_41 in scope_970 effective 2026-03-29 allows continued $160 spend.\"}]",
+    "rationale": "The $160 budget is fully allocated to ad_41 in scope_970 because it achieves the lowest confirmed cost per retained Fold8 switcher order ($4.44) while staying within the 10.0% secondary return rate limit. ad_42 is less efficient ($6.22 CPO) and the frozen baseline provides no unallocated funds to test it. The plan respects the active ad limit of $160 for ad_41 effective 2026-03-24. What would change the plan: If ad_41 inventory is exhausted before 2026-03-29 or if the 2026-03-29 limit increase allows for a new test slot, we could reallocate up to $80 to ad_42 to validate its higher but acceptable return rate (4.88%) against ad_41's 7.94%."
+  }
+}

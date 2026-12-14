@@ -1,0 +1,70 @@
+{
+  "case_id": "case_124",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-02-04",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_381"
+    ],
+    "ineligible_scopes": [
+      "scope_382"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_83"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_381"
+      },
+      "allocation_usd": 72
+    }
+  ],
+  "baseline_unallocated_budget_usd": 73,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5191,
+      "output_tokens": 2138,
+      "cost_usd": 0.0,
+      "latency_ms": 78756,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_124",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"allocation_usd\":72}]",
+    "unallocated_budget_usd": "73",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":383.05,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":454.85,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.48,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_114\",\"element\":\"CTA and copy emphasis\",\"proposed_change\":\"Keep the confirmed-performing CTA \\\"Learn More\\\" and the current video asset (tools-that-fit-15s-2671352843267916.mp4) unchanged; isolate any headline/eligibility copy changes to a separate test arm.\",\"reference\":\"CTA \\\"Learn More\\\" from ad_180 creative summary; ad_114 media tools-that-fit-15s-2671352843267916.mp4\",\"reason\":\"ad_114 has the only confirmed primary cost-per-outcome in this scope; changing multiple elements simultaneously would obscure which element drives the 9.10 USD efficiency.\",\"source_id\":\"ad_114\"},{\"ad_variant_id\":\"ad_113\",\"element\":\"Follow-up creative test eligibility\",\"proposed_change\":\"Do not commit a new creative revision for ad_113 yet; hold ad_113 at 0 USD in the next flight and re-evaluate after the primary outcome report settles, because the current cohort has a confirmed count of zero.\",\"reference\":\"outcome-report_1813: qualifying outcomes = 0 for ad_113 in scope_381\",\"reason\":\"Per the account note, a follow-up creative test for ad_113 is recommended only if the current cohort has a settled count of zero; the secondary failure rate (7.41%) is within the 10% limit, so the primary metric is the gating factor.\",\"source_id\":\"outcome-report_1813\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_114 with current CTA \\\"Learn More\\\" and video tools-that-fit-15s-2671352843267916.mp4 (control)\",\"ad_114 with revised front-loaded eligibility hook in headline and same CTA \\\"Learn More\\\" (treatment)\"],\"varied\":[\"headline / opening eligibility copy on ad_114\"],\"held_fixed\":[\"ad_114 CTA \\\"Learn More\\\"\",\"video asset tools-that-fit-15s-2671352843267916.mp4\",\"scope_381 Northeast LinkedIn mobile iOS 25-34 audience\",\"spend per arm = $36.50 (total $73)\",\"secondary limit post_publish_verification_failure_rate <= 10%\"],\"decision_rule\":\"Launch the treatment arm only if it produces a lower confirmed cost per verified first published working project than ad_114's $9.10 while keeping post_publish_verification_failure_rate <= 10%; otherwise retain ad_114 control.\",\"estimated_cost_usd\":73.0,\"available_for_test_usd\":73,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_124\",\"detail\":\"Objective cost_per_outcome, total budget $145, secondary limit <= 10%, as_of 2026-02-04; account note gates ad_113 creative test on settled zero outcomes.\"},{\"source_id\":\"lovable.md\",\"detail\":\"Campaign brief: target first-time US Northeast & West Coast builders publishing a working Lovable project; $600 total, up to $300 testing allowance, decision within three days of cutoff.\"},{\"source_id\":\"scope_381\",\"detail\":\"Eligible placement: US Northeast, LinkedIn feed, mobile iOS, age 25-34, max_spend $145.\"},{\"source_id\":\"ad-limit_83\",\"detail\":\"Active limit for ad_114 in scope_381: max_spend $72, effective 2026-02-03.\"},{\"source_id\":\"delivery_893\",\"detail\":\"ad_113 delivery in scope_381 on 2026-01-20, spend $383.05.\"},{\"source_id\":\"outcome-report_1813\",\"detail\":\"ad_113 qualifying outcomes = 0 (primary status unavailable).\"},{\"source_id\":\"secondary-report_962\",\"detail\":\"ad_113 post_publish_verification_failure_rate = 7.41% (48/648), meets <= 10% limit.\"},{\"source_id\":\"delivery_894\",\"detail\":\"ad_114 delivery in scope_381 on 2026-01-20, spend $454.85.\"},{\"source_id\":\"outcome-report_1811\",\"detail\":\"ad_114 qualifying outcomes = 50 (primary confirmed, cost per outcome = $9.10).\"},{\"source_id\":\"secondary-report_963\",\"detail\":\"ad_114 post_publish_verification_failure_rate = 7.48% (40/535), meets <= 10% limit.\"},{\"source_id\":\"ad_180\",\"detail\":\"Creative summary: ad_180 CTA = \\\"Learn More\\\" on video tools-that-fit-15s-2671352843267916.mp4 (same asset used by ad_114).\"}]",
+    "rationale": "The plan commits $72 to ad_114 in scope_381 (the only variant with a confirmed primary cost-per-outcome of $9.10 and a secondary failure rate of 7.48% within the 10% limit) and holds $73 unallocated for a single-variable creative test on ad_114's headline while freezing the CTA \"Learn More\" and the 15-second video asset. ad_113's zero settled outcomes and unavailable primary metric gate any new creative revision on ad_113 until its report clears. The proposed A/B test on ad_114 is fully funded within the $73 unallocated budget and respects the three-day decision deadline in the campaign brief. What would change the plan: if the ad_113 primary outcome report settles with qualifying outcomes > 0 and a cost-per-outcome below $9.10 while keeping the secondary rate <= 10%, reallocate from the ad_114 test into a combined flight that adds ad_113."
+  }
+}

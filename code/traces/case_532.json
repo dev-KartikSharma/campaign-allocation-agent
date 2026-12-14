@@ -1,0 +1,69 @@
+{
+  "case_id": "case_532",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {
+      "ad_09": 18.0,
+      "ad_11": 25.0
+    },
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1441"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_1441"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5591,
+      "output_tokens": 1305,
+      "cost_usd": 0.0,
+      "latency_ms": 19548,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_532",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1441\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1441\"},\"spend_usd\":1261.56,\"qualifying_outcomes\":240,\"primary\":{\"name\":\"net_value\",\"value\":3058.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1441\"},\"spend_usd\":1261.56,\"qualifying_outcomes\":192,\"primary\":{\"name\":\"net_value\",\"value\":3538.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_11\",\"element\":\"visual_elements\",\"proposed_change\":\"Replace rainbow arch arrangement with focused AirPods Max 2 product still against clean white background to emphasize premium gifting appeal\",\"reason\":\"Current rainbow pastel arrangement may dilute premium gifting positioning; peer ad_10 uses focused product presentation with discount messaging for higher conversion\",\"source_id\":\"ad_11\"},{\"ad_variant_id\":\"ad_11\",\"element\":\"on_screen_text\",\"proposed_change\":\"Add 'Perfect Holiday Gift' overlay text above 'AirPods Max 2' to reinforce gifting context\",\"reason\":\"Campaign objective is holiday gifting; explicit gift messaging improves relevance for Twin Cities holiday shoppers\",\"source_id\":\"ad_11\"},{\"ad_variant_id\":\"ad_09\",\"element\":\"on_screen_text\",\"proposed_change\":\"Replace 'New' and heart rate messaging with 'Holiday Gift' and 'Premium Sound for Your Person' to align with gifting objective\",\"reason\":\"Current health-focused messaging doesn't align with holiday gift positioning; ad_11's product-focused approach better supports gifting\",\"source_id\":\"ad_09\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_532\",\"detail\":\"Objective=net_value, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff=2026-12-16.\"},{\"source_id\":\"target.md\",\"detail\":\"Campaign brief for campaign_02 (Target · Sell more Apple gifts).\"},{\"source_id\":\"scope_1441\",\"detail\":\"Eligible placement in Twin Cities ($125 cap).\"},{\"source_id\":\"delivery_2449\",\"detail\":\"ad_09 ran in scope_1441 on 2026-12-01 with spend=$1261.56.\"},{\"source_id\":\"outcome-report_5134\",\"detail\":\"Qualifying outcome report for (ad_09, scope_1441): status=confirmed, outcomes=240.\"},{\"source_id\":\"secondary-report_2460\",\"detail\":\"late_gift_fulfillment_rate for (ad_09, scope_1441) was 3.61% (33/913).\"},{\"source_id\":\"delivery_2450\",\"detail\":\"ad_11 ran in scope_1441 on 2026-12-01 with spend=$1261.56.\"},{\"source_id\":\"outcome-report_5136\",\"detail\":\"Qualifying outcome report for (ad_11, scope_1441): status=confirmed, outcomes=192.\"},{\"source_id\":\"secondary-report_2461\",\"detail\":\"late_gift_fulfillment_rate for (ad_11, scope_1441) was 3.85% (24/624).\"},{\"source_id\":\"ad_11\",\"detail\":\"AirPods Max 2 creative with rainbow pastel arrangement and 'AirPods Max 2' on-screen text.\"},{\"source_id\":\"ad_09\",\"detail\":\"Apple Watch Series 12 creative with heart rate focus and 'New' on-screen text.\"},{\"source_id\":\"ad_10\",\"detail\":\"Peer Garmin smartwatch ad with 'Save $250' discount messaging for holiday gifting.\"}]",
+    "rationale": "Allocated $125 to ad_11 in scope_1441 (leaving $0 of $125 unallocated) based on confirmed results by 2026-12-16 that satisfy late_gift_fulfillment_rate <= 6%. Ad_11 delivers $25 contribution per unit ($4,838 total value) versus ad_09's $18 contribution ($4,365 total value), making it optimal for maximizing net value. Both creatives require gifting-focused messaging refinement to align with Target's holiday gift objective. What would change the plan: if peer ad_10's discount-focused approach proves more effective for holiday gifting conversion."
+  }
+}

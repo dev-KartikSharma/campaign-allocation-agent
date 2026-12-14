@@ -1,0 +1,68 @@
+{
+  "case_id": "case_466",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_562"
+    ],
+    "ineligible_scopes": [
+      "scope_563"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_562"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5628,
+      "output_tokens": 1314,
+      "cost_usd": 0.0,
+      "latency_ms": 16644,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_466",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_562\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_562\"},\"spend_usd\":809.28,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":198,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":7.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_562\"},\"spend_usd\":809.28,\"qualifying_outcomes\":153,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":153,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_11\",\"element\":\"visual_elements\",\"proposed_change\":\"Replace rainbow pastel arrangement with focused product hero shot\",\"reason\":\"ad_11's pastel rainbow arrangement may dilute product focus; ad_09's clean white background with heart rate sensor detail drove 29% more outcomes despite higher late fulfillment\",\"source_id\":\"ad_11\"},{\"ad_variant_id\":\"ad_11\",\"element\":\"on_screen_text\",\"proposed_change\":\"Add urgency messaging like 'Limited Holiday Stock' or 'Pickup Today'\",\"reason\":\"ad_09's 'New' and 'The most accurate heart rate sensing' drove higher conversion but 7% late rate; urgency messaging could improve speed without sacrificing quality\",\"source_id\":\"ad_09\"},{\"ad_variant_id\":\"ad_09\",\"element\":\"on_screen_text\",\"proposed_change\":\"Reduce technical detail to 'Accurate Heart Rate Sensing' and add 'Gift Ready'\",\"reason\":\"ad_09's detailed technical copy drove highest outcomes (198) but exceeded late fulfillment cap; simplifying while adding gift messaging could maintain volume within 6% limit\",\"source_id\":\"ad_09\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_466\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff=2026-12-20.\"},{\"source_id\":\"target.md\",\"detail\":\"Campaign brief for campaign_02 (Target · Sell more Apple gifts).\"},{\"source_id\":\"scope_562\",\"detail\":\"Eligible placement in Twin Cities (no scope cap cap).\"},{\"source_id\":\"delivery_1169\",\"detail\":\"ad_09 ran in scope_562 on 2026-12-09 with spend=$809.28.\"},{\"source_id\":\"outcome-report_2443\",\"detail\":\"Qualifying outcome report for (ad_09, scope_562): status=confirmed, outcomes=198.\"},{\"source_id\":\"secondary-report_1238\",\"detail\":\"late_gift_fulfillment_rate for (ad_09, scope_562) was 7.0% (49/700).\"},{\"source_id\":\"delivery_1170\",\"detail\":\"ad_11 ran in scope_562 on 2026-12-09 with spend=$809.28.\"},{\"source_id\":\"outcome-report_2445\",\"detail\":\"Qualifying outcome report for (ad_11, scope_562): status=confirmed, outcomes=153.\"},{\"source_id\":\"secondary-report_1239\",\"detail\":\"late_gift_fulfillment_rate for (ad_11, scope_562) was 4.0% (30/750).\"},{\"source_id\":\"ad_09\",\"detail\":\"Creative: Apple Watch Series 12 with heart rate sensor detail, on-screen text 'New', 'The most accurate heart rate sensing in a wearable.', '62 bpm', 'WATCH SERIES 12'.\"},{\"source_id\":\"ad_11\",\"detail\":\"Creative: AirPods Max 2 in rainbow pastel arrangement, on-screen text 'AirPods Max 2'.\"},{\"source_id\":\"ad_10\",\"detail\":\"Peer creative: Garmin smartwatch with 'Save $250' text, holiday ornaments, blue background.\"}]",
+    "rationale": "Allocated $125 to ad_11 in scope_562 (leaving $0 of $125 unallocated) based on confirmed results by 2026-12-20 that satisfy late_gift_fulfillment_rate <= 6%. ad_11 achieved 153 confirmed outcomes at 4% late fulfillment, meeting the secondary constraint, while ad_09's 198 outcomes exceeded the 6% late fulfillment cap. What would change the plan: if ad_11's creative elements prove insufficient to maintain volume, testing simplified technical copy with urgency messaging could improve outcomes while staying within the late fulfillment limit."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "case_id": "case_112",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_204"
+    ],
+    "ineligible_scopes": [
+      "scope_205"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_112"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_172",
+      "scope": {
+        "scope_id": "scope_204"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7737,
+      "output_tokens": 1741,
+      "cost_usd": 0.0,
+      "latency_ms": 5639,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] arm='ad_85' not in ['arm_01', 'arm_02'] for ab-test_112.",
+        "comparisons[0] arm='ad_172' not in ['arm_01', 'arm_02'] for ab-test_112.",
+        "creative_recommendations[1] unknown or post-cutoff source_id='creative_summaries.ad_172'.",
+        "evidence_refs must cite case_112 or the campaign brief (campaign_19)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7882,
+      "output_tokens": 2052,
+      "cost_usd": 0.0,
+      "latency_ms": 7040,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_112",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_172\",\"scope\":{\"scope_id\":\"scope_204\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_172\",\"scope\":{\"scope_id\":\"scope_204\"},\"spend_usd\":863.12,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":8.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_204\"},\"spend_usd\":863.12,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_172\",\"element\":\"caption opening line and CTA button\",\"proposed_change\":\"Keep ad_172's treatment caption opening (\\\"Check delivery for your PIN code before browsing the first-order offer.\\\") and \\\"Learn More\\\" button, and test it against ad_85's control opening (\\\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…\\\") with \\\"Shop Now\\\" button in scope_204 (Hyderabad, new Flipkart app shoppers, iOS, en-IN, 25-34).\",\"reference\":\"ab-test_112 arm_01 (ad_85) vs arm_02 (ad_172) copy/CTA\",\"reason\":\"arm_02 (ad_172) drove 224 qualifying outcomes at cost_per_outcome=3.85 USD vs 112 at 7.71 USD for arm_01 (ad_85), a ~50% cost reduction, while both arms met the secondary limit.\",\"source_id\":\"ab-test_112\"},{\"ad_variant_id\":\"ad_172\",\"element\":\"CTA button label\",\"proposed_change\":\"Repeat the \\\"Learn More\\\" CTA on other eligible first-order creatives (e.g., ad_87 with CTA \\\"See first-order offer\\\") targeting the same Hyderabad new-shopper audience to validate whether the softer CTA lift is specific to ad_172's caption or generalizes.\",\"reference\":\"ad_87 CTA \\\"See first-order offer\\\"\",\"reason\":\"ad_172's \\\"Learn More\\\" button outperformed ad_85's \\\"Shop Now\\\"; testing \\\"Learn More\\\" on ad_87 checks whether the CTA effect is creative-specific.\",\"source_id\":\"ad_87\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_112\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Opening caption line: arm_01 = \\\\\\\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…\\\\\\\"; arm_02 = \\\\\\\"Check delivery for your PIN code before browsing the first-order offer.\\\\\\\"\",\"CTA button: arm_01 = \\\\\\\"Shop Now\\\\\\\"; arm_02 = \\\\\\\"Learn More\\\\\\\"\"],\"held_fixed\":[\"audience eligibility (New Flipkart app shoppers checking PIN-code delivery, Hyderabad, iOS, en-IN, 25-34)\",\"platform and placement (Google display, google_display)\",\"delivery dates (2026-07-25)\",\"media asset (media/flipkart/apparel-first-order-2747340085716616.jpg)\",\"offer (first-order offer, serviceable pin codes)\",\"original body copy\",\"total arm spend ($863.12 each)\"],\"finding\":\"arm_01 (ad_85): cost_per_outcome=7.71 USD (112 outcomes / $863.12), first_order_delivery_failure_rate=9.09% (55/605, passed ≤10%). arm_02 (ad_172): cost_per_outcome=3.85 USD (224 outcomes / $863.12), first_order_delivery_failure_rate=8.85% (80/904, passed ≤10%). The treatment caption + CTA reduced cost per outcome by ~50%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_112\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit first_order_delivery_failure_rate ≤10%, cutoff=2026-11-20.\"},{\"source_id\":\"campaign_19\",\"detail\":\"Campaign brief: Flipkart · Turn a Flipkart app visit into a first order, total budget USD 670, testing allowance up to USD 330, decision within 3 days of reporting cutoff.\"},{\"source_id\":\"scope_204\",\"detail\":\"Eligible placement: Hyderabad, new Flipkart app shoppers, Google display, mobile iOS, en-IN, 25-34, max spend $120.\"},{\"source_id\":\"ab-test_112\",\"detail\":\"Completed A/B test reported 2026-08-03: arm_01 (ad_85, delivery_640) vs arm_02 (ad_172, delivery_641), both in scope_204 on 2026-07-25, equal spend $863.12.\"},{\"source_id\":\"outcome-report_1338\",\"detail\":\"Qualifying outcomes for ad_172 in scope_204: 224 (confirmed).\"},{\"source_id\":\"outcome-report_1336\",\"detail\":\"Qualifying outcomes for ad_85 in scope_204: 112 (confirmed).\"},{\"source_id\":\"secondary-report_735\",\"detail\":\"first_order_delivery_failure_rate for ad_172 in scope_204: 8.85% (80/904).\"},{\"source_id\":\"secondary-report_734\",\"detail\":\"first_order_delivery_failure_rate for ad_85 in scope_204: 9.09% (55/605).\"},{\"source_id\":\"ad_172\",\"detail\":\"Treatment creative with \\\\\\\"Learn More\\\\\\\" CTA and PIN-code-check opening line; media asset media/flipkart/apparel-first-order-2747340085716616.jpg.\"},{\"source_id\":\"ad_87\",\"detail\":\"Peer creative in same campaign with CTA \\\\\\\"See first-order offer\\\\\\\" and identical media asset; candidate for CTA transfer test.\"},{\"source_id\":\"ad_91\",\"detail\":\"Peer creative (Meesho) with CTA \\\\\\\"Shop Now\\\\\\\", media asset media/meesho/first-order-offer-953573607005202.jpg; delivery_1984 in Hyderabad confirmed 154 outcomes, secondary status unavailable.\"}]",
+    "rationale": "The frozen plan allocates the full $120 to ad_172 in scope_204 because arm_02 of ab-test_112 showed a ~50% lower cost per outcome (3.85 vs 7.71 USD) with both arms meeting the ≤10% delivery-failure limit. We can claim the PIN-code-check opening caption + \"Learn More\" CTA combination as the driver of the improvement, but the two changed elements were varied together so the lift cannot be attributed to one edit alone; to isolate it, hold the new caption fixed and A/B the CTA (\"Learn More\" vs \"Shop Now\"). The result is repeatable in Hyderabad on ad_87 (same media asset, CTA \"See first-order offer\") and in other eligible new-shopper scopes, but cannot be generalized to Pune/Android (scope_205 ineligible) or to peer Meesho audiences (secondary unavailable on ad_91 deliveries). What would change the plan: a follow-up CTA-only test isolating \"Learn More\" vs \"Shop Now\" on ad_172, or new secondary data on ad_91 confirming delivery-failure rates ≤10% before transferring the CTA to peer-facing scopes."
+  }
+}

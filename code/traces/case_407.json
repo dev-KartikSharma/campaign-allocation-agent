@@ -1,0 +1,68 @@
+{
+  "case_id": "case_407",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-18",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1279"
+    ],
+    "ineligible_scopes": [
+      "scope_1280"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_1279"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4122,
+      "output_tokens": 1675,
+      "cost_usd": 0.0,
+      "latency_ms": 5312,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_407",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1279\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1279\"},\"spend_usd\":686.49,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"net_value\",\"value\":1315.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1279\"},\"spend_usd\":686.49,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"net_value\",\"value\":1315.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"visual\",\"proposed_change\":\"Switch video asset to 'calico-critters-country-home-1589523562945412.mp4' to comply with 'Country Home play-focused creative' placement approval requirement, while retaining the 'Shop Now' CTA.\",\"reference\":\"ad_51 video asset 'calico-critters-country-home-1589523562945412.mp4' and CTA 'Shop Now'\",\"reason\":\"The client explicitly states that placement approval requires the shipped creative to use Country Home play-focused creative. ad_50 uses the Cozy Cottage video asset, which does not meet this requirement. ad_51 already uses the Country Home video asset and has confirmed performance meeting the secondary limit.\",\"source_id\":\"ad_51\"},{\"ad_variant_id\":null,\"element\":\"copy\",\"proposed_change\":\"Add a delivery promise callout (e.g., 'Ships in time for gifting') to target late gift shoppers while monitoring late_gift_delivery_rate.\",\"reference\":\"secondary-report_2264 shows ad_51 has a lower late_gift_delivery_rate (4.92%) compared to ad_50 (5.77%)\",\"reason\":\"The question asks if a delivery promise callout would help late gift shoppers. ad_51's lower late delivery rate suggests that the Country Home creative or associated logistics may already perform better for timely delivery. Adding an explicit callout could further convert late shoppers without exceeding the 8% limit.\",\"source_id\":\"secondary-report_2264\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_51 (Country Home video + 'Shop Now' CTA, no delivery callout)\",\"ad_51 + Delivery Promise Callout (Country Home video + 'Shop Now' CTA + 'Ships in time for gifting')\"],\"varied\":[\"Presence of delivery promise callout in on-screen text/overlay\"],\"held_fixed\":[\"Video asset: calico-critters-country-home-1589523562945412.mp4\",\"CTA: 'Shop Now'\",\"Scope: scope_1279 (US Northeast, iPadOS, 55+)\",\"Objective: net_value\"],\"decision_rule\":\"Adopt the callout variant if late_gift_delivery_rate remains <= 8.0% and net_value is non-inferior to ad_51 baseline by $50.\",\"estimated_cost_usd\":null,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_407\",\"detail\":\"Question specifies placement approval requires Country Home play-focused creative; asks about delivery promise callout for late gift shoppers.\"},{\"source_id\":\"ad_51\",\"detail\":\"Uses video 'calico-critters-country-home-1589523562945412.mp4' and CTA 'Shop Now'; confirmed outcomes=77, net_value=$1315.51.\"},{\"source_id\":\"secondary-report_2264\",\"detail\":\"ad_51 late_gift_delivery_rate is 4.92% (21/427), which meets the <= 8.0% limit.\"},{\"source_id\":\"ad_50\",\"detail\":\"Uses video 'calico-critters-cozy-cottage-1540755104503237.mp4' and CTA 'Shop now'; confirmed outcomes=77, net_value=$1315.51.\"},{\"source_id\":\"secondary-report_2263\",\"detail\":\"ad_50 late_gift_delivery_rate is 5.77% (21/364), which meets the <= 8.0% limit but is higher than ad_51.\"},{\"source_id\":\"barnes-and-noble.md\",\"detail\":\"Campaign brief defines success as retained eligible playset orders and requires shipping to eligible delivery areas.\"}]",
+    "rationale": "The plan funds ad_50 as per the frozen baseline because it is the only variant with confirmed allocations in the deterministic plan, but it fails the client's specific 'Country Home' creative requirement. ad_51 meets the Country Home requirement and has a superior late_gift_delivery_rate (4.92% vs 5.77%), making it the correct creative to ship once the placement review is satisfied. No budget is available for testing a delivery callout, so that element remains a proposed creative addition rather than a funded experiment."
+  }
+}

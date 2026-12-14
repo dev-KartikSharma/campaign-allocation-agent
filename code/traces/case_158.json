@@ -1,0 +1,69 @@
+{
+  "case_id": "case_158",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {
+      "ad_123": 22.0,
+      "ad_124": 25.0
+    },
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1387"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_1387"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3929,
+      "output_tokens": 1074,
+      "cost_usd": 0.0,
+      "latency_ms": 2677,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_158",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1387\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1387\"},\"spend_usd\":996.93,\"qualifying_outcomes\":220,\"primary\":{\"name\":\"net_value\",\"value\":3843.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.13,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1387\"},\"spend_usd\":996.93,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"value\":3403.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_158\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-17.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 (Bose · Sell the Bose Coastal Collection before it sells out).\"},{\"source_id\":\"scope_1387\",\"detail\":\"Eligible placement in New York ($155 cap).\"},{\"source_id\":\"delivery_2383\",\"detail\":\"ad_123 ran in scope_1387 on 2026-05-31 with spend=$996.93.\"},{\"source_id\":\"outcome-report_5002\",\"detail\":\"Qualifying outcome report for (ad_123, scope_1387): status=confirmed, outcomes=220.\"},{\"source_id\":\"secondary-report_2394\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_1387) was 5.13% (44/858).\"},{\"source_id\":\"delivery_2384\",\"detail\":\"ad_124 ran in scope_1387 on 2026-05-31 with spend=$996.93.\"},{\"source_id\":\"outcome-report_5004\",\"detail\":\"Qualifying outcome report for (ad_124, scope_1387): status=confirmed, outcomes=176.\"},{\"source_id\":\"secondary-report_2395\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_1387) was 4.17% (30/720).\"}]",
+    "rationale": "Allocated $155 to ad_123 in scope_1387 (leaving $0 of $155 unallocated) based on confirmed results by 2026-06-17 that satisfy coastal_collection_return_rate <= 8%."
+  }
+}

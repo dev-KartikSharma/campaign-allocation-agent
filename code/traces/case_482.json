@@ -1,0 +1,70 @@
+{
+  "case_id": "case_482",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-22",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_574"
+    ],
+    "ineligible_scopes": [
+      "scope_575"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_113"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_574"
+      },
+      "allocation_usd": 67
+    }
+  ],
+  "baseline_unallocated_budget_usd": 68,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6384,
+      "output_tokens": 2637,
+      "cost_usd": 0.0,
+      "latency_ms": 8591,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_482",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"allocation_usd\":67}]",
+    "unallocated_budget_usd": "68",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"spend_usd\":540.0,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_574\"},\"spend_usd\":454.72,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"CTA\",\"proposed_change\":\"Switch the ad_102 delivery from its current null/omitted CTA to the 'Learn More' CTA already used on ad_106's tiramisu teas batch.\",\"reference\":\"ad_106 CTA='Learn More'\",\"reason\":\"ad_102 has a settled count of zero qualified outcomes, so the account rule mandates a follow-up creative test. Since ad_106 (a sibling delivery of the same campaign creative assets) uses 'Learn More' as its only CTA, borrowing that exact CTA is the simplest concrete change to test whether a clear next-step label recovers the 0-outcome delivery.\",\"source_id\":\"ad_106\"},{\"ad_variant_id\":\"ad_102\",\"element\":\"on-screen text / visual composition\",\"proposed_change\":\"Restructure ad_102's single-image media 'media/chagee/tiramisu-teas-1-1714832280077078-01.jpg' to mirror the three-panel layout that ad_106 uses across 'media/chagee/tiramisu-teas-2-1891550318706123-01.jpg' through '-03.jpg', front-loading the featured-drink callout on the first panel.\",\"reference\":\"ad_106 visual sequence 01→02→03 (3 panels, 'Learn More')\",\"reason\":\"ad_102 is a single-image card; peer-adjacent batch ad_106 uses a 3-image carousel with a 'Learn More' CTA. Testing the carousel + CTA combo against ad_102's single card is a concrete, comparable next creative test given ad_102's zero-outcome state.\",\"source_id\":\"ad_106\"},{\"ad_variant_id\":\"ad_101\",\"element\":\"CTA\",\"proposed_change\":\"Retain ad_101's current image 'media/chagee/tiramisu-teas-1-1714832280077078-02.jpg' as the winning asset; no creative change to ad_101 — it is the funded, confirmed delivery.\",\"reference\":\"ad_101 image 02 (single panel, null CTA)\",\"reason\":\"ad_101 confirmed 48 qualifying outcomes at $11.25 cost_per_outcome with a 5.94% cancellation rate, so it stays as the committed baseline.\",\"source_id\":\"ad_101\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_102 baseline: single image 'media/chagee/tiramisu-teas-1-1714832280077078-01.jpg' with null CTA (current 0-outcome delivery)\",\"ad_102 test: 3-panel sequence 'media/chagee/tiramisu-teas-2-1891550318706123-01.jpg' → '...-02.jpg' → '...-03.jpg' with 'Learn More' CTA (borrowed from ad_106)\"],\"varied\":[\"creative layout (single card vs. 3-panel carousel)\",\"CTA (null vs. 'Learn More')\"],\"held_fixed\":[\"scope_574 Los Angeles audience, Google Display mobile iOS\",\"featured tiramisu-drink offer\",\"paid_pickup_cancellation_rate guardrail <= 8%\",\"spend per arm from $68 unallocated pool\"],\"decision_rule\":\"Adopt the test arm for ad_102's next flight if it produces >0 qualifying outcomes AND paid_pickup_cancellation_rate stays <= 8%; otherwise revert to baseline or kill ad_102 and reallocate to ad_101.\",\"estimated_cost_usd\":68,\"available_for_test_usd\":68,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_482\",\"detail\":\"As-of 2026-07-22; $135 budget; objective cost_per_outcome; secondary limit paid_pickup_cancellation_rate <= 8%; asks for proposed test and creative recommendation.\"},{\"source_id\":\"campaign_briefs/chagee.md\",\"detail\":\"Campaign_22 sells featured matcha & Da Hong Pao oolong tiramisu teas; success = one fulfilled paid featured-drink order deduped by order ID.\"},{\"source_id\":\"scope_574\",\"detail\":\"Eligible Los Angeles scope, $135 max, Google Display mobile iOS, age 35–44.\"},{\"source_id\":\"ad-limit_113\",\"detail\":\"Active ceiling: ad_101 in scope_574 max_spend_usd $67, effective 2026-07-21.\"},{\"source_id\":\"delivery_1188\",\"detail\":\"ad_101 spent $540.00 in scope_574.\"},{\"source_id\":\"outcome-report_2482\",\"detail\":\"ad_101 confirmed 48 qualifying outcomes.\"},{\"source_id\":\"secondary-report_1257\",\"detail\":\"ad_101 paid_pickup_cancellation_rate 5.94% (18/303), meets <= 8%.\"},{\"source_id\":\"delivery_1187\",\"detail\":\"ad_102 spent $454.72 in scope_574.\"},{\"source_id\":\"outcome-report_2484\",\"detail\":\"ad_102 qualifying outcomes = 0, primary status = unavailable.\"},{\"source_id\":\"secondary-report_1256\",\"detail\":\"ad_102 paid_pickup_cancellation_rate 5.56% (18/324), meets <= 8%.\"},{\"source_id\":\"ad_102\",\"detail\":\"Creative uses single image 'media/chagee/tiramisu-teas-1-1714832280077078-01.jpg' with null headline, body, and CTA.\"},{\"source_id\":\"ad_106\",\"detail\":\"Sibling campaign creative: 3-image batch '.../tiramisu-teas-2-1891550318706123-01.jpg' through '-03.jpg' with CTA='Learn More'.\"},{\"source_id\":\"ad_105\",\"detail\":\"Peer ad (Gong Cha Vietnam) in Ho Chi Minh City (delivery_740) and Hanoi (delivery_741); both outcome/secondary unavailable. Not comparable to US LA/OC markets.\"},{\"source_id\":\"delivery_740\",\"detail\":\"Peer ad_105 in scope_277 (Ho Chi Minh City), outcome unavailable — no usable numeric comparison for this case.\"}]",
+    "rationale": "The frozen baseline funds $67 to ad_101 in scope_574 (its confirmed $11.25 cost_per_outcome and 5.94% cancellation rate clear the <= 8% guardrail) and leaves $68 unallocated; because ad_102's settled count is zero, the account rule mandates a creative follow-up test for ad_102, which is proposed as a single concrete A/B: replace ad_102's null-CTA single card with the 'Learn More' CTA and 3-panel layout already running on sibling ad_106. The $68 unallocated pool covers the proposed test and fits the two-day decision window before the next pickup promotion. Peer ad_105 (Gong Cha Vietnam) has unavailable outcomes and a non-comparable audience/market, so it is cited for transparency but not used as an arm. What would change the plan: if ad_102's outcome-report_2484 settles with qualifying outcomes > 0 while paid_pickup_cancellation_rate stays <= 8%, the proposed creative test is unnecessary and the $68 unallocated could be redirected to ad_101 or held; if ad_102's secondary rate breaches 8%, kill ad_102 entirely regardless of creative."
+  }
+}

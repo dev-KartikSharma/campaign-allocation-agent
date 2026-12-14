@@ -1,0 +1,86 @@
+{
+  "case_id": "case_377",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-06",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1266"
+    ],
+    "ineligible_scopes": [
+      "scope_1267"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_1266"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6569,
+      "output_tokens": 1226,
+      "cost_usd": 0.0,
+      "latency_ms": 12334,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='cpo_comparison_ad12_vs_ad13'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6651,
+      "output_tokens": 1258,
+      "cost_usd": 0.0,
+      "latency_ms": 13757,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='cpo_comparison_ad12_vs_ad13'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_377",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1266\"},\"spend_usd\":1414.72,\"qualifying_outcomes\":256,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"spend_usd\":1414.72,\"qualifying_outcomes\":320,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"offer framing inspired by peer creative\",\"proposed_change\":\"Test adapting the incentive/framing cue from peer ad_17 (trying Dunkin's $6 Meal Deal) on ad_13 while keeping ad_13's audience, placement, and CTA (Install Now) fixed.\",\"reason\":\"Peer ad_17 provides a testable creative angle; treat peer metrics only as directional unless audience, goal, and measurement window match.\",\"source_id\":\"ad_17\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_377\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff=2026-06-06.\"},{\"source_id\":\"starbucks.md\",\"detail\":\"Campaign brief for campaign_03 (Starbucks · From ad click to first app order).\"},{\"source_id\":\"scope_1266\",\"detail\":\"Eligible placement in Seattle ($130 cap).\"},{\"source_id\":\"delivery_2216\",\"detail\":\"ad_12 ran in scope_1266 on 2026-05-26 with spend=$1414.72.\"},{\"source_id\":\"outcome-report_4657\",\"detail\":\"Qualifying outcome report for (ad_12, scope_1266): status=confirmed, outcomes=256.\"},{\"source_id\":\"secondary-report_2246\",\"detail\":\"seven_day_uninstall_rate for (ad_12, scope_1266) was 7.69% (60/780).\"},{\"source_id\":\"delivery_2215\",\"detail\":\"ad_13 ran in scope_1266 on 2026-05-26 with spend=$1414.72.\"},{\"source_id\":\"outcome-report_4655\",\"detail\":\"Qualifying outcome report for (ad_13, scope_1266): status=confirmed, outcomes=320.\"},{\"source_id\":\"secondary-report_2245\",\"detail\":\"seven_day_uninstall_rate for (ad_13, scope_1266) was 6.52% (39/598).\"},{\"source_id\":\"ad_17\",\"detail\":\"Peer creative ad_17 (None).\"}]",
+    "rationale": "Allocated $130 to ad_13 in scope_1266 (leaving $0 of $130 unallocated) based on confirmed results by 2026-06-06 that satisfy seven_day_uninstall_rate <= 10%. ad_13 achieved lower cost per outcome ($4.42 vs $5.53) and better secondary metric (6.52% vs 7.69% uninstall rate). Peer ad_17's 'trying Dunkin's $6 Meal Deal' framing from delivery_2218 suggests testing incentive-based messaging on ad_13. What would change the plan: if delivery_2218's peer metrics prove directly transferable to Starbucks audience and goal."
+  }
+}

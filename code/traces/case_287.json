@@ -1,0 +1,70 @@
+{
+  "case_id": "case_287",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-23",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1216",
+      "scope_1217"
+    ],
+    "ineligible_scopes": [
+      "scope_1215",
+      "scope_1218"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1216"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4406,
+      "output_tokens": 1746,
+      "cost_usd": 0.0,
+      "latency_ms": 6033,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_287",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1216\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1216\"},\"spend_usd\":331.12,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1217\"},\"spend_usd\":331.12,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_72\",\"element\":\"cta\",\"proposed_change\":\"Change CTA from 'Learn more' to 'Get Store Code'\",\"reference\":\"ad_72 cta: 'Learn more'\",\"reason\":\"The campaign objective is driving in-store purchases via campaign codes. 'Learn more' is a passive CTA that does not clearly signal the next step of obtaining a code for verification. A more direct CTA aligns with the success event of a verified in-store purchase.\",\"source_id\":\"ad_72\"},{\"ad_variant_id\":null,\"element\":\"headline\",\"proposed_change\":\"Add specific headline: 'Visit [Parbhani/Nashik] Amul Parlour: Buy & Get Code'\",\"reference\":\"Current headline is null for all creatives\",\"reason\":\"None of the creative summaries (ad_71, ad_72, ad_73, ad_74, ad_167, ad_188) have a defined headline. Adding a clear, location-specific headline reduces ambiguity and directs users to the local parlour, supporting the 'directions' audience segment.\",\"source_id\":\"case_287\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_72 (Control: Parbhani Parlour image, CTA 'Learn more')\",\"ad_72_v2 (Variant: Parbhani Parlour image, CTA 'Get Store Code')\"],\"varied\":[\"CTA text ('Learn more' vs 'Get Store Code')\"],\"held_fixed\":[\"Targeting (scope_1216: Parbhani, iOS, en-IN, directions seekers)\",\"Creative Image (media/amul/parbhani-parlour-1705825387657865.jpg)\"],\"decision_rule\":\"Prefer variant with lower cost_per_outcome; if tie, prefer lower invalid_campaign_code_rate.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_287\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit invalid_campaign_code_rate <= 10.0%, cutoff=2026-05-23.\"},{\"source_id\":\"amul.md\",\"detail\":\"Campaign brief for campaign_16 (Amul · Bring people to a new Amul parlour).\"},{\"source_id\":\"scope_1216\",\"detail\":\"Eligible placement in Parbhani ($150 cap). ad_72 is the active variant here.\"},{\"source_id\":\"scope_1217\",\"detail\":\"Eligible placement in Nashik ($150 cap). ad_71 is the active variant here, but no budget allocated in this round.\"},{\"source_id\":\"delivery_2151\",\"detail\":\"Reference extract for ad_72 performance context.\"},{\"source_id\":\"outcome-report_4511\",\"detail\":\"Qualifying outcome report for (ad_72, scope_1216): status=confirmed, outcomes=60.\"},{\"source_id\":\"secondary-report_2191\",\"detail\":\"invalid_campaign_code_rate for (ad_72, scope_1216) was 7.5% (12/160).\"},{\"source_id\":\"outcome-report_4513\",\"detail\":\"Qualifying outcome report for (ad_71, scope_1217): status=confirmed, outcomes=44.\"},{\"source_id\":\"secondary-report_2192\",\"detail\":\"invalid_campaign_code_rate for (ad_71, scope_1217) was 7.69% (19/247).\"},{\"source_id\":\"ad_72\",\"detail\":\"Creative summary: CTA is 'Learn more', image is parbhani-parlour-1705825387657865.jpg.\"}]",
+    "rationale": "The past campaign report (delivery_2151) provides a usable benchmark because ad_72 in Parbhani achieved a lower cost per outcome ($5.52) compared to ad_71 in Nashik ($7.53), while both remained within the 10% invalid code rate limit. The full $150 budget is allocated to ad_72 in scope_1216 to maximize efficiency based on this superior historical performance. No peer deliveries were available for cross-client validation. What would change the plan: If ad_71's performance in Nashik improved significantly in subsequent data or if the secondary limit for ad_72 breached the 10% threshold in new data, budget would be rebalanced or paused."
+  }
+}

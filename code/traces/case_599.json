@@ -1,0 +1,81 @@
+{
+  "case_id": "case_599",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-09",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1358"
+    ],
+    "ineligible_scopes": [
+      "scope_1359"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_1358"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3381,
+      "output_tokens": 1462,
+      "cost_usd": 0.0,
+      "latency_ms": 4627,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='none'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3425,
+      "output_tokens": 1438,
+      "cost_usd": 0.0,
+      "latency_ms": 4121,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_599",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1358\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1358\"},\"spend_usd\":581.98,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.68,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1358\"},\"spend_usd\":581.98,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":8.2,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_58\",\"element\":\"text_proof\",\"proposed_change\":\"Ensure the visible creative copy leads with calendar-first text proof (e.g., specific launch date) and strictly removes any checklist items to comply with the placement review requirement.\",\"reference\":\"Campaign requirement: \\\"calendar-first text proof with no checklist\\\"\",\"reason\":\"Ad_58 is the funded variant. The client asks what to keep visible under the placement review constraint, which mandates calendar-first proof without checklists.\",\"source_id\":\"case_599\"},{\"ad_variant_id\":\"ad_58\",\"element\":\"instructional_pointer\",\"proposed_change\":\"The instruction should point to the preview and explicitly state that the announcement must be confirmed live on both assigned channels, aligning with the success metric definition.\",\"reference\":\"Success event: \\\"first_confirmed_two_channel_cross_post\\\"\",\"reason\":\"Clarifying the two-channel confirmation status in the creative instruction helps users understand the qualifying outcome requirement.\",\"source_id\":\"case_599\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_599\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit two_channel_publication_failure_rate <= 12.0%, cutoff=2026-04-09.\"},{\"source_id\":\"fanout.md\",\"detail\":\"Campaign brief for campaign_13 (Fanout · Publish the first cross-post).\"},{\"source_id\":\"scope_1358\",\"detail\":\"Eligible placement in US Eastern ($135 cap).\"},{\"source_id\":\"delivery_2342\",\"detail\":\"ad_58 ran in scope_1358 on 2026-02-19 with spend=$581.98.\"},{\"source_id\":\"outcome-report_4918\",\"detail\":\"Qualifying outcome report for (ad_58, scope_1358): status=confirmed, outcomes=105.\"},{\"source_id\":\"secondary-report_2356\",\"detail\":\"two_channel_publication_failure_rate for (ad_58, scope_1358) was 9.68% (42/434).\"},{\"source_id\":\"delivery_2343\",\"detail\":\"ad_61 ran in scope_1358 on 2026-02-19 with spend=$581.98.\"},{\"source_id\":\"outcome-report_4920\",\"detail\":\"Qualifying outcome report for (ad_61, scope_1358): status=confirmed, outcomes=105.\"},{\"source_id\":\"secondary-report_2357\",\"detail\":\"two_channel_publication_failure_rate for (ad_61, scope_1358) was 8.2% (35/427).\"}]",
+    "rationale": "Allocated $135 to ad_58 in scope_1358 (leaving $0 of $135 unallocated) based on confirmed results by 2026-04-09 that satisfy two_channel_publication_failure_rate <= 12%. Creative recommendations focus on ensuring ad_58 complies with the placement review constraint by using calendar-first text proof without checklists and clarifying the two-channel confirmation status in the instructions. No A/B comparisons are included as no active tests were specified in the cutoff-filtered evidence. What would change the plan: if new creative evidence showed ad_61's lower failure rate (8.2% vs 9.68%) was statistically significant for this specific audience, the allocation might shift to ad_61 within the budget constraints."
+  }
+}

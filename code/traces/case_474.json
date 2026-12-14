@@ -1,0 +1,86 @@
+{
+  "case_id": "case_474",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_231"
+    ],
+    "ineligible_scopes": [
+      "scope_232"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_474"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_182",
+      "scope": {
+        "scope_id": "scope_231"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5052,
+      "output_tokens": 1301,
+      "cost_usd": 0.0,
+      "latency_ms": 18191,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5109,
+      "output_tokens": 1383,
+      "cost_usd": 0.0,
+      "latency_ms": 15564,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_474",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_231\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_231\"},\"spend_usd\":642.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"net_value\",\"value\":3725.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_231\"},\"spend_usd\":642.32,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"value\":6749.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":7.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_182\",\"element\":\"opening headline and visual hook\",\"proposed_change\":\"Keep ad_182's winning offer and CTA (Shop Now) and test a clearer eligibility/value opening line against the current headline (ad_182) in a controlled A/B test.\",\"reason\":\"ad_182 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_182\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_474\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"This is the Bose control in New York. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal…” The button reads “Shop Now”.\"],\"held_fixed\":[\"Both arms shared audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"and total arm spend. The Bose control ran on Instagram feed in New York on 2026-06-03.\"],\"finding\":\"arm_01 (ad_123, spend=$642.32, outcomes=104): net_value=3725.68 USD; coastal_collection_return_rate=6.61% (40/605, passed <= 8%). arm_02 (ad_182, spend=$642.32, outcomes=176): net_value=6749.68 USD; coastal_collection_return_rate=7.53% (56/744, passed <= 8%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_182\",\"ad_124\"],\"varied\":[\"ad_124 uses video asset coastal-quietcomfort-headphones-4530401040552792.mp4 with CTA 'Check availability' vs ad_182 static image with CTA 'Shop Now'\"],\"held_fixed\":[\"Same audience eligibility, platform, placement, delivery dates, offer, and total arm spend\"],\"decision_rule\":\"Select arm with higher net_value per outcome while maintaining coastal_collection_return_rate <= 8%\",\"estimated_cost_usd\":155,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_474\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-20.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 (Bose · Sell the Bose Coastal Collection before it sells out).\"},{\"source_id\":\"scope_231\",\"detail\":\"Eligible placement in New York ($155 cap).\"},{\"source_id\":\"ab-test_474\",\"detail\":\"Completed A/B comparison reported on 2026-06-13 with 2 arms.\"},{\"source_id\":\"delivery_681\",\"detail\":\"ad_123 ran in scope_231 on 2026-06-03 with spend=$642.32.\"},{\"source_id\":\"outcome-report_1418\",\"detail\":\"Qualifying outcome report for (ad_123, scope_231): status=confirmed, outcomes=104.\"},{\"source_id\":\"secondary-report_777\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_231) was 6.61% (40/605).\"},{\"source_id\":\"delivery_682\",\"detail\":\"ad_182 ran in scope_231 on 2026-06-03 with spend=$642.32.\"},{\"source_id\":\"outcome-report_1420\",\"detail\":\"Qualifying outcome report for (ad_182, scope_231): status=confirmed, outcomes=176.\"},{\"source_id\":\"secondary-report_778\",\"detail\":\"coastal_collection_return_rate for (ad_182, scope_231) was 7.53% (56/744).\"},{\"source_id\":\"ad_182\",\"detail\":\"ad_182 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $155 to ad_182 in scope_231 (leaving $0 of $155 unallocated) based on confirmed results by 2026-06-20 that satisfy coastal_collection_return_rate <= 8%. The A/B test showed arm_02 (ad_182) achieved 1.81x higher net contribution than arm_01 (ad_123) while staying within the secondary return rate limit. What would change the plan: if new creative variants demonstrate superior net value per outcome without exceeding the 8% return rate threshold."
+  }
+}

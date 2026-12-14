@@ -1,0 +1,86 @@
+{
+  "case_id": "case_516",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-18",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1325"
+    ],
+    "ineligible_scopes": [
+      "scope_1326"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_1325"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5659,
+      "output_tokens": 1760,
+      "cost_usd": 0.0,
+      "latency_ms": 24626,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='comparison_09_vs_11'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5739,
+      "output_tokens": 1268,
+      "cost_usd": 0.0,
+      "latency_ms": 21333,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='ad_09_vs_ad_11'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_516",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1325\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1325\"},\"spend_usd\":721.8,\"qualifying_outcomes\":170,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":170,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1325\"},\"spend_usd\":721.8,\"qualifying_outcomes\":170,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":170,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"visual_elements\",\"proposed_change\":\"Maintain current Apple Watch Series 12 product still with brown Milanese loop bands and heart rate interface\",\"reason\":\"Current creative shows featured Apple product (Apple Watch Series 12) with clear product focus and health messaging that aligns with holiday gifting\",\"source_id\":\"ad_09\"},{\"ad_variant_id\":\"ad_11\",\"element\":\"visual_elements\",\"proposed_change\":\"Replace with AirPods Max 2 creative showing pastel colored headphones against white background\",\"reason\":\"Placement approval requires AirPods Max 2 creative; current ad_11 shows AirPods Max 2 with on-screen text 'AirPods Max 2' and rainbow pastel arrangement\",\"source_id\":\"ad_11\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_516\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff=2026-12-18.\"},{\"source_id\":\"target.md\",\"detail\":\"Campaign brief for campaign_02 (Target · Sell more Apple gifts).\"},{\"source_id\":\"scope_1325\",\"detail\":\"Eligible placement in Twin Cities ($125 cap).\"},{\"source_id\":\"delivery_2298\",\"detail\":\"ad_09 ran in scope_1325 on 2026-12-07 with spend=$721.8.\"},{\"source_id\":\"outcome-report_4827\",\"detail\":\"Qualifying outcome report for (ad_09, scope_1325): status=confirmed, outcomes=170.\"},{\"source_id\":\"secondary-report_2317\",\"detail\":\"late_gift_fulfillment_rate for (ad_09, scope_1325) was 4.17% (20/480).\"},{\"source_id\":\"delivery_2299\",\"detail\":\"ad_11 ran in scope_1325 on 2026-12-07 with spend=$721.8.\"},{\"source_id\":\"outcome-report_4829\",\"detail\":\"Qualifying outcome report for (ad_11, scope_1325): status=confirmed, outcomes=170.\"},{\"source_id\":\"secondary-report_2318\",\"detail\":\"late_gift_fulfillment_rate for (ad_11, scope_1325) was 2.94% (15/510).\"}]",
+    "rationale": "Allocated $125 to ad_09 in scope_1325 (leaving $0 of $125 unallocated) based on confirmed results by 2026-12-18 that satisfy late_gift_fulfillment_rate <= 6%. Ad_09 uses Apple Watch Series 12 creative which is a featured Apple product. For placement approval requiring AirPods Max 2 creative, ad_11 already contains the required AirPods Max 2 visual with on-screen text 'AirPods Max 2' and should be used instead. What would change the plan: if ad_11's AirPods Max 2 creative fails placement review, a new AirPods Max 2-specific creative would need to be developed."
+  }
+}

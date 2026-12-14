@@ -1,0 +1,86 @@
+{
+  "case_id": "case_277",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-15",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1207"
+    ],
+    "ineligible_scopes": [
+      "scope_1206",
+      "scope_1208"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_1207"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4847,
+      "output_tokens": 1122,
+      "cost_usd": 0.0,
+      "latency_ms": 2808,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_001'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4906,
+      "output_tokens": 1053,
+      "cost_usd": 0.0,
+      "latency_ms": 2525,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_baseline_139_140'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_277",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1207\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1207\"},\"spend_usd\":432.9,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1207\"},\"spend_usd\":432.9,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_139\",\"element\":\"video_content\",\"proposed_change\":\"Maintain focus on automation-themed creative\",\"reason\":\"ad_139 demonstrated a lower cost per outcome ($4.51) compared to ad_140 ($6.01) while remaining within the secondary metric limit.\",\"source_id\":\"outcome-report_4486\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_277\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit workflow_verification_failure_rate <= 12.0%, cutoff=2026-11-15.\"},{\"source_id\":\"github.md\",\"detail\":\"Campaign brief for campaign_30 (GitHub · Get more teams to complete a first GitHub Copilot app workflow).\"},{\"source_id\":\"scope_1207\",\"detail\":\"Eligible placement in Northeast ($130 cap).\"},{\"source_id\":\"delivery_2136\",\"detail\":\"ad_139 ran in scope_1207 on 2026-11-04 with spend=$432.9.\"},{\"source_id\":\"outcome-report_4486\",\"detail\":\"Qualifying outcome report for (ad_139, scope_1207): status=confirmed, outcomes=96.\"},{\"source_id\":\"secondary-report_2182\",\"detail\":\"workflow_verification_failure_rate for (ad_139, scope_1207) was 10.53% (24/228).\"},{\"source_id\":\"delivery_2137\",\"detail\":\"ad_140 ran in scope_1207 on 2026-11-04 with spend=$432.9.\"},{\"source_id\":\"outcome-report_4488\",\"detail\":\"Qualifying outcome report for (ad_140, scope_1207): status=confirmed, outcomes=72.\"},{\"source_id\":\"secondary-report_2183\",\"detail\":\"workflow_verification_failure_rate for (ad_140, scope_1207) was 9.38% (36/384).\"}]",
+    "rationale": "The campaign plan prioritizes ad_139 due to its superior cost-per-outcome efficiency while maintaining a workflow verification failure rate below the 12% threshold. Delivery_2139 confirms that ad_139 is the optimal benchmark for the Northeast region. What would change the plan: If the workflow verification failure rate for ad_139 trends above 12% in future reporting, the budget should be reallocated to ad_140 despite its higher CPA."
+  }
+}

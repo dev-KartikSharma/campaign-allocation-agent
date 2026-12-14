@@ -1,0 +1,83 @@
+{
+  "case_id": "case_191",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-15",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_756",
+      "scope_757"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_201",
+      "ad-limit_203"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_118",
+      "scope": {
+        "scope_id": "scope_757"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "baseline_unallocated_budget_usd": 75,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6428,
+      "output_tokens": 1798,
+      "cost_usd": 0.0,
+      "latency_ms": 7778,
+      "guard_passed": false,
+      "guard_errors": [
+        "evidence_refs must cite case_191 or the campaign brief (campaign_25)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6477,
+      "output_tokens": 1312,
+      "cost_usd": 0.0,
+      "latency_ms": 5327,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_191",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_757\"},\"allocation_usd\":75}]",
+    "unallocated_budget_usd": "75",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_756\"},\"spend_usd\":971.3,\"qualifying_outcomes\":231,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_757\"},\"spend_usd\":971.3,\"qualifying_outcomes\":165,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.89,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":4.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"cta\",\"proposed_change\":\"Replace the generic 'Shop now' CTA with 'Keep them: 7-day try it out' to align with the 'retained' success metric and lower perceived return risk.\",\"reference\":\"cta='Shop now'\",\"reason\":\"The primary objective is cost_per_outcome on 'retained_eligible_soundgear_clips_order', and secondary limit is on 'eligible_soundgear_clips_return_rate'. A retention-focused CTA reduces friction and aligns user expectation with the return window, potentially improving retention rate.\",\"source_id\":\"campaign_25\"},{\"ad_variant_id\":\"ad_118\",\"element\":\"visual_elements\",\"proposed_change\":\"Insert on-screen text overlay 'Works for work calls' in the first 3 seconds of the video asset 'media/jbl/soundgear-sisters-training-1022795287549995.mp4' to target the specific audience 'Open-ear shoppers comparing earbuds for work calls'.\",\"reference\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"reason\":\"The scope_757 audience is defined as 'Open-ear shoppers comparing earbuds for work calls'. The current creative has no on-screen text (vision_analyzed: false, no on_screen_text in summary). Adding specific use-case text improves relevance and targeting efficiency.\",\"source_id\":\"scope_757\"},{\"ad_variant_id\":null,\"element\":\"headline\",\"proposed_change\":\"Use headline 'Open-ear freedom without the noise' to differentiate JBL Soundgear Clips from competitors like Anker Soundcore Aeroclip.\",\"reference\":\"media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg\",\"reason\":\"Peer ad ad_119 uses 'open-ear lifestyle' imagery. JBL ad_118 uses 'training' imagery. A clear headline about 'freedom' and 'call clarity' (implied by 'work calls' audience) differentiates from peer generic lifestyle shots. Peer audience/window comparability is limited as outcome metrics are unavailable, but visual style comparison is valid.\",\"source_id\":\"ad_119\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_191\",\"detail\":\"Case objective is cost_per_outcome for retained Soundgear Clips orders, with secondary limit on return rate <= 10%.\"},{\"source_id\":\"campaign_25\",\"detail\":\"Campaign brief confirms budget $150, testing allowance, and deadline constraints. JBL Soundgear Clips target California and Florida open-ear shoppers.\"},{\"source_id\":\"ad-limit_201\",\"detail\":\"ad_117 in scope_756 has $0 remaining capacity as of 2026-07-14, preventing new spend in California.\"},{\"source_id\":\"ad-limit_203\",\"detail\":\"ad_118 in scope_757 has $75 remaining capacity, allowing the full $75 allocation in Florida.\"},{\"source_id\":\"delivery_1472\",\"detail\":\"Historical spend of $971.3 on ad_117 in scope_756 resulted in 231 outcomes (CPO $4.20).\"},{\"source_id\":\"delivery_1473\",\"detail\":\"Historical spend of $971.3 on ad_118 in scope_757 resulted in 165 outcomes (CPO $5.89).\"},{\"source_id\":\"secondary-report_1541\",\"detail\":\"Return rate for ad_117 (California) is 7.41%, within the 10% limit.\"},{\"source_id\":\"secondary-report_1542\",\"detail\":\"Return rate for ad_118 (Florida) is 4.76%, well within the 10% limit.\"},{\"source_id\":\"delivery_2014\",\"detail\":\"Peer ad_122 in California has unavailable outcomes, so no performance comparison is possible.\"}]",
+    "rationale": "The plan allocates the full $75 available in scope_757 to ad_118, as ad_117 in scope_756 has zero remaining capacity. This fits the $150 budget by using the only available active limit. The $75 unallocated amount cannot be used because no other eligible scopes or ad limits exist with capacity for this campaign. Creative recommendations focus on retention-driven CTAs and specific on-screen text to match the 'work calls' audience, given that peer performance metrics are unavailable. What would change the plan: if ad-limit_202 becomes effective on 2026-07-19 with $150 capacity for ad_117, additional spend could be redirected to California."
+  }
+}

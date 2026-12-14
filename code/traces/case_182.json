@@ -1,0 +1,76 @@
+{
+  "case_id": "case_182",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": 24.0,
+    "one_time_fee_usd": 12.0,
+    "estimated_test_cost_usd": 60.0,
+    "start_date": "2026-01-13",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_307",
+      "scope_308"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_40"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_307"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_308"
+      },
+      "allocation_usd": 73
+    }
+  ],
+  "baseline_unallocated_budget_usd": 63,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5055,
+      "output_tokens": 2153,
+      "cost_usd": 0.0,
+      "latency_ms": 10396,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_182",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_307\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_308\"},\"allocation_usd\":73}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_307\"},\"spend_usd\":102.0,\"qualifying_outcomes\":25,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_307\"},\"spend_usd\":102.0,\"qualifying_outcomes\":32,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":23.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_308\"},\"spend_usd\":102.0,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_54\",\"element\":\"On-screen visual cue for cost-ownership\",\"proposed_change\":\"Modify 'media/ramp/ai-cost-ownership-2699190287187759.jpg' to overlay a specific dollar-amount example of AI tool spend in the top-left corner, directly adjacent to the 'Learn More' CTA, while preserving the current visual layout and image size (480x600).\",\"reason\":\"The client asks to test whether a concrete cost-ownership example clarifies the offer; adding this cue to ad_54 allows for a controlled A/B test against ad_54's current image with identical CTA and audience.\",\"source_id\":\"ad_54\"},{\"ad_variant_id\":\"ad_55\",\"element\":\"CTA\",\"proposed_change\":\"Keep the CTA 'Request a demo' unchanged, as ad_55 meets the secondary limit in scope_308 with strong primary performance.\",\"reason\":\"ad_55 (scope_308) achieved 20 outcomes at $5.10 cost_per_outcome and an 18.0% no-show rate, satisfying the secondary metric limit (<=20%).\",\"source_id\":\"ad_55\"},{\"ad_variant_id\":null,\"element\":\"Peer creative reference\",\"proposed_change\":\"Adopt the specific dollar-amount overlay visual from peer delivery ad_161 ('See Details') to ensure the proposed cost-ownership example is concrete and quantifiable.\",\"reason\":\"ad_161 uses 'media/ramp/ai-cost-ownership-2699190287187759.jpg' with 'See Details' CTA; its visual structure supports clear cost-ownership framing.\",\"source_id\":\"ad_161\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_54 current image 'media/ramp/ai-cost-ownership-2699190287187759.jpg' with CTA 'Learn More'\",\"ad_54 modified image 'media/ramp/ai-cost-ownership-2699190287187759.jpg' with concrete cost-ownership dollar example overlay + CTA 'Learn More'\"],\"varied\":[\"On-screen text/visual overlay for concrete cost-ownership example on ad_54\"],\"held_fixed\":[\"Northeast audience (scope_307)\",\"Placement (facebook_feed, desktop)\",\"CTA ('Learn More')\",\"Spend per arm ($24 media + $6 setup = $30 per arm, $60 total)\"],\"decision_rule\":\"Switch to the modified arm if it lowers cost_per_outcome by >=10% relative to ad_54's baseline ($4.08) while maintaining qualified_demo_no_show_rate <=20% after settlement.\",\"estimated_cost_usd\":60,\"available_for_test_usd\":63,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_182\",\"detail\":\"Case defines objective=cost_per_outcome, secondary metric limit=20.0% no-show rate, and test slot requirements (>= $24 media + $12 setup = $30 per arm).\"},{\"source_id\":\"ad_54\",\"detail\":\"Creative: CTA 'Learn More', image 'media/ramp/ai-cost-ownership-2699190287187759.jpg' (480x600), used as baseline for the proposed Northeast test.\"},{\"source_id\":\"ad_55\",\"detail\":\"Creative: CTA 'Request a demo', image 'media/ramp/ai-spend-visibility-29895819873336825.jpg' (480x600), used for the West Coast rollout.\"},{\"source_id\":\"secondary-report_850\",\"detail\":\"ad_55 in scope_308 had qualified_demo_no_show_rate of 18.0% (9/50), meeting the <=20% limit, validating its rollout.\"},{\"source_id\":\"secondary-report_849\",\"detail\":\"ad_54 in scope_307 had qualified_demo_no_show_rate of 17.31% (9/52), meeting the limit, making it a safe baseline for the proposed test.\"},{\"source_id\":\"ad_161\",\"detail\":\"Peer ad using 'media/ramp/ai-cost-ownership-2699190287187759.jpg' with 'See Details' CTA; referenced for creative direction on cost-ownership framing.\"}]",
+    "rationale": "The frozen baseline allocates $60 to ad_54 (scope_307) and $73 to ad_55 (scope_308), leaving $63 unallocated. ad_55 meets the secondary no-show limit in scope_308, and ad_54 meets it in scope_307, supporting the rollout. The proposed A/B test on ad_54 (cost-ownership visual overlay) requires $60, which fits the $63 available. No deadline is specified, but the test can be run within the 4-day decision window after the reporting cutoff. What would change the plan: if the proposed overlay test shows no significant improvement in cost_per_outcome (target < $4.08) or no-show rate remains >20%, reallocate the $63 to ad_55 in scope_308 instead."
+  }
+}

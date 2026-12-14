@@ -1,0 +1,74 @@
+{
+  "case_id": "case_52",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-22",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_191"
+    ],
+    "ineligible_scopes": [
+      "scope_192",
+      "scope_193"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [
+      "ab-test_52"
+    ],
+    "active_ad_limits": [
+      "ad-limit_704",
+      "ad-limit_703"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_191"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5676,
+      "output_tokens": 2454,
+      "cost_usd": 0.0,
+      "latency_ms": 9940,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_52",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_191\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_167\",\"scope\":{\"scope_id\":\"scope_191\"},\"spend_usd\":211.32,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_191\"},\"spend_usd\":352.23,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_167\",\"element\":\"opening headline and visual hook\",\"reference\":\"ad_167 copy/CTA (Learn more), visual media/amul/nashik-scooping-parlour-1931441694681199.jpg\",\"proposed_change\":\"Keep ad_167's winning offer and CTA (Learn more) and test a clearer eligibility/value opening line against the current headline (ad_167) in a controlled A/B test.\",\"reason\":\"ad_167 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_167\"},{\"ad_variant_id\":\"ad_71\",\"element\":\"opening headline and visual hook\",\"reference\":\"ad_71 copy/CTA (Learn more), visual media/amul/nashik-scooping-parlour-1931441694681199.jpg\",\"proposed_change\":\"Keep ad_71's winning offer and CTA (Learn more) and test a clearer eligibility/value opening line against the current headline (ad_71) in a controlled A/B test.\",\"reason\":\"ad_71 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_71\"},{\"ad_variant_id\":\"ad_72\",\"element\":\"opening headline and visual hook\",\"reference\":\"ad_72 copy/CTA (Learn more), visual media/amul/parbhani-parlour-1705825387657865.jpg\",\"proposed_change\":\"Keep ad_72's winning offer and CTA (Learn more) and test a clearer eligibility/value opening line against the current headline (ad_72) in a controlled A/B test.\",\"reason\":\"ad_72 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_72\"},{\"ad_variant_id\":\"ad_73\",\"element\":\"opening headline and visual hook\",\"reference\":\"ad_73 copy/CTA (Learn more), visual media/amul/parbhani-parlour-1705825387657865.jpg\",\"proposed_change\":\"Keep ad_73's winning offer and CTA (Learn more) and test a clearer eligibility/value opening line against the current headline (ad_73) in a controlled A/B test.\",\"reason\":\"ad_73 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_73\"},{\"ad_variant_id\":\"ad_74\",\"element\":\"opening headline and visual hook\",\"reference\":\"ad_74 copy/CTA (Learn more), visual media/amul/nashik-scooping-parlour-1931441694681199.jpg\",\"proposed_change\":\"Keep ad_74's winning offer and CTA (Learn more) and test a clearer eligibility/value opening line against the current headline (ad_74) in a controlled A/B test.\",\"reason\":\"ad_74 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_74\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_52\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The incumbent retains the original first sentence.\"],\"held_fixed\":[\"Design controls and observed settings: offer and CTA\",\"same media and original body copy\",\"same market\",\"channel and delivery dates.\"],\"finding\":\"arm_01 (ad_71, spend=$352.23, outcomes=48): cost_per_outcome=7.34 USD; invalid_campaign_code_rate=9.17% (30/327, passed <= 10%). arm_02 (ad_167 (pooled across delivery_622, delivery_623), spend=$352.23, outcomes=81): cost_per_outcome=4.35 USD; invalid_campaign_code_rate=8.41% (27/321, passed <= 10%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_52\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit invalid_campaign_code_rate <= 10.0%, cutoff=2026-05-22.\"},{\"source_id\":\"amul.md\",\"detail\":\"Campaign brief for campaign_16 (Amul · Bring people to a new Amul parlour).\"},{\"source_id\":\"scope_191\",\"detail\":\"Eligible placement in Nashik ($150 cap).\"},{\"source_id\":\"ab-test_52\",\"detail\":\"Completed A/B comparison reported on 2026-05-22 with 2 arms.\"},{\"source_id\":\"ad-limit_704\",\"detail\":\"Active ad limit for (ad_167, scope_191) effective 2026-05-21: max_spend_usd=$150.\"},{\"source_id\":\"ad-limit_703\",\"detail\":\"Active ad limit for (ad_71, scope_191) effective 2026-05-21: max_spend_usd=$150.\"},{\"source_id\":\"delivery_622\",\"detail\":\"ad_167 ran in scope_191 on 2026-03-19 with spend=$211.32.\"},{\"source_id\":\"outcome-report_1300\",\"detail\":\"Qualifying outcome report for (ad_167, scope_191): status=confirmed, outcomes=24.\"},{\"source_id\":\"secondary-report_715\",\"detail\":\"invalid_campaign_code_rate for (ad_167, scope_191) was 8.33% (15/180).\"},{\"source_id\":\"delivery_621\",\"detail\":\"ad_71 ran in scope_191 on 2026-03-19 with spend=$352.23.\"},{\"source_id\":\"outcome-report_1298\",\"detail\":\"Qualifying outcome report for (ad_71, scope_191): status=confirmed, outcomes=48.\"},{\"source_id\":\"secondary-report_714\",\"detail\":\"invalid_campaign_code_rate for (ad_71, scope_191) was 9.17% (30/327).\"},{\"source_id\":\"ad_71\",\"detail\":\"ad_71 met the secondary limit with confirmed primary performance by as_of.\"}]",
+    "rationale": "Allocated $150 to ad_71 in scope_191 (leaving $0 of $150 unallocated) based on confirmed results by 2026-05-22 that satisfy invalid_campaign_code_rate <= 10%. The plan adheres to the deterministic baseline and active ad limits, ensuring that the only cleared render of the common storefront photo (top 76% of its height) with the supplied Nashik caption and CTA is used. The secondary metric performance for ad_71 is within the limit, making it a viable choice. What would change the plan: If ad_167's cost_per_outcome is consistently lower and it meets the secondary limit, the allocation could shift to ad_167 in future cycles."
+  }
+}

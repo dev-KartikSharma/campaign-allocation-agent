@@ -1,0 +1,68 @@
+{
+  "case_id": "case_132",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-18",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1127"
+    ],
+    "ineligible_scopes": [
+      "scope_1128"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_1127"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5707,
+      "output_tokens": 1349,
+      "cost_usd": 0.0,
+      "latency_ms": 4703,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_132",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1127\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1127\"},\"spend_usd\":790.8,\"qualifying_outcomes\":170,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":170,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1127\"},\"spend_usd\":790.8,\"qualifying_outcomes\":170,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":170,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"visual_elements\",\"proposed_change\":\"Retain the Apple Watch Series 12 close-up visual featuring 'Two interconnected Apple Watch Series 12 units with brown Milanese loop bands' and 'Red heart rate interface' to satisfy placement requirements.\",\"reference\":\"media/target/apple-watch-series-12-1413050974101019.jpg\",\"reason\":\"The question explicitly states that placement approval requires the shipped creative to use an Apple Watch close-up. ad_09 is the only campaign asset in the eligible scope_1127 that meets this visual constraint.\",\"source_id\":\"ad_09\"},{\"ad_variant_id\":\"ad_09\",\"element\":\"on_screen_text\",\"proposed_change\":\"Prioritize on-screen text that highlights holiday pickup availability and the 'New' designation over the general 'The most accurate heart rate sensing in a wearable.' copy.\",\"reference\":\"New\",\"reason\":\"The campaign brief targets 'Shoppers comparing featured Apple gifts for December delivery' and the question asks if holiday pickup availability should lead. While the current asset focuses on health tech, adding or emphasizing pickup availability messaging aligns better with the gifting objective.\",\"source_id\":\"ad_09\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_132\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff=2026-12-18.\"},{\"source_id\":\"scope_1127\",\"detail\":\"Eligible placement in Twin Cities, Google Display, mobile, iOS, age 18-24, max_spend_usd=125.0.\"},{\"source_id\":\"ad_09\",\"detail\":\"Creative summary confirms Apple Watch Series 12 close-up visual with heart rate interface, satisfying the placement review requirement.\"},{\"source_id\":\"outcome-report_4255\",\"detail\":\"Qualifying outcome report for (ad_09, scope_1127): status=confirmed, outcomes=170.\"},{\"source_id\":\"secondary-report_2086\",\"detail\":\"late_gift_fulfillment_rate for (ad_09, scope_1127) was 4.17%, which is within the 6.0% limit.\"},{\"source_id\":\"ad_11\",\"detail\":\"Creative summary shows AirPods Max 2 arrangement, which does not meet the Apple Watch close-up requirement for this specific placement.\"}]",
+    "rationale": "Ad_09 is selected for funding in scope_1127 because it is the only eligible variant that satisfies the placement requirement for an Apple Watch close-up while maintaining confirmed performance metrics (170 outcomes, 4.17% late fulfillment rate) within the $125 budget constraint. Although ad_11 offers a lower late fulfillment rate, it features AirPods Max and fails the specific visual approval criteria mandated by the review process. The plan allocates the full $125 to ad_09, leaving no unallocated budget, as there is no test allowance available or requested for additional variations. What would change the plan: If ad_11 could be revised to feature the Apple Watch close-up or if the placement requirements were relaxed, a comparison between ad_09 and ad_11 could be proposed to leverage ad_11's superior secondary metric performance."
+  }
+}

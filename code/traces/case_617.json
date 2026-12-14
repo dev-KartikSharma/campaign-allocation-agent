@@ -1,0 +1,70 @@
+{
+  "case_id": "case_617",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-24",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1066",
+      "scope_1067"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_470",
+      "ad-limit_472"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_1066"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5553,
+      "output_tokens": 1636,
+      "cost_usd": 0.0,
+      "latency_ms": 19697,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_617",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1066\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1066\"},\"spend_usd\":642.24,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.96,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_1067\"},\"spend_usd\":642.24,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.64,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_92\",\"element\":\"cta\",\"proposed_change\":\"Change CTA from 'Shop Now' to 'See available sizes'\",\"reason\":\"ad_93 uses 'See available sizes' CTA and achieved 108 outcomes at $5.95 CPO; testing this CTA on ad_92 could improve conversion while maintaining secondary metric compliance\",\"source_id\":\"ad_93\"},{\"ad_variant_id\":\"ad_92\",\"element\":\"media\",\"proposed_change\":\"Replace current image with 'air-monarch-work-3422506447952881.jpg' (work-focused creative)\",\"reason\":\"ad_93's work-focused creative achieved 108 outcomes; testing work-oriented imagery on ad_92 could improve performance for California's shift-worker audience\",\"source_id\":\"ad_93\"},{\"ad_variant_id\":\"ad_93\",\"element\":\"cta\",\"proposed_change\":\"Change CTA from 'See available sizes' to 'Shop Now'\",\"reason\":\"ad_92's 'Shop Now' CTA achieved 162 outcomes at $3.96 CPO; testing 'Shop Now' on ad_93 could improve performance for New York's tablet audience\",\"source_id\":\"ad_92\"},{\"ad_variant_id\":\"ad_93\",\"element\":\"media\",\"proposed_change\":\"Replace current image with 'air-monarch-on-and-off-field-1362780035846833.jpg' (on-and-off-field creative)\",\"reason\":\"ad_92's on-and-off-field creative achieved 162 outcomes at $3.96 CPO; testing this creative on ad_93 could improve performance for New York's tablet audience\",\"source_id\":\"ad_92\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_617\",\"detail\":\"Objective=cost_per_outcome, budget=$125, secondary limit eligible_air_monarch_iv_return_rate <= 10.0%, cutoff=2026-09-24.\"},{\"source_id\":\"nike.md\",\"detail\":\"Campaign brief for campaign_20 (Nike · Sell the Air Monarch IV on and off the field).\"},{\"source_id\":\"scope_1066\",\"detail\":\"Eligible placement in California ($125 cap).\"},{\"source_id\":\"scope_1067\",\"detail\":\"Eligible placement in New York ($80 cap).\"},{\"source_id\":\"ad-limit_470\",\"detail\":\"Active ad limit for (ad_92, scope_1066) effective 2026-09-23: max_spend_usd=$125.\"},{\"source_id\":\"ad-limit_472\",\"detail\":\"Active ad limit for (ad_93, scope_1067) effective 2026-09-23: max_spend_usd=$62.\"},{\"source_id\":\"delivery_1940\",\"detail\":\"ad_92 ran in scope_1066 on 2025-10-28 with spend=$642.24.\"},{\"source_id\":\"outcome-report_4078\",\"detail\":\"Qualifying outcome report for (ad_92, scope_1066): status=confirmed, outcomes=162.\"},{\"source_id\":\"secondary-report_2009\",\"detail\":\"eligible_air_monarch_iv_return_rate for (ad_92, scope_1066) was 7.41% (46/621).\"},{\"source_id\":\"delivery_1941\",\"detail\":\"ad_93 ran in scope_1067 on 2025-10-28 with spend=$642.24.\"},{\"source_id\":\"outcome-report_4080\",\"detail\":\"Qualifying outcome report for (ad_93, scope_1067): status=confirmed, outcomes=108.\"},{\"source_id\":\"secondary-report_2010\",\"detail\":\"eligible_air_monarch_iv_return_rate for (ad_93, scope_1067) was 7.64% (48/628).\"},{\"source_id\":\"ad_95\",\"detail\":\"Peer ad with 'Get Directions' CTA targeting adults near participating footwear stores; audience differs from shoppers comparing trainers.\"}]",
+    "rationale": "Allocated $125 to ad_92 in scope_1066 (California) based on confirmed results by 2026-09-24 showing $3.96 CPO and 7.41% return rate, meeting the <=10% secondary limit. The $0 unallocated budget reflects the frozen allocation, but creative testing of CTA ('See available sizes') and media (work-focused imagery) from ad_93 could improve performance if additional spend becomes available. What would change the plan: if peer ad_95's 'Get Directions' CTA proves effective for local store traffic, it could be tested as an alternative creative direction."
+  }
+}

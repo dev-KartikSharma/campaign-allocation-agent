@@ -1,0 +1,69 @@
+{
+  "case_id": "case_447",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-30",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_930"
+    ],
+    "ineligible_scopes": [
+      "scope_929",
+      "scope_931"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_930"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5676,
+      "output_tokens": 1545,
+      "cost_usd": 0.0,
+      "latency_ms": 5496,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_447",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_930\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_930\"},\"spend_usd\":259.88,\"qualifying_outcomes\":32,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_930\"},\"spend_usd\":259.88,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":10.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_05\",\"element\":\"image_media\",\"proposed_change\":\"Retain the 'danger tipping' visual (white dresser tipping forward, items sliding off) but add on-screen text 'Free replacement kit' to reduce rejection rate by qualifying intent before CTA click.\",\"reason\":\"ad_05 achieves the lowest cost_per_outcome ($3.09) but has a high rejection rate (10.47%); adding explicit offer text aligns user expectations with the free kit offer, potentially lowering the rejection rate below the 12% limit.\",\"reference\":\"media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg visual: 'White dresser tipping forward with open drawers'\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_447\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit kit_eligibility_rejection_rate <= 12.0%, cutoff=2026-01-30.\"},{\"source_id\":\"ikea.md\",\"detail\":\"Campaign brief for campaign_01 (IKEA · Get the free wall-anchoring kit).\"},{\"source_id\":\"scope_930\",\"detail\":\"Eligible placement in New York City ($120 cap).\"},{\"source_id\":\"delivery_1735\",\"detail\":\"ad_01 ran in scope_930 on 2025-12-02 with spend=$259.88.\"},{\"source_id\":\"outcome-report_3648\",\"detail\":\"Qualifying outcome report for (ad_01, scope_930): status=confirmed, outcomes=32.\"},{\"source_id\":\"secondary-report_1804\",\"detail\":\"kit_eligibility_rejection_rate for (ad_01, scope_930) was 9.88% (51/516).\"},{\"source_id\":\"delivery_1736\",\"detail\":\"ad_05 ran in scope_930 on 2025-12-02 with spend=$259.88.\"},{\"source_id\":\"outcome-report_3650\",\"detail\":\"Qualifying outcome report for (ad_05, scope_930): status=confirmed, outcomes=84.\"},{\"source_id\":\"secondary-report_1805\",\"detail\":\"kit_eligibility_rejection_rate for (ad_05, scope_930) was 10.47% (27/258).\"},{\"source_id\":\"ad_05\",\"detail\":\"Creative ad_05 features 'White dresser tipping forward with open drawers' and 'Items sliding off the top of the dresser'.\"},{\"source_id\":\"ad_01\",\"detail\":\"Creative ad_01 features 'woman holding a power drill' and 'young child playing with blocks on the floor'.\"}]",
+    "rationale": "The $120 budget is fully allocated to ad_05 in scope_930 because it delivers the lowest confirmed cost per outcome ($3.09) compared to ad_01 ($8.12), while both meet the secondary constraint of keeping the kit eligibility rejection rate under 12%. The 'danger tipping' visual in ad_05 appears to drive higher engagement with eligible users, resulting in 84 confirmed outcomes versus 32 for ad_01. Although ad_05 has a slightly higher rejection rate (10.47% vs 9.88%), it remains within the 12% limit, making it the most efficient use of the available spend. No unallocated budget remains to support additional testing or new creative development at this time. What would change the plan: If ad_05's rejection rate trends upward toward the 12% limit or if the 'danger' visual fatigue is observed in future data, we would pivot to ad_01's 'family context' visual or test a new on-screen text overlay to clarify the 'free' aspect of the offer."
+  }
+}

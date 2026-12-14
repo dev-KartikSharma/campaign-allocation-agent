@@ -1,0 +1,6869 @@
+{
+  "run_id": "run-20261212T192707Z",
+  "num_requests": 500,
+  "calls": [
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5640,
+      "output_tokens": 1477,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7105,
+      "case_id": "case_36"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4669,
+      "output_tokens": 1997,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9727,
+      "case_id": "case_37"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3972,
+      "output_tokens": 2022,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7474,
+      "case_id": "case_38"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4029,
+      "output_tokens": 1166,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3332,
+      "case_id": "case_38"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6745,
+      "output_tokens": 2011,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8200,
+      "case_id": "case_41"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5372,
+      "output_tokens": 1451,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6919,
+      "case_id": "case_43"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4037,
+      "output_tokens": 1309,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7918,
+      "case_id": "case_44"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3515,
+      "output_tokens": 1058,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3677,
+      "case_id": "case_46"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3573,
+      "output_tokens": 1514,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7930,
+      "case_id": "case_46"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4494,
+      "output_tokens": 1573,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11850,
+      "case_id": "case_47"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4533,
+      "output_tokens": 2248,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6531,
+      "case_id": "case_47"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5202,
+      "output_tokens": 2143,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6190,
+      "case_id": "case_48"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4366,
+      "output_tokens": 1833,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6773,
+      "case_id": "case_49"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6530,
+      "output_tokens": 1630,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5970,
+      "case_id": "case_50"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5676,
+      "output_tokens": 2454,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9940,
+      "case_id": "case_52"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5834,
+      "output_tokens": 1191,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3193,
+      "case_id": "case_54"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4480,
+      "output_tokens": 1595,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4722,
+      "case_id": "case_55"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4755,
+      "output_tokens": 1818,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5449,
+      "case_id": "case_57"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4809,
+      "output_tokens": 1617,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4645,
+      "case_id": "case_57"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5089,
+      "output_tokens": 1870,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5634,
+      "case_id": "case_58"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4201,
+      "output_tokens": 1432,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3685,
+      "case_id": "case_60"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6357,
+      "output_tokens": 1273,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3413,
+      "case_id": "case_59"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4103,
+      "output_tokens": 1388,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8608,
+      "case_id": "case_61"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5079,
+      "output_tokens": 2306,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6314,
+      "case_id": "case_62"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5051,
+      "output_tokens": 1788,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9321,
+      "case_id": "case_63"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4045,
+      "output_tokens": 1050,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3964,
+      "case_id": "case_64"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3320,
+      "output_tokens": 1849,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6369,
+      "case_id": "case_65"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3643,
+      "output_tokens": 1465,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4327,
+      "case_id": "case_65"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3940,
+      "output_tokens": 1340,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 71459,
+      "case_id": "case_67"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3994,
+      "output_tokens": 1101,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3341,
+      "case_id": "case_67"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4876,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 67577,
+      "case_id": "case_68"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5474,
+      "output_tokens": 1884,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 76209,
+      "case_id": "case_68"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5122,
+      "output_tokens": 1477,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 85742,
+      "case_id": "case_70"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8291,
+      "output_tokens": 1548,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 72034,
+      "case_id": "case_71"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6080,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 66008,
+      "case_id": "case_72"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6828,
+      "output_tokens": 3646,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11188,
+      "case_id": "case_72"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4863,
+      "output_tokens": 1987,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 81350,
+      "case_id": "case_73"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4067,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 75220,
+      "case_id": "case_74"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4615,
+      "output_tokens": 1571,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4449,
+      "case_id": "case_74"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4470,
+      "output_tokens": 1104,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3419,
+      "case_id": "case_75"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4518,
+      "output_tokens": 1079,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3311,
+      "case_id": "case_75"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5805,
+      "output_tokens": 1847,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6040,
+      "case_id": "case_76"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4655,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 80791,
+      "case_id": "case_77"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4736,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 78051,
+      "case_id": "case_77"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6743,
+      "output_tokens": 1889,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6295,
+      "case_id": "case_78"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7488,
+      "output_tokens": 2095,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11125,
+      "case_id": "case_80"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3978,
+      "output_tokens": 1771,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4937,
+      "case_id": "case_81"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4043,
+      "output_tokens": 2,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 659,
+      "case_id": "case_81"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5627,
+      "output_tokens": 1998,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6079,
+      "case_id": "case_82"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5884,
+      "output_tokens": 1458,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7836,
+      "case_id": "case_83"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4997,
+      "output_tokens": 1592,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5429,
+      "case_id": "case_85"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6452,
+      "output_tokens": 1234,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4163,
+      "case_id": "case_87"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6529,
+      "output_tokens": 2664,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7185,
+      "case_id": "case_88"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8401,
+      "output_tokens": 1326,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8479,
+      "case_id": "case_89"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5886,
+      "output_tokens": 1768,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6611,
+      "case_id": "case_90"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4341,
+      "output_tokens": 2288,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5995,
+      "case_id": "case_91"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5976,
+      "output_tokens": 2268,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 81487,
+      "case_id": "case_93"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3861,
+      "output_tokens": 1947,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 88120,
+      "case_id": "case_94"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4171,
+      "output_tokens": 1183,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4771,
+      "case_id": "case_99"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4231,
+      "output_tokens": 2,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4571,
+      "case_id": "case_99"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5807,
+      "output_tokens": 2892,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 76903,
+      "case_id": "case_100"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5668,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 62002,
+      "case_id": "case_101"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6550,
+      "output_tokens": 1929,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6031,
+      "case_id": "case_101"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6418,
+      "output_tokens": 1698,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4894,
+      "case_id": "case_102"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6472,
+      "output_tokens": 2578,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9571,
+      "case_id": "case_102"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4618,
+      "output_tokens": 1065,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3659,
+      "case_id": "case_103"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4667,
+      "output_tokens": 1669,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4187,
+      "case_id": "case_103"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6259,
+      "output_tokens": 1593,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4792,
+      "case_id": "case_106"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6450,
+      "output_tokens": 2173,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8531,
+      "case_id": "case_107"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6489,
+      "output_tokens": 2173,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15243,
+      "case_id": "case_107"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3841,
+      "output_tokens": 1849,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5578,
+      "case_id": "case_109"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4408,
+      "output_tokens": 1490,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5403,
+      "case_id": "case_111"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7737,
+      "output_tokens": 1741,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5639,
+      "case_id": "case_112"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7882,
+      "output_tokens": 2052,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7040,
+      "case_id": "case_112"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4346,
+      "output_tokens": 1703,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5424,
+      "case_id": "case_113"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4440,
+      "output_tokens": 2302,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6559,
+      "case_id": "case_114"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4483,
+      "output_tokens": 858,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3000,
+      "case_id": "case_114"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6098,
+      "output_tokens": 1272,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4039,
+      "case_id": "case_115"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4207,
+      "output_tokens": 1311,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4110,
+      "case_id": "case_116"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4275,
+      "output_tokens": 792,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2426,
+      "case_id": "case_116"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6672,
+      "output_tokens": 1307,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4224,
+      "case_id": "case_117"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4425,
+      "output_tokens": 1904,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5446,
+      "case_id": "case_118"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4540,
+      "output_tokens": 1747,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5237,
+      "case_id": "case_119"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6553,
+      "output_tokens": 2137,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 70453,
+      "case_id": "case_121"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6897,
+      "output_tokens": 1751,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5205,
+      "case_id": "case_122"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6997,
+      "output_tokens": 2238,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6643,
+      "case_id": "case_122"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6250,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 69522,
+      "case_id": "case_123"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7171,
+      "output_tokens": 1631,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 71888,
+      "case_id": "case_123"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5191,
+      "output_tokens": 2138,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 78756,
+      "case_id": "case_124"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6948,
+      "output_tokens": 1946,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4703,
+      "case_id": "case_126"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6907,
+      "output_tokens": 1786,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 88335,
+      "case_id": "case_127"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6846,
+      "output_tokens": 1467,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4876,
+      "case_id": "case_128"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6895,
+      "output_tokens": 1652,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5196,
+      "case_id": "case_128"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4478,
+      "output_tokens": 1479,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7951,
+      "case_id": "case_129"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5878,
+      "output_tokens": 1762,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5562,
+      "case_id": "case_131"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5707,
+      "output_tokens": 1349,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4703,
+      "case_id": "case_132"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4232,
+      "output_tokens": 1848,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9708,
+      "case_id": "case_133"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6789,
+      "output_tokens": 2280,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6739,
+      "case_id": "case_134"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3327,
+      "output_tokens": 1417,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4397,
+      "case_id": "case_135"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6664,
+      "output_tokens": 2814,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9603,
+      "case_id": "case_138"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5413,
+      "output_tokens": 1436,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9172,
+      "case_id": "case_139"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4881,
+      "output_tokens": 2400,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7774,
+      "case_id": "case_140"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5861,
+      "output_tokens": 1576,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4526,
+      "case_id": "case_141"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5915,
+      "output_tokens": 2072,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5534,
+      "case_id": "case_141"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4708,
+      "output_tokens": 1492,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4367,
+      "case_id": "case_142"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4762,
+      "output_tokens": 1280,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4014,
+      "case_id": "case_142"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5661,
+      "output_tokens": 1937,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6390,
+      "case_id": "case_143"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5695,
+      "output_tokens": 1669,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4835,
+      "case_id": "case_145"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4042,
+      "output_tokens": 1297,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3859,
+      "case_id": "case_147"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3990,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 68060,
+      "case_id": "case_148"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4750,
+      "output_tokens": 962,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 81557,
+      "case_id": "case_148"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3824,
+      "output_tokens": 1492,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 71775,
+      "case_id": "case_149"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4979,
+      "output_tokens": 1441,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5418,
+      "case_id": "case_150"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3956,
+      "output_tokens": 1495,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5277,
+      "case_id": "case_151"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7428,
+      "output_tokens": 1219,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5325,
+      "case_id": "case_152"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5055,
+      "output_tokens": 1877,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5760,
+      "case_id": "case_153"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3948,
+      "output_tokens": 2252,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 80943,
+      "case_id": "case_155"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4013,
+      "output_tokens": 1821,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7529,
+      "case_id": "case_155"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6530,
+      "output_tokens": 1474,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5504,
+      "case_id": "case_156"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4017,
+      "output_tokens": 1494,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4565,
+      "case_id": "case_157"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3929,
+      "output_tokens": 1074,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2677,
+      "case_id": "case_158"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5784,
+      "output_tokens": 1779,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5911,
+      "case_id": "case_160"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5836,
+      "output_tokens": 1483,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8185,
+      "case_id": "case_160"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6393,
+      "output_tokens": 1727,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5237,
+      "case_id": "case_161"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5970,
+      "output_tokens": 1573,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5038,
+      "case_id": "case_162"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5488,
+      "output_tokens": 1062,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4376,
+      "case_id": "case_164"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5628,
+      "output_tokens": 1653,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4853,
+      "case_id": "case_165"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5868,
+      "output_tokens": 3010,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 28393,
+      "case_id": "case_166"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5077,
+      "output_tokens": 2171,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7540,
+      "case_id": "case_168"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5078,
+      "output_tokens": 1776,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4709,
+      "case_id": "case_169"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5140,
+      "output_tokens": 2502,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7234,
+      "case_id": "case_169"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6540,
+      "output_tokens": 2027,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6432,
+      "case_id": "case_170"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4005,
+      "output_tokens": 875,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2712,
+      "case_id": "case_171"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5900,
+      "output_tokens": 1277,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4770,
+      "case_id": "case_172"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5947,
+      "output_tokens": 1943,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5822,
+      "case_id": "case_172"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4193,
+      "output_tokens": 1308,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4752,
+      "case_id": "case_173"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4383,
+      "output_tokens": 2265,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 48924,
+      "case_id": "case_173"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4630,
+      "output_tokens": 1863,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5180,
+      "case_id": "case_175"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4684,
+      "output_tokens": 1158,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3069,
+      "case_id": "case_175"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4977,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 77219,
+      "case_id": "case_176"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5969,
+      "output_tokens": 260,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 1105,
+      "case_id": "case_176"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4118,
+      "output_tokens": 1898,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7173,
+      "case_id": "case_177"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4962,
+      "output_tokens": 1818,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 88340,
+      "case_id": "case_178"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5673,
+      "output_tokens": 1558,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 84196,
+      "case_id": "case_179"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5736,
+      "output_tokens": 1293,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3479,
+      "case_id": "case_179"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4092,
+      "output_tokens": 1853,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7069,
+      "case_id": "case_180"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4150,
+      "output_tokens": 2145,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6634,
+      "case_id": "case_180"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5055,
+      "output_tokens": 2153,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 10396,
+      "case_id": "case_182"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5173,
+      "output_tokens": 1407,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11968,
+      "case_id": "case_183"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6604,
+      "output_tokens": 1522,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7631,
+      "case_id": "case_184"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7819,
+      "output_tokens": 1318,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8719,
+      "case_id": "case_188"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4572,
+      "output_tokens": 1530,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4495,
+      "case_id": "case_189"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6220,
+      "output_tokens": 1628,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7485,
+      "case_id": "case_190"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6428,
+      "output_tokens": 1798,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7778,
+      "case_id": "case_191"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6477,
+      "output_tokens": 1312,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5327,
+      "case_id": "case_191"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8298,
+      "output_tokens": 1782,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 26530,
+      "case_id": "case_192"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8802,
+      "output_tokens": 1266,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5937,
+      "case_id": "case_192"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6217,
+      "output_tokens": 1572,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6333,
+      "case_id": "case_193"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6324,
+      "output_tokens": 1577,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 10606,
+      "case_id": "case_193"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5827,
+      "output_tokens": 1899,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7192,
+      "case_id": "case_195"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5542,
+      "output_tokens": 1672,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6386,
+      "case_id": "case_196"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5862,
+      "output_tokens": 2190,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9086,
+      "case_id": "case_197"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4609,
+      "output_tokens": 1647,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6742,
+      "case_id": "case_198"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4020,
+      "output_tokens": 1600,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3713,
+      "case_id": "case_199"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5503,
+      "output_tokens": 7883,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 54387,
+      "case_id": "case_200"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6566,
+      "output_tokens": 1323,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3661,
+      "case_id": "case_201"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6266,
+      "output_tokens": 1464,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 84216,
+      "case_id": "case_201"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5624,
+      "output_tokens": 1635,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18894,
+      "case_id": "case_202"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6130,
+      "output_tokens": 1208,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 87503,
+      "case_id": "case_202"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5446,
+      "output_tokens": 1798,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5477,
+      "case_id": "case_205"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4823,
+      "output_tokens": 2216,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6009,
+      "case_id": "case_207"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5684,
+      "output_tokens": 1404,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3809,
+      "case_id": "case_208"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4147,
+      "output_tokens": 1690,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4833,
+      "case_id": "case_209"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4200,
+      "output_tokens": 1533,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5200,
+      "case_id": "case_209"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5161,
+      "output_tokens": 1548,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5055,
+      "case_id": "case_210"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5193,
+      "output_tokens": 755,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6357,
+      "case_id": "case_211"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4834,
+      "output_tokens": 2103,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9521,
+      "case_id": "case_212"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3570,
+      "output_tokens": 1412,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8659,
+      "case_id": "case_213"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6740,
+      "output_tokens": 1024,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3692,
+      "case_id": "case_214"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4636,
+      "output_tokens": 395,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 1471,
+      "case_id": "case_215"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4702,
+      "output_tokens": 1517,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4344,
+      "case_id": "case_215"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7501,
+      "output_tokens": 2449,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7767,
+      "case_id": "case_216"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4033,
+      "output_tokens": 1424,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4657,
+      "case_id": "case_217"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4098,
+      "output_tokens": 2,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 558,
+      "case_id": "case_217"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4404,
+      "output_tokens": 1624,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5347,
+      "case_id": "case_218"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7736,
+      "output_tokens": 2174,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 12332,
+      "case_id": "case_219"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8121,
+      "output_tokens": 1809,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4616,
+      "case_id": "case_219"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5362,
+      "output_tokens": 2975,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8284,
+      "case_id": "case_221"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5278,
+      "output_tokens": 1171,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4905,
+      "case_id": "case_222"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5094,
+      "output_tokens": 2204,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11233,
+      "case_id": "case_224"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4590,
+      "output_tokens": 2181,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17590,
+      "case_id": "case_224"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4279,
+      "output_tokens": 1313,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4653,
+      "case_id": "case_225"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5401,
+      "output_tokens": 1455,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4689,
+      "case_id": "case_226"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4019,
+      "output_tokens": 1279,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4523,
+      "case_id": "case_227"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6962,
+      "output_tokens": 1503,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5617,
+      "case_id": "case_228"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6021,
+      "output_tokens": 1163,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6312,
+      "case_id": "case_229"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5272,
+      "output_tokens": 3175,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 51261,
+      "case_id": "case_229"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4695,
+      "output_tokens": 1356,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4815,
+      "case_id": "case_231"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5613,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 84587,
+      "case_id": "case_232"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6872,
+      "output_tokens": 1673,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3992,
+      "case_id": "case_232"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5517,
+      "output_tokens": 2134,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6755,
+      "case_id": "case_233"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5809,
+      "output_tokens": 1926,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5053,
+      "case_id": "case_234"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4765,
+      "output_tokens": 1123,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4357,
+      "case_id": "case_235"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7717,
+      "output_tokens": 1555,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3999,
+      "case_id": "case_236"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7147,
+      "output_tokens": 940,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11640,
+      "case_id": "case_237"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7209,
+      "output_tokens": 1156,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4034,
+      "case_id": "case_237"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3857,
+      "output_tokens": 1370,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 77309,
+      "case_id": "case_238"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5121,
+      "output_tokens": 1182,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3163,
+      "case_id": "case_240"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6131,
+      "output_tokens": 2054,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 84720,
+      "case_id": "case_241"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4020,
+      "output_tokens": 1500,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 86245,
+      "case_id": "case_242"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4148,
+      "output_tokens": 1542,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4150,
+      "case_id": "case_243"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5942,
+      "output_tokens": 1519,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3578,
+      "case_id": "case_244"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5980,
+      "output_tokens": 1179,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4831,
+      "case_id": "case_244"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8266,
+      "output_tokens": 1078,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4111,
+      "case_id": "case_245"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8346,
+      "output_tokens": 1516,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4222,
+      "case_id": "case_245"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6787,
+      "output_tokens": 3194,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 34592,
+      "case_id": "case_246"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4328,
+      "output_tokens": 973,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2936,
+      "case_id": "case_247"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8778,
+      "output_tokens": 2255,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7938,
+      "case_id": "case_249"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5240,
+      "output_tokens": 1319,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4455,
+      "case_id": "case_250"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5682,
+      "output_tokens": 1408,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4226,
+      "case_id": "case_251"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5721,
+      "output_tokens": 1147,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4220,
+      "case_id": "case_251"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4008,
+      "output_tokens": 1359,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4083,
+      "case_id": "case_253"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4579,
+      "output_tokens": 1166,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3448,
+      "case_id": "case_254"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3567,
+      "output_tokens": 1381,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8453,
+      "case_id": "case_255"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7440,
+      "output_tokens": 1865,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4995,
+      "case_id": "case_256"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4107,
+      "output_tokens": 2079,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 10165,
+      "case_id": "case_257"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4150,
+      "output_tokens": 1120,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7199,
+      "case_id": "case_257"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7160,
+      "output_tokens": 2270,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6922,
+      "case_id": "case_258"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4492,
+      "output_tokens": 1451,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4328,
+      "case_id": "case_260"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6306,
+      "output_tokens": 2718,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13662,
+      "case_id": "case_261"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6703,
+      "output_tokens": 1279,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3339,
+      "case_id": "case_261"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3845,
+      "output_tokens": 1608,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5460,
+      "case_id": "case_263"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5350,
+      "output_tokens": 1869,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5539,
+      "case_id": "case_264"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8102,
+      "output_tokens": 2042,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5652,
+      "case_id": "case_265"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8857,
+      "output_tokens": 2303,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5625,
+      "case_id": "case_265"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4896,
+      "output_tokens": 1772,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4324,
+      "case_id": "case_266"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4030,
+      "output_tokens": 1388,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4983,
+      "case_id": "case_267"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4280,
+      "output_tokens": 1361,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3559,
+      "case_id": "case_267"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6865,
+      "output_tokens": 1809,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4385,
+      "case_id": "case_268"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6903,
+      "output_tokens": 1284,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5661,
+      "case_id": "case_268"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7409,
+      "output_tokens": 1944,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4885,
+      "case_id": "case_270"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5963,
+      "output_tokens": 1844,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4772,
+      "case_id": "case_272"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4539,
+      "output_tokens": 1278,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3623,
+      "case_id": "case_273"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4289,
+      "output_tokens": 1470,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4289,
+      "case_id": "case_273"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5905,
+      "output_tokens": 1110,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3434,
+      "case_id": "case_274"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5994,
+      "output_tokens": 1137,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3396,
+      "case_id": "case_274"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5867,
+      "output_tokens": 1252,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 22994,
+      "case_id": "case_275"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4228,
+      "output_tokens": 1197,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4351,
+      "case_id": "case_276"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4847,
+      "output_tokens": 1122,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2808,
+      "case_id": "case_277"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4906,
+      "output_tokens": 1053,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2525,
+      "case_id": "case_277"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5495,
+      "output_tokens": 1138,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5051,
+      "case_id": "case_281"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7743,
+      "output_tokens": 942,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3433,
+      "case_id": "case_282"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7800,
+      "output_tokens": 1749,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4888,
+      "case_id": "case_282"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5877,
+      "output_tokens": 1121,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17264,
+      "case_id": "case_283"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5034,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 74813,
+      "case_id": "case_283"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3728,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 76475,
+      "case_id": "case_285"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4409,
+      "output_tokens": 1260,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17147,
+      "case_id": "case_285"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4406,
+      "output_tokens": 1746,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6033,
+      "case_id": "case_287"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4769,
+      "output_tokens": 1535,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8540,
+      "case_id": "case_288"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4833,
+      "output_tokens": 1073,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4045,
+      "case_id": "case_288"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6120,
+      "output_tokens": 2022,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 29736,
+      "case_id": "case_289"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4912,
+      "output_tokens": 1194,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14080,
+      "case_id": "case_290"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4353,
+      "output_tokens": 1437,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20916,
+      "case_id": "case_291"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7924,
+      "output_tokens": 1729,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 25877,
+      "case_id": "case_293"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6170,
+      "output_tokens": 1195,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 82208,
+      "case_id": "case_294"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5271,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 84994,
+      "case_id": "case_294"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5910,
+      "output_tokens": 2808,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 52849,
+      "case_id": "case_295"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5057,
+      "output_tokens": 1621,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 73560,
+      "case_id": "case_295"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3935,
+      "output_tokens": 2295,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8080,
+      "case_id": "case_296"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3978,
+      "output_tokens": 1679,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4878,
+      "case_id": "case_296"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5647,
+      "output_tokens": 2229,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6001,
+      "case_id": "case_297"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7310,
+      "output_tokens": 1461,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8235,
+      "case_id": "case_298"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4663,
+      "output_tokens": 1084,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3297,
+      "case_id": "case_299"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6541,
+      "output_tokens": 2577,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 10137,
+      "case_id": "case_300"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7207,
+      "output_tokens": 1426,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4677,
+      "case_id": "case_302"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7686,
+      "output_tokens": 1487,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4714,
+      "case_id": "case_303"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7735,
+      "output_tokens": 1807,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8574,
+      "case_id": "case_303"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3998,
+      "output_tokens": 1456,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4374,
+      "case_id": "case_304"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7017,
+      "output_tokens": 2257,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6989,
+      "case_id": "case_305"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4262,
+      "output_tokens": 1407,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5161,
+      "case_id": "case_306"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4419,
+      "output_tokens": 1246,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3621,
+      "case_id": "case_306"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5846,
+      "output_tokens": 1440,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4345,
+      "case_id": "case_307"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4328,
+      "output_tokens": 2000,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6088,
+      "case_id": "case_308"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4385,
+      "output_tokens": 1315,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4888,
+      "case_id": "case_309"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3926,
+      "output_tokens": 1477,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4702,
+      "case_id": "case_311"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4408,
+      "output_tokens": 1113,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3820,
+      "case_id": "case_312"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5680,
+      "output_tokens": 1750,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6392,
+      "case_id": "case_313"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6039,
+      "output_tokens": 2099,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 31531,
+      "case_id": "case_313"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4863,
+      "output_tokens": 1386,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3991,
+      "case_id": "case_314"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6359,
+      "output_tokens": 1510,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3748,
+      "case_id": "case_315"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6446,
+      "output_tokens": 1430,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 25818,
+      "case_id": "case_315"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5469,
+      "output_tokens": 1317,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3008,
+      "case_id": "case_316"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6117,
+      "output_tokens": 1630,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4571,
+      "case_id": "case_317"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6155,
+      "output_tokens": 1360,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14251,
+      "case_id": "case_317"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5886,
+      "output_tokens": 1129,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 38407,
+      "case_id": "case_318"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5917,
+      "output_tokens": 1437,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15716,
+      "case_id": "case_318"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5998,
+      "output_tokens": 2153,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 82925,
+      "case_id": "case_319"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7209,
+      "output_tokens": 1642,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 42561,
+      "case_id": "case_320"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6268,
+      "output_tokens": 239,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14888,
+      "case_id": "case_322"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5143,
+      "output_tokens": 2721,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 41596,
+      "case_id": "case_322"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5795,
+      "output_tokens": 1105,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18668,
+      "case_id": "case_323"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4387,
+      "output_tokens": 1171,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14625,
+      "case_id": "case_325"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3219,
+      "output_tokens": 2016,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 21027,
+      "case_id": "case_326"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5750,
+      "output_tokens": 2015,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 41911,
+      "case_id": "case_327"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7042,
+      "output_tokens": 1602,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3718,
+      "case_id": "case_327"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7708,
+      "output_tokens": 1367,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20726,
+      "case_id": "case_328"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6438,
+      "output_tokens": 2255,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19928,
+      "case_id": "case_328"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4142,
+      "output_tokens": 1330,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13298,
+      "case_id": "case_329"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4498,
+      "output_tokens": 1318,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3627,
+      "case_id": "case_329"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6752,
+      "output_tokens": 1930,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4378,
+      "case_id": "case_330"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6085,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 68162,
+      "case_id": "case_331"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6766,
+      "output_tokens": 1037,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11227,
+      "case_id": "case_331"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5196,
+      "output_tokens": 1784,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 21875,
+      "case_id": "case_332"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5282,
+      "output_tokens": 1476,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 27325,
+      "case_id": "case_333"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6716,
+      "output_tokens": 2243,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5270,
+      "case_id": "case_334"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8220,
+      "output_tokens": 1299,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 32217,
+      "case_id": "case_335"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4463,
+      "output_tokens": 1002,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13806,
+      "case_id": "case_336"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4529,
+      "output_tokens": 926,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 21570,
+      "case_id": "case_336"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5031,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 72757,
+      "case_id": "case_337"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5996,
+      "output_tokens": 1655,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4890,
+      "case_id": "case_337"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4347,
+      "output_tokens": 1325,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4181,
+      "case_id": "case_339"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5183,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 74180,
+      "case_id": "case_340"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5264,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 87172,
+      "case_id": "case_340"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7421,
+      "output_tokens": 2043,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4797,
+      "case_id": "case_342"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4383,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 84406,
+      "case_id": "case_343"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4903,
+      "output_tokens": 1102,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11975,
+      "case_id": "case_343"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5020,
+      "output_tokens": 2409,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 25743,
+      "case_id": "case_346"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5498,
+      "output_tokens": 1694,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18091,
+      "case_id": "case_347"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5938,
+      "output_tokens": 1794,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4090,
+      "case_id": "case_347"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7183,
+      "output_tokens": 1465,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17112,
+      "case_id": "case_348"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7859,
+      "output_tokens": 1456,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3630,
+      "case_id": "case_348"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4828,
+      "output_tokens": 1333,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3188,
+      "case_id": "case_349"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4785,
+      "output_tokens": 1139,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2871,
+      "case_id": "case_350"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4526,
+      "output_tokens": 1535,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3594,
+      "case_id": "case_351"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5913,
+      "output_tokens": 2154,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5185,
+      "case_id": "case_352"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7637,
+      "output_tokens": 2192,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4631,
+      "case_id": "case_353"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3833,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 75719,
+      "case_id": "case_354"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3913,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 84214,
+      "case_id": "case_354"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4792,
+      "output_tokens": 2065,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19831,
+      "case_id": "case_355"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4772,
+      "output_tokens": 1399,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3524,
+      "case_id": "case_358"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6185,
+      "output_tokens": 1388,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14638,
+      "case_id": "case_359"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4184,
+      "output_tokens": 1128,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2840,
+      "case_id": "case_360"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6924,
+      "output_tokens": 1609,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3730,
+      "case_id": "case_361"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4897,
+      "output_tokens": 1353,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3297,
+      "case_id": "case_362"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3750,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 78451,
+      "case_id": "case_364"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4174,
+      "output_tokens": 1203,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 12276,
+      "case_id": "case_364"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4916,
+      "output_tokens": 1077,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 10492,
+      "case_id": "case_365"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5017,
+      "output_tokens": 1594,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 80278,
+      "case_id": "case_366"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5082,
+      "output_tokens": 1847,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 74507,
+      "case_id": "case_366"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6768,
+      "output_tokens": 1826,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 23995,
+      "case_id": "case_367"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6377,
+      "output_tokens": 4096,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 85095,
+      "case_id": "case_367"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6019,
+      "output_tokens": 3408,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 89838,
+      "case_id": "case_370"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4940,
+      "output_tokens": 1826,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19019,
+      "case_id": "case_371"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6166,
+      "output_tokens": 1179,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15874,
+      "case_id": "case_372"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8155,
+      "output_tokens": 1642,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20311,
+      "case_id": "case_374"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6040,
+      "output_tokens": 1371,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 30981,
+      "case_id": "case_375"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8358,
+      "output_tokens": 1905,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 21154,
+      "case_id": "case_376"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6569,
+      "output_tokens": 1226,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 12334,
+      "case_id": "case_377"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6651,
+      "output_tokens": 1258,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13757,
+      "case_id": "case_377"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7046,
+      "output_tokens": 1866,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 25067,
+      "case_id": "case_378"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7421,
+      "output_tokens": 1671,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 26836,
+      "case_id": "case_378"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6680,
+      "output_tokens": 1829,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 21691,
+      "case_id": "case_379"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5741,
+      "output_tokens": 1050,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11729,
+      "case_id": "case_380"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6384,
+      "output_tokens": 1709,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 28147,
+      "case_id": "case_382"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6513,
+      "output_tokens": 1691,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5378,
+      "case_id": "case_382"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7401,
+      "output_tokens": 1695,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 22329,
+      "case_id": "case_383"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5318,
+      "output_tokens": 1341,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14415,
+      "case_id": "case_384"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5415,
+      "output_tokens": 1038,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17098,
+      "case_id": "case_384"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4204,
+      "output_tokens": 1265,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18633,
+      "case_id": "case_385"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7201,
+      "output_tokens": 1754,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 29630,
+      "case_id": "case_386"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4638,
+      "output_tokens": 1876,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5826,
+      "case_id": "case_387"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4723,
+      "output_tokens": 1113,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3173,
+      "case_id": "case_387"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8211,
+      "output_tokens": 1746,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7524,
+      "case_id": "case_388"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4142,
+      "output_tokens": 1070,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2812,
+      "case_id": "case_389"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6045,
+      "output_tokens": 1134,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8427,
+      "case_id": "case_390"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6091,
+      "output_tokens": 1879,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5508,
+      "case_id": "case_390"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6680,
+      "output_tokens": 1963,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5945,
+      "case_id": "case_391"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5353,
+      "output_tokens": 1943,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8243,
+      "case_id": "case_392"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6672,
+      "output_tokens": 2041,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7240,
+      "case_id": "case_393"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8768,
+      "output_tokens": 2368,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9968,
+      "case_id": "case_394"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6531,
+      "output_tokens": 1667,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5030,
+      "case_id": "case_395"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4841,
+      "output_tokens": 1953,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5011,
+      "case_id": "case_396"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6791,
+      "output_tokens": 2498,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7952,
+      "case_id": "case_397"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5084,
+      "output_tokens": 1975,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5360,
+      "case_id": "case_398"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5120,
+      "output_tokens": 1316,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3806,
+      "case_id": "case_399"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4432,
+      "output_tokens": 1726,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5214,
+      "case_id": "case_400"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4942,
+      "output_tokens": 2089,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6323,
+      "case_id": "case_401"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5265,
+      "output_tokens": 2353,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8206,
+      "case_id": "case_402"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5260,
+      "output_tokens": 2982,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7917,
+      "case_id": "case_404"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5197,
+      "output_tokens": 1647,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5202,
+      "case_id": "case_406"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4122,
+      "output_tokens": 1675,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5312,
+      "case_id": "case_407"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4694,
+      "output_tokens": 1394,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8148,
+      "case_id": "case_408"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7013,
+      "output_tokens": 2232,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6552,
+      "case_id": "case_409"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7690,
+      "output_tokens": 1370,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5609,
+      "case_id": "case_411"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7739,
+      "output_tokens": 1634,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5579,
+      "case_id": "case_411"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7798,
+      "output_tokens": 1442,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5715,
+      "case_id": "case_412"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7861,
+      "output_tokens": 1627,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19775,
+      "case_id": "case_412"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4681,
+      "output_tokens": 1309,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17223,
+      "case_id": "case_413"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5062,
+      "output_tokens": 1061,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24862,
+      "case_id": "case_413"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6104,
+      "output_tokens": 1887,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 21129,
+      "case_id": "case_414"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5081,
+      "output_tokens": 1553,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 29250,
+      "case_id": "case_415"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5127,
+      "output_tokens": 1347,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17289,
+      "case_id": "case_415"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7754,
+      "output_tokens": 1292,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 27406,
+      "case_id": "case_416"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4337,
+      "output_tokens": 1226,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19197,
+      "case_id": "case_417"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4413,
+      "output_tokens": 1215,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 23220,
+      "case_id": "case_417"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4178,
+      "output_tokens": 1285,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18128,
+      "case_id": "case_418"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4275,
+      "output_tokens": 1122,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14866,
+      "case_id": "case_418"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6265,
+      "output_tokens": 1916,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 26050,
+      "case_id": "case_419"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6397,
+      "output_tokens": 1956,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 21903,
+      "case_id": "case_419"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4380,
+      "output_tokens": 1187,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11493,
+      "case_id": "case_421"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5443,
+      "output_tokens": 1565,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19204,
+      "case_id": "case_422"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5536,
+      "output_tokens": 1335,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14572,
+      "case_id": "case_422"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4397,
+      "output_tokens": 1534,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17563,
+      "case_id": "case_423"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4477,
+      "output_tokens": 1030,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 25322,
+      "case_id": "case_423"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5039,
+      "output_tokens": 1701,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19195,
+      "case_id": "case_424"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5079,
+      "output_tokens": 1238,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13631,
+      "case_id": "case_424"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3963,
+      "output_tokens": 1275,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 12441,
+      "case_id": "case_425"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4046,
+      "output_tokens": 1067,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15070,
+      "case_id": "case_425"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6596,
+      "output_tokens": 2093,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20651,
+      "case_id": "case_426"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6862,
+      "output_tokens": 1981,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 21001,
+      "case_id": "case_426"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5734,
+      "output_tokens": 1518,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 28330,
+      "case_id": "case_427"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5774,
+      "output_tokens": 1503,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 30320,
+      "case_id": "case_427"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6350,
+      "output_tokens": 1738,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 23714,
+      "case_id": "case_429"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6579,
+      "output_tokens": 1364,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14610,
+      "case_id": "case_429"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4774,
+      "output_tokens": 1769,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 22095,
+      "case_id": "case_430"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4918,
+      "output_tokens": 1598,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4434,
+      "case_id": "case_430"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4500,
+      "output_tokens": 1270,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13405,
+      "case_id": "case_431"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4580,
+      "output_tokens": 1183,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14866,
+      "case_id": "case_431"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6007,
+      "output_tokens": 1528,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20774,
+      "case_id": "case_432"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4980,
+      "output_tokens": 1027,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 12573,
+      "case_id": "case_433"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4382,
+      "output_tokens": 1765,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8724,
+      "case_id": "case_434"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6684,
+      "output_tokens": 2496,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6407,
+      "case_id": "case_435"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4414,
+      "output_tokens": 1728,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4621,
+      "case_id": "case_436"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5716,
+      "output_tokens": 1782,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6395,
+      "case_id": "case_437"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5755,
+      "output_tokens": 1122,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5993,
+      "case_id": "case_437"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4523,
+      "output_tokens": 2281,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6852,
+      "case_id": "case_438"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5062,
+      "output_tokens": 1326,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5181,
+      "case_id": "case_440"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4834,
+      "output_tokens": 2134,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5809,
+      "case_id": "case_441"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7567,
+      "output_tokens": 1967,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6010,
+      "case_id": "case_442"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7752,
+      "output_tokens": 2423,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7139,
+      "case_id": "case_442"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4517,
+      "output_tokens": 1307,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4047,
+      "case_id": "case_443"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7372,
+      "output_tokens": 1479,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4730,
+      "case_id": "case_444"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7429,
+      "output_tokens": 2676,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7607,
+      "case_id": "case_444"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6897,
+      "output_tokens": 2210,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6616,
+      "case_id": "case_446"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5676,
+      "output_tokens": 1545,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5496,
+      "case_id": "case_447"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4014,
+      "output_tokens": 1464,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4194,
+      "case_id": "case_448"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4068,
+      "output_tokens": 1805,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5793,
+      "case_id": "case_448"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6290,
+      "output_tokens": 2486,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7125,
+      "case_id": "case_449"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5609,
+      "output_tokens": 1472,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4174,
+      "case_id": "case_450"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4269,
+      "output_tokens": 1662,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5264,
+      "case_id": "case_451"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4390,
+      "output_tokens": 1007,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3166,
+      "case_id": "case_452"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3829,
+      "output_tokens": 1496,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4305,
+      "case_id": "case_453"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6041,
+      "output_tokens": 2409,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7306,
+      "case_id": "case_454"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8219,
+      "output_tokens": 2083,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5474,
+      "case_id": "case_455"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7366,
+      "output_tokens": 1975,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 23782,
+      "case_id": "case_456"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5678,
+      "output_tokens": 1938,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 21173,
+      "case_id": "case_457"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5215,
+      "output_tokens": 1593,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 26228,
+      "case_id": "case_458"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5261,
+      "output_tokens": 1328,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13770,
+      "case_id": "case_458"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5299,
+      "output_tokens": 1569,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20022,
+      "case_id": "case_459"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5362,
+      "output_tokens": 1191,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18381,
+      "case_id": "case_459"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5020,
+      "output_tokens": 2140,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 22447,
+      "case_id": "case_460"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5180,
+      "output_tokens": 1566,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18489,
+      "case_id": "case_460"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3767,
+      "output_tokens": 1209,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15725,
+      "case_id": "case_461"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3848,
+      "output_tokens": 911,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14696,
+      "case_id": "case_461"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6052,
+      "output_tokens": 1847,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24826,
+      "case_id": "case_462"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6227,
+      "output_tokens": 1711,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 25736,
+      "case_id": "case_462"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5946,
+      "output_tokens": 1964,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 26649,
+      "case_id": "case_463"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6032,
+      "output_tokens": 1813,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 22430,
+      "case_id": "case_463"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5838,
+      "output_tokens": 1560,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14513,
+      "case_id": "case_464"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5918,
+      "output_tokens": 1131,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14096,
+      "case_id": "case_464"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5585,
+      "output_tokens": 2036,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24376,
+      "case_id": "case_465"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5628,
+      "output_tokens": 1314,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 16644,
+      "case_id": "case_466"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6780,
+      "output_tokens": 2023,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24009,
+      "case_id": "case_467"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6857,
+      "output_tokens": 1521,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19634,
+      "case_id": "case_467"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4325,
+      "output_tokens": 1064,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17716,
+      "case_id": "case_468"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4501,
+      "output_tokens": 1662,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18287,
+      "case_id": "case_469"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4596,
+      "output_tokens": 1199,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14910,
+      "case_id": "case_469"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6317,
+      "output_tokens": 1419,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 22203,
+      "case_id": "case_470"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8308,
+      "output_tokens": 1286,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11814,
+      "case_id": "case_471"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8371,
+      "output_tokens": 1349,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15109,
+      "case_id": "case_471"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4870,
+      "output_tokens": 1775,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 23000,
+      "case_id": "case_472"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4948,
+      "output_tokens": 1754,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24595,
+      "case_id": "case_472"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4736,
+      "output_tokens": 1505,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17351,
+      "case_id": "case_473"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5052,
+      "output_tokens": 1301,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18191,
+      "case_id": "case_474"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5109,
+      "output_tokens": 1383,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15564,
+      "case_id": "case_474"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6822,
+      "output_tokens": 1918,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 23121,
+      "case_id": "case_477"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6982,
+      "output_tokens": 690,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7160,
+      "case_id": "case_477"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7132,
+      "output_tokens": 2102,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 27476,
+      "case_id": "case_479"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7252,
+      "output_tokens": 1708,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5304,
+      "case_id": "case_479"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3700,
+      "output_tokens": 1060,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13795,
+      "case_id": "case_480"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6243,
+      "output_tokens": 1624,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 28150,
+      "case_id": "case_481"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6390,
+      "output_tokens": 1770,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5871,
+      "case_id": "case_481"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6770,
+      "output_tokens": 2463,
+      "cost_usd": 0.0,
+      "purpose": "plan",
+      "latency_ms": 6879,
+      "case_id": "case_86"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4090,
+      "output_tokens": 1246,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14057,
+      "case_id": "case_483"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4378,
+      "output_tokens": 1283,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4629,
+      "case_id": "case_484"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4430,
+      "output_tokens": 1294,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4203,
+      "case_id": "case_484"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4174,
+      "output_tokens": 1855,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5384,
+      "case_id": "case_485"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5314,
+      "output_tokens": 1670,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5087,
+      "case_id": "case_486"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5516,
+      "output_tokens": 1566,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5032,
+      "case_id": "case_487"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5559,
+      "output_tokens": 1480,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4186,
+      "case_id": "case_487"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5827,
+      "output_tokens": 1847,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5204,
+      "case_id": "case_488"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5907,
+      "output_tokens": 2003,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5576,
+      "case_id": "case_488"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6395,
+      "output_tokens": 2083,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6084,
+      "case_id": "case_490"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4088,
+      "output_tokens": 2098,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5635,
+      "case_id": "case_491"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4409,
+      "output_tokens": 1468,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4385,
+      "case_id": "case_492"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5890,
+      "output_tokens": 1456,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5063,
+      "case_id": "case_494"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4810,
+      "output_tokens": 1700,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4715,
+      "case_id": "case_495"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4703,
+      "output_tokens": 1798,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5484,
+      "case_id": "case_497"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4045,
+      "output_tokens": 1981,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6039,
+      "case_id": "case_498"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5801,
+      "output_tokens": 1648,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4750,
+      "case_id": "case_499"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5373,
+      "output_tokens": 2487,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7140,
+      "case_id": "case_500"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5282,
+      "output_tokens": 2263,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7571,
+      "case_id": "case_501"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5635,
+      "output_tokens": 1498,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4420,
+      "case_id": "case_502"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5856,
+      "output_tokens": 3125,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 10666,
+      "case_id": "case_503"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6860,
+      "output_tokens": 1704,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4833,
+      "case_id": "case_505"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4385,
+      "output_tokens": 1625,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4644,
+      "case_id": "case_507"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4376,
+      "output_tokens": 1125,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13794,
+      "case_id": "case_507"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3856,
+      "output_tokens": 1133,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3639,
+      "case_id": "case_510"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6487,
+      "output_tokens": 2101,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24044,
+      "case_id": "case_512"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6625,
+      "output_tokens": 2044,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 30191,
+      "case_id": "case_512"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6433,
+      "output_tokens": 1281,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17928,
+      "case_id": "case_513"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5520,
+      "output_tokens": 1830,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19126,
+      "case_id": "case_514"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5599,
+      "output_tokens": 1251,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 12929,
+      "case_id": "case_514"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4936,
+      "output_tokens": 1580,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17049,
+      "case_id": "case_515"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5659,
+      "output_tokens": 1760,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24626,
+      "case_id": "case_516"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5739,
+      "output_tokens": 1268,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 21333,
+      "case_id": "case_516"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7346,
+      "output_tokens": 1506,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14402,
+      "case_id": "case_517"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7424,
+      "output_tokens": 1250,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 16478,
+      "case_id": "case_517"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4986,
+      "output_tokens": 1025,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 12985,
+      "case_id": "case_518"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5086,
+      "output_tokens": 1477,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14707,
+      "case_id": "case_519"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6798,
+      "output_tokens": 1642,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 16819,
+      "case_id": "case_520"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6931,
+      "output_tokens": 946,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9909,
+      "case_id": "case_520"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5350,
+      "output_tokens": 1605,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24317,
+      "case_id": "case_521"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5448,
+      "output_tokens": 1478,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13194,
+      "case_id": "case_521"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5157,
+      "output_tokens": 1496,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 16307,
+      "case_id": "case_522"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5254,
+      "output_tokens": 1252,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11366,
+      "case_id": "case_522"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7398,
+      "output_tokens": 1869,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20798,
+      "case_id": "case_523"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6747,
+      "output_tokens": 1585,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 36459,
+      "case_id": "case_525"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6812,
+      "output_tokens": 1328,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17950,
+      "case_id": "case_525"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4608,
+      "output_tokens": 1798,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24231,
+      "case_id": "case_526"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4694,
+      "output_tokens": 1782,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 26531,
+      "case_id": "case_526"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4949,
+      "output_tokens": 1679,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14866,
+      "case_id": "case_528"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5621,
+      "output_tokens": 1462,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15419,
+      "case_id": "case_528"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5945,
+      "output_tokens": 1832,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 22607,
+      "case_id": "case_529"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6026,
+      "output_tokens": 1855,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 26211,
+      "case_id": "case_529"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7406,
+      "output_tokens": 1866,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18376,
+      "case_id": "case_531"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7457,
+      "output_tokens": 1497,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 16927,
+      "case_id": "case_531"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5591,
+      "output_tokens": 1305,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19548,
+      "case_id": "case_532"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6532,
+      "output_tokens": 1797,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20781,
+      "case_id": "case_533"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3958,
+      "output_tokens": 1429,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11647,
+      "case_id": "case_534"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4096,
+      "output_tokens": 1145,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 10094,
+      "case_id": "case_534"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4006,
+      "output_tokens": 1415,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 16830,
+      "case_id": "case_535"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4086,
+      "output_tokens": 1308,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 22681,
+      "case_id": "case_535"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8360,
+      "output_tokens": 1665,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18055,
+      "case_id": "case_536"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8494,
+      "output_tokens": 3145,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9787,
+      "case_id": "case_536"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4811,
+      "output_tokens": 1737,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17765,
+      "case_id": "case_537"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4978,
+      "output_tokens": 1916,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5616,
+      "case_id": "case_537"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6620,
+      "output_tokens": 1730,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20883,
+      "case_id": "case_538"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6614,
+      "output_tokens": 1720,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 21176,
+      "case_id": "case_539"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6683,
+      "output_tokens": 1783,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8038,
+      "case_id": "case_539"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5358,
+      "output_tokens": 1554,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15039,
+      "case_id": "case_541"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6252,
+      "output_tokens": 1540,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24920,
+      "case_id": "case_542"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6453,
+      "output_tokens": 1083,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3478,
+      "case_id": "case_542"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6757,
+      "output_tokens": 1802,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5700,
+      "case_id": "case_543"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6453,
+      "output_tokens": 1362,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4251,
+      "case_id": "case_544"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3901,
+      "output_tokens": 1342,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3563,
+      "case_id": "case_545"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5461,
+      "output_tokens": 1446,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4486,
+      "case_id": "case_546"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5107,
+      "output_tokens": 2312,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6499,
+      "case_id": "case_547"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4686,
+      "output_tokens": 830,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2829,
+      "case_id": "case_548"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6844,
+      "output_tokens": 1940,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6076,
+      "case_id": "case_550"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4657,
+      "output_tokens": 1808,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4980,
+      "case_id": "case_551"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4970,
+      "output_tokens": 1979,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4924,
+      "case_id": "case_552"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4415,
+      "output_tokens": 1524,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4633,
+      "case_id": "case_553"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4689,
+      "output_tokens": 1583,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5263,
+      "case_id": "case_554"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4146,
+      "output_tokens": 1176,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2853,
+      "case_id": "case_555"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5461,
+      "output_tokens": 2330,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5904,
+      "case_id": "case_556"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4553,
+      "output_tokens": 1177,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3464,
+      "case_id": "case_557"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4156,
+      "output_tokens": 918,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2677,
+      "case_id": "case_559"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5155,
+      "output_tokens": 2065,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 28896,
+      "case_id": "case_561"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4050,
+      "output_tokens": 953,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3161,
+      "case_id": "case_562"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4946,
+      "output_tokens": 1629,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4206,
+      "case_id": "case_565"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4823,
+      "output_tokens": 1462,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8916,
+      "case_id": "case_567"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5704,
+      "output_tokens": 1688,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5414,
+      "case_id": "case_568"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4051,
+      "output_tokens": 687,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2557,
+      "case_id": "case_569"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7358,
+      "output_tokens": 1606,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 27546,
+      "case_id": "case_570"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6073,
+      "output_tokens": 1535,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5791,
+      "case_id": "case_571"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3958,
+      "output_tokens": 1011,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14623,
+      "case_id": "case_572"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4823,
+      "output_tokens": 1286,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13027,
+      "case_id": "case_573"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4893,
+      "output_tokens": 1755,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3227,
+      "case_id": "case_573"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7613,
+      "output_tokens": 1588,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14223,
+      "case_id": "case_574"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7738,
+      "output_tokens": 1070,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11207,
+      "case_id": "case_574"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8040,
+      "output_tokens": 1790,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 23734,
+      "case_id": "case_575"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8117,
+      "output_tokens": 1674,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19387,
+      "case_id": "case_575"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3718,
+      "output_tokens": 1184,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18345,
+      "case_id": "case_576"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4030,
+      "output_tokens": 1291,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 35192,
+      "case_id": "case_577"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4110,
+      "output_tokens": 1102,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 16471,
+      "case_id": "case_577"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6756,
+      "output_tokens": 1833,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20982,
+      "case_id": "case_578"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6821,
+      "output_tokens": 1475,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24923,
+      "case_id": "case_578"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6043,
+      "output_tokens": 1953,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 28578,
+      "case_id": "case_579"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6331,
+      "output_tokens": 1567,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 21467,
+      "case_id": "case_579"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4335,
+      "output_tokens": 1247,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13805,
+      "case_id": "case_580"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4415,
+      "output_tokens": 1186,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15744,
+      "case_id": "case_580"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3951,
+      "output_tokens": 1120,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14469,
+      "case_id": "case_581"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4331,
+      "output_tokens": 1424,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17614,
+      "case_id": "case_582"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4426,
+      "output_tokens": 1140,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 10871,
+      "case_id": "case_582"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6238,
+      "output_tokens": 1791,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 81807,
+      "case_id": "case_584"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6829,
+      "output_tokens": 1895,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18055,
+      "case_id": "case_585"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6914,
+      "output_tokens": 1725,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24347,
+      "case_id": "case_585"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5802,
+      "output_tokens": 2034,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 45402,
+      "case_id": "case_586"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5933,
+      "output_tokens": 2031,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7753,
+      "case_id": "case_586"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3456,
+      "output_tokens": 1358,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19513,
+      "case_id": "case_587"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3537,
+      "output_tokens": 1136,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 16649,
+      "case_id": "case_587"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6669,
+      "output_tokens": 1643,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 27372,
+      "case_id": "case_588"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6715,
+      "output_tokens": 1510,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15434,
+      "case_id": "case_588"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4489,
+      "output_tokens": 1076,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15636,
+      "case_id": "case_589"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3784,
+      "output_tokens": 1260,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 12665,
+      "case_id": "case_590"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3866,
+      "output_tokens": 1122,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13735,
+      "case_id": "case_590"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4785,
+      "output_tokens": 1992,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 28227,
+      "case_id": "case_591"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4995,
+      "output_tokens": 2075,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9634,
+      "case_id": "case_591"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6347,
+      "output_tokens": 1829,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 23102,
+      "case_id": "case_592"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4567,
+      "output_tokens": 1227,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15902,
+      "case_id": "case_593"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4732,
+      "output_tokens": 1962,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6668,
+      "case_id": "case_593"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4325,
+      "output_tokens": 1010,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9020,
+      "case_id": "case_595"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6280,
+      "output_tokens": 1523,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 28385,
+      "case_id": "case_596"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5745,
+      "output_tokens": 1112,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3290,
+      "case_id": "case_597"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8252,
+      "output_tokens": 1232,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9675,
+      "case_id": "case_598"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8309,
+      "output_tokens": 2166,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7570,
+      "case_id": "case_598"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3381,
+      "output_tokens": 1462,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4627,
+      "case_id": "case_599"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3425,
+      "output_tokens": 1438,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4121,
+      "case_id": "case_599"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5353,
+      "output_tokens": 1942,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5604,
+      "case_id": "case_600"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6631,
+      "output_tokens": 1671,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5393,
+      "case_id": "case_601"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6735,
+      "output_tokens": 736,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 2746,
+      "case_id": "case_601"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4099,
+      "output_tokens": 2115,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5869,
+      "case_id": "case_602"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4213,
+      "output_tokens": 2135,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6902,
+      "case_id": "case_603"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4211,
+      "output_tokens": 1783,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5566,
+      "case_id": "case_604"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4321,
+      "output_tokens": 2075,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6675,
+      "case_id": "case_604"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4865,
+      "output_tokens": 1904,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 6710,
+      "case_id": "case_605"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4267,
+      "output_tokens": 1382,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4872,
+      "case_id": "case_606"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4565,
+      "output_tokens": 1888,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5579,
+      "case_id": "case_607"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4608,
+      "output_tokens": 1178,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 3152,
+      "case_id": "case_607"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5695,
+      "output_tokens": 2552,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 7114,
+      "case_id": "case_608"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4487,
+      "output_tokens": 1250,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4527,
+      "case_id": "case_609"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4007,
+      "output_tokens": 1787,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5315,
+      "case_id": "case_610"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4052,
+      "output_tokens": 1256,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 13629,
+      "case_id": "case_610"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5783,
+      "output_tokens": 1872,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8747,
+      "case_id": "case_611"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6899,
+      "output_tokens": 2381,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 11447,
+      "case_id": "case_612"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5888,
+      "output_tokens": 1768,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 5534,
+      "case_id": "case_613"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5885,
+      "output_tokens": 1498,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14715,
+      "case_id": "case_613"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6801,
+      "output_tokens": 1807,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 25586,
+      "case_id": "case_614"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6881,
+      "output_tokens": 1551,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17286,
+      "case_id": "case_614"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5553,
+      "output_tokens": 1636,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19697,
+      "case_id": "case_617"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6534,
+      "output_tokens": 1725,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19789,
+      "case_id": "case_618"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4390,
+      "output_tokens": 1244,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 12327,
+      "case_id": "case_619"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4467,
+      "output_tokens": 1190,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17324,
+      "case_id": "case_619"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4852,
+      "output_tokens": 1847,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19950,
+      "case_id": "case_620"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4938,
+      "output_tokens": 1797,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 23362,
+      "case_id": "case_620"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6485,
+      "output_tokens": 1439,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19355,
+      "case_id": "case_621"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4235,
+      "output_tokens": 1251,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 24493,
+      "case_id": "case_622"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6195,
+      "output_tokens": 1526,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15120,
+      "case_id": "case_624"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6282,
+      "output_tokens": 1280,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 16476,
+      "case_id": "case_624"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5913,
+      "output_tokens": 1782,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 25349,
+      "case_id": "case_625"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5993,
+      "output_tokens": 1366,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 15026,
+      "case_id": "case_625"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4805,
+      "output_tokens": 1399,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17382,
+      "case_id": "case_626"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4885,
+      "output_tokens": 947,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 8028,
+      "case_id": "case_626"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6397,
+      "output_tokens": 1868,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20634,
+      "case_id": "case_627"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5567,
+      "output_tokens": 1912,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 23846,
+      "case_id": "case_628"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5798,
+      "output_tokens": 2217,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 23047,
+      "case_id": "case_629"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5931,
+      "output_tokens": 1538,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 18540,
+      "case_id": "case_629"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5015,
+      "output_tokens": 1753,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 33844,
+      "case_id": "case_631"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6522,
+      "output_tokens": 1900,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 26869,
+      "case_id": "case_632"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7020,
+      "output_tokens": 1715,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 32182,
+      "case_id": "case_632"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4342,
+      "output_tokens": 1180,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 14523,
+      "case_id": "case_634"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4366,
+      "output_tokens": 1478,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 17729,
+      "case_id": "case_635"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4449,
+      "output_tokens": 944,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 9639,
+      "case_id": "case_635"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5595,
+      "output_tokens": 1589,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20523,
+      "case_id": "case_638"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5635,
+      "output_tokens": 1523,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 16678,
+      "case_id": "case_638"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5710,
+      "output_tokens": 1653,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 26883,
+      "case_id": "case_639"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5784,
+      "output_tokens": 1542,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 22243,
+      "case_id": "case_639"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7652,
+      "output_tokens": 1748,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 19465,
+      "case_id": "case_640"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7690,
+      "output_tokens": 2004,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 26641,
+      "case_id": "case_641"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8299,
+      "output_tokens": 1764,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 20429,
+      "case_id": "case_641"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7572,
+      "output_tokens": 2191,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 30140,
+      "case_id": "case_642"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7665,
+      "output_tokens": 1493,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4700,
+      "case_id": "case_642"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7577,
+      "output_tokens": 1623,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 23750,
+      "case_id": "case_643"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7670,
+      "output_tokens": 1366,
+      "cost_usd": 0.0,
+      "purpose": "plan_resumed",
+      "latency_ms": 4360,
+      "case_id": "case_643"
+    },
+    {
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6384,
+      "output_tokens": 2637,
+      "cost_usd": 0.0,
+      "purpose": "plan",
+      "latency_ms": 8591,
+      "case_id": "case_482"
+    }
+  ],
+  "notes": [
+    "Hybrid LLM + deterministic guard run using openai_compat/auto (vision=off)."
+  ]
+}

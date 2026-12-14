@@ -1,0 +1,89 @@
+{
+  "case_id": "case_598",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": 20.0,
+    "one_time_fee_usd": 16.0,
+    "estimated_test_cost_usd": 56.0,
+    "start_date": "2026-05-13",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_303",
+      "scope_304"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_34"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_303"
+      },
+      "allocation_usd": 60
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_304"
+      },
+      "allocation_usd": 82
+    }
+  ],
+  "baseline_unallocated_budget_usd": 65,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8252,
+      "output_tokens": 1232,
+      "cost_usd": 0.0,
+      "latency_ms": 9675,
+      "guard_passed": false,
+      "guard_errors": [
+        "Funded placement (ad_34,scope_304) has no supporting delivery/report/scope cited in evidence_refs."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8309,
+      "output_tokens": 2166,
+      "cost_usd": 0.0,
+      "latency_ms": 7570,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_598",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_303\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_304\"},\"allocation_usd\":82}]",
+    "unallocated_budget_usd": "65",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_303\"},\"spend_usd\":100.0,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_303\"},\"spend_usd\":100.0,\"qualifying_outcomes\":27,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":12.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_304\"},\"spend_usd\":100.0,\"qualifying_outcomes\":14,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":6.82,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_33\",\"element\":\"Compatibility cue & CTA\",\"proposed_change\":\"Replace ad_33's implicit fit message with an explicit 'Check your iPhone model' call-out in the image stack and switch the CTA from 'Shop now' to 'Shop compatible' to target the 'buyers checking phone model' intent.\",\"reference\":\"ad_33: media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg through media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg; CTA 'Shop now' from ad_32/ad_35 peer context\",\"reason\":\"The client's goal is to ensure buyers check their phone model; ad_33 has confirmed outcomes but a generic 'Shop now' CTA (derived from the video peers ad_32/ad_35 using the same video asset) that does not explicitly address compatibility. ad_34 shows lower cost in Mumbai but high returns, implying the product mix/message may drive returns; making compatibility explicit via ad_33's multi-image fit & finish creative should reduce mismatched orders.\",\"source_id\":\"ad_33\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_33 current 'Shop now' CTA & fit-and-finish 8-image carousel\",\"ad_33 revised CTA 'Shop compatible' & fit-and-finish 8-image carousel with 'Check your iPhone model' overlay on slide 1\"],\"varied\":[\"CTA text ('Shop now' vs 'Shop compatible')\",\"Slide 1 overlay text ('Fit & Finish' vs 'Check your iPhone model')\"],\"held_fixed\":[\"Scope: Mumbai (scope_303)\",\"Audience: shoppers with compatible iPhones, iOS, en-IN, 18+\",\"Media: ad_33 fit-and-finish image set (media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg to -08.jpg)\",\"Budget per arm: $20\",\"Placement: facebook_feed, mobile\"],\"decision_rule\":\"Adopt the 'Shop compatible' arm if it lowers cost_per_outcome below ad_33's baseline of $5.00 AND keeps eligible_case_return_rate <= 10.0% after the return window settles.\",\"estimated_cost_usd\":56,\"available_for_test_usd\":65,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_598\",\"detail\":\"Case context: DailyObjects Stack Leatherette case campaign; success metric is cost_per_outcome for retained eligible orders.\"},{\"source_id\":\"campaign_briefs/dailyobjects.md\",\"detail\":\"Campaign brief: 'Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle'; decision deadline within 48h of reporting cutoff.\"},{\"source_id\":\"scope_303\",\"detail\":\"Mumbai placement cap $106; eligible audience 'shoppers with compatible iPhones'.\"},{\"source_id\":\"scope_304\",\"detail\":\"Delhi NCR placement cap $82; eligible audience 'shoppers with compatible iPhones'.\"},{\"source_id\":\"ad-limit_34\",\"detail\":\"Active ad limit for ad_33 in scope_303: max_spend_usd=$60, effective 2026-05-12.\"},{\"source_id\":\"delivery_774\",\"detail\":\"ad_33 delivered in scope_303 with $100 spend on 2026-05-02.\"},{\"source_id\":\"outcome-report_1547\",\"detail\":\"ad_33 confirmed 20 qualifying outcomes in scope_303.\"},{\"source_id\":\"secondary-report_843\",\"detail\":\"ad_33 eligible_case_return_rate 6.38% (3/47), within 10% limit.\"},{\"source_id\":\"delivery_776\",\"detail\":\"ad_34 delivered in scope_303 with $100 spend on 2026-05-02.\"},{\"source_id\":\"outcome-report_1551\",\"detail\":\"ad_34 confirmed 27 qualifying outcomes in scope_303.\"},{\"source_id\":\"secondary-report_845\",\"detail\":\"ad_34 eligible_case_return_rate 12.73% (7/55), exceeds 10% limit.\"},{\"source_id\":\"delivery_775\",\"detail\":\"ad_34 delivered in scope_304 with $100 spend on 2026-05-02.\"},{\"source_id\":\"outcome-report_1549\",\"detail\":\"ad_34 confirmed 14 qualifying outcomes in scope_304.\"},{\"source_id\":\"secondary-report_844\",\"detail\":\"ad_34 eligible_case_return_rate 6.82% (3/44), within 10% limit.\"},{\"source_id\":\"ad_33\",\"detail\":\"ad_33 uses 8-image fit-and-finish carousel (media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg to -08.jpg); no explicit compatibility CTA in current summary.\"},{\"source_id\":\"ad_34\",\"detail\":\"ad_34 uses single image media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg.\"},{\"source_id\":\"ad_32\",\"detail\":\"Peer video ad with CTA 'Shop now' using media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4; demonstrates baseline CTA style.\"},{\"source_id\":\"ad_35\",\"detail\":\"Peer video ad with CTA 'Shop now' using same video asset as ad_32; confirms 'Shop now' is the current default CTA in this campaign.\"}]",
+    "rationale": "The frozen plan allocates $60 to ad_33 in Mumbai (respecting ad-limit_34's $60 cap) and $82 to ad_34 in Delhi NCR, leaving $65 unallocated. The proposed $56 A/B test fits within this unallocated balance and tests whether explicitly leading with compatibility ('Check your iPhone model' + 'Shop compatible' CTA) on ad_33's proven fit-and-finish carousel reduces returns compared to the current generic 'Shop now' CTA. Switch is justified only if cost_per_outcome improves from the $5.00 baseline and return rate stays ≤10%. What would change the plan: if the 'Shop compatible' arm shows a cost_per_outcome above $5.00 or return rate above 10% after the 48h decision window, we would instead shift the $56 test budget to ad_34's Delhi NCR placement (which met secondary limits at $7.14/outcome) to scale the compliant regional winner rather than iterating Mumbai creative."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "case_id": "case_608",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-03-14",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1055",
+      "scope_1056"
+    ],
+    "ineligible_scopes": [
+      "scope_1057"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_1056"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5695,
+      "output_tokens": 2552,
+      "cost_usd": 0.0,
+      "latency_ms": 7114,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_608",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1056\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1055\"},\"spend_usd\":771.0,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":5.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1055\"},\"spend_usd\":771.0,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1056\"},\"spend_usd\":771.0,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1056\"},\"spend_usd\":771.0,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_29\",\"element\":\"cta\",\"proposed_change\":\"Maintain 'Learn More' CTA to align with the video asset's informational structure, as 'Learn More' drives qualification for households needing to verify phone compatibility and number porting steps before committing to a $0 down payment plan.\",\"reference\":\"'Learn More' CTA on ad_29 (media/att/bring-your-phone-video-1001434886017838.mp4)\",\"reason\":\"ad_29 achieved the lowest cost_per_outcome ($4.94) in scope_1056 with a transfer failure rate of 7.47% (under the 10% limit). The 'Learn More' CTA likely reduces friction for the complex 'four distinct lines + port completion' qualification by allowing users to verify eligibility before purchase, whereas 'Shop Now' (ad_28) resulted in a higher cost of $9.88 in the same scope.\",\"source_id\":\"secondary-report_1992\"},{\"ad_variant_id\":\"ad_28\",\"element\":\"cta\",\"proposed_change\":\"Consider testing 'Learn More' instead of 'Shop Now' on the static image asset to see if the efficiency gain seen in ad_29 (video + Learn More) replicates on static imagery.\",\"reference\":\"'Shop Now' CTA on ad_28 (media/att/bring-your-phone-still-1448495016928983.jpg)\",\"reason\":\"ad_28 in scope_1056 had a cost_per_outcome of $9.88 and a transfer failure rate of 6.67%. While the transfer rate is excellent, the cost is significantly higher than ad_29's $4.94 in the same scope. The 'Shop Now' CTA may be too aggressive for a multi-line switch requiring port completion, leading to higher churn or drop-off before the 7-day qualification window closes.\",\"source_id\":\"secondary-report_1991\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_29 (Video, 'Learn More' CTA)\",\"ad_28 (Image, 'Shop Now' CTA)\"],\"varied\":[\"ad_format (video vs static image)\",\"cta_text ('Learn More' vs 'Shop Now')\"],\"held_fixed\":[\"scope_1056 (Dallas-Fort Worth, Desktop, iOS, 45-54)\",\"budget_allocation ($145 total for ad_29 in baseline, but test would split)\"],\"decision_rule\":\"Select the variant with the lower cost_per_outcome provided the number_transfer_failure_rate remains <= 10.0%.\",\"estimated_cost_usd\":0.0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_608\",\"detail\":\"Objective=cost_per_outcome, budget=$145, secondary limit number_transfer_failure_rate <= 10.0%, cutoff=2026-03-14.\"},{\"source_id\":\"att.md\",\"detail\":\"Campaign brief for campaign_06 (AT&T · Switch the whole household). Success criteria require 4 active lines and completed transfers within 7 days.\"},{\"source_id\":\"scope_1056\",\"detail\":\"Eligible placement in Dallas-Fort Worth, Desktop, max_spend_usd=145.0. This is the only scope eligible for the full $145 budget.\"},{\"source_id\":\"delivery_1923\",\"detail\":\"ad_29 ran in scope_1056 on 2025-10-10 with spend=$771.\"},{\"source_id\":\"outcome-report_4043\",\"detail\":\"Qualifying outcome report for (ad_29, scope_1056): status=confirmed, outcomes=156.\"},{\"source_id\":\"secondary-report_1992\",\"detail\":\"number_transfer_failure_rate for (ad_29, scope_1056) was 7.47% (52/696). Meets limit of 10.0%.\"},{\"source_id\":\"delivery_1922\",\"detail\":\"ad_28 ran in scope_1056 on 2025-10-10 with spend=$771.\"},{\"source_id\":\"outcome-report_4041\",\"detail\":\"Qualifying outcome report for (ad_28, scope_1056): status=confirmed, outcomes=78.\"},{\"source_id\":\"secondary-report_1991\",\"detail\":\"number_transfer_failure_rate for (ad_28, scope_1056) was 6.67% (12/180). Meets limit of 10.0%.\"},{\"source_id\":\"ad_29\",\"detail\":\"Creative summary: Video asset 'bring-your-phone-video-1001434886017838.mp4' with CTA 'Learn More'.\"},{\"source_id\":\"ad_28\",\"detail\":\"Creative summary: Static image 'bring-your-phone-still-1448495016928983.jpg' with CTA 'Shop Now'.\"}]",
+    "rationale": "The plan allocates the full $145 to ad_29 in scope_1056 because it demonstrates the highest efficiency (lowest cost_per_outcome of $4.94) among all eligible variants, while maintaining a number_transfer_failure_rate of 7.47%, which is safely below the 10% secondary limit. The breakdown that matters most is the divergence in cost_per_outcome between ad_29 ($4.94) and ad_28 ($9.88) in the same desktop scope, suggesting that the video format combined with the 'Learn More' CTA is significantly more effective at converting households to complete the multi-line switch and port requirements than the static image with 'Shop Now'. Although scope_1055 (mobile) shows ad_28 is more efficient ($5.84 vs $9.18), it has a $0 max_spend cap, leaving no budget path there. What would change the plan: if a future A/B test reveals that 'Shop Now' on video assets reduces transfer failure rates below 5% without increasing cost, or if scope_1055 becomes eligible for spend, the allocation would shift to prioritize the mobile channel where ad_28 is already confirmed efficient."
+  }
+}

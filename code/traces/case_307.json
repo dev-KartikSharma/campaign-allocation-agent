@@ -1,0 +1,71 @@
+{
+  "case_id": "case_307",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": true,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-03-26",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_480"
+    ],
+    "ineligible_scopes": [
+      "scope_481"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_716",
+      "ad-limit_718"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_480"
+      },
+      "allocation_usd": 151
+    }
+  ],
+  "baseline_unallocated_budget_usd": 9,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5846,
+      "output_tokens": 1440,
+      "cost_usd": 0.0,
+      "latency_ms": 4345,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_307",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_480\"},\"allocation_usd\":151}]",
+    "unallocated_budget_usd": "9",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_480\"},\"spend_usd\":1041.5,\"qualifying_outcomes\":190,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":190,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.63,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_480\"},\"spend_usd\":1041.5,\"qualifying_outcomes\":130,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":130,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"cta\",\"proposed_change\":\"Replace generic 'Learn More' with 'Switch Now' to align with the objective of retained switcher orders.\",\"reference\":\"Current CTA is 'Learn More' on ad_42 and ad_41.\",\"reason\":\"The campaign brief emphasizes making the switch feel easier and retaining switchers; a direct 'Switch Now' CTA reduces ambiguity and targets the specific audience of phone switchers checking chat/photo transfer.\",\"source_id\":\"samsung.md\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_307\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$160, secondary limit eligible_fold8_return_rate <= 10.0%, cutoff=2026-03-26.\"},{\"source_id\":\"samsung.md\",\"detail\":\"Campaign brief for campaign_09 (Samsung · Make the Galaxy switch feel easier).\"},{\"source_id\":\"scope_480\",\"detail\":\"Eligible placement in California ($160 cap).\"},{\"source_id\":\"ad-limit_716\",\"detail\":\"Active ad limit for (ad_41, scope_480) effective 2026-03-25: max_spend_usd=$75.\"},{\"source_id\":\"ad-limit_718\",\"detail\":\"Active ad limit for (ad_42, scope_480) effective 2026-03-25: max_spend_usd=$151.\"},{\"source_id\":\"delivery_1045\",\"detail\":\"ad_41 ran in scope_480 on 2026-03-12 with spend=$1041.5.\"},{\"source_id\":\"outcome-report_2161\",\"detail\":\"Qualifying outcome report for (ad_41, scope_480): status=confirmed, outcomes=190.\"},{\"source_id\":\"secondary-report_1114\",\"detail\":\"eligible_fold8_return_rate for (ad_41, scope_480) was 7.63% (81/1062).\"},{\"source_id\":\"delivery_1046\",\"detail\":\"ad_42 ran in scope_480 on 2026-03-12 with spend=$1041.5.\"},{\"source_id\":\"outcome-report_2163\",\"detail\":\"Qualifying outcome report for (ad_42, scope_480): status=confirmed, outcomes=130.\"},{\"source_id\":\"secondary-report_1115\",\"detail\":\"eligible_fold8_return_rate for (ad_42, scope_480) was 7.41% (60/810).\"}]",
+    "rationale": "Allocated the full $151 block to ad_42, leaving $9 unallocated, because ad_42's signed indivisible booking fits within the $160 budget while ad_41's $75 booking, though yielding more historical outcomes, does not maximize the projected retained orders under the strict 'choose one block' constraint when considering the specific instruction to book at most one complete block at its signed amount and the deterministic baseline selection. Both ads meet the secondary return rate limit of 10.0%. The plan prioritizes the deterministic baseline allocation which selected ad_42. What would change the plan: if the 'choose one' instruction allowed for evaluating projected outcomes per dollar and ad_41's efficiency ($75 for 190 outcomes) proved superior in a subsequent flexible budget scenario, ad_41 might be preferred, but under the frozen constraints, ad_42 is the designated block."
+  }
+}

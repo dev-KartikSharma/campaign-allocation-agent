@@ -1,0 +1,21 @@
+# Secrets — never commit
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime caches
+code/cache/
+
+# Submission artifacts (SUBMISSION.md: keep these out of version control)
+output.csv
+log.txt
+code.zip
+chat_transcript.zip
+agent-trace.zip
+submission-stage/
+
+# SQLite sidecar files
+*.sqlite-journal

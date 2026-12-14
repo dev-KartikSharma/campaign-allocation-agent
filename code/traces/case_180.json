@@ -1,0 +1,83 @@
+{
+  "case_id": "case_180",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_411"
+    ],
+    "ineligible_scopes": [
+      "scope_412"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_411"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4092,
+      "output_tokens": 1853,
+      "cost_usd": 0.0,
+      "latency_ms": 7069,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='ad_50_vs_ad_51_net_value_vs_delivery_risk'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4150,
+      "output_tokens": 2145,
+      "cost_usd": 0.0,
+      "latency_ms": 6634,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id=None."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_180",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_411\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_411\"},\"spend_usd\":1048.08,\"qualifying_outcomes\":209,\"primary\":{\"name\":\"net_value\",\"value\":4385.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_411\"},\"spend_usd\":1048.08,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"net_value\",\"value\":2955.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_50\",\"element\":\"cta\",\"proposed_change\":\"Standardize CTA case to 'Shop now'\",\"reference\":\"'Shop now'\",\"reason\":\"ad_50 already uses lowercase 'Shop now', which matches the dominant pattern in ad_52 and ad_159; ad_51 and ad_53 use title-case 'Shop Now', creating inconsistency across creative variants targeting the same Northeast audience.\",\"source_id\":\"ad_50\"},{\"ad_variant_id\":\"ad_50\",\"element\":\"media_asset\",\"proposed_change\":\"Verify video segment retention data before next cycle\",\"reference\":\"calico-critters-cozy-cottage-1540755104503237.mp4\",\"reason\":\"Creative summary notes vision_analyzed=false for ad_50's video asset; confirming segment-level engagement will inform whether the Cozy Cottage video outperforms the Country Home asset (used by ad_51) in future iterations.\",\"source_id\":\"media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_50 (Cozy Cottage video, 'Shop now')\",\"ad_51 (Country Home video, 'Shop Now')\"],\"varied\":[\"playset_theme\",\"cta_case\"],\"held_fixed\":[\"scope_411\",\"platform=instagram_feed\",\"device=mobile\",\"os=iOS\",\"language=en-US\",\"age_band=55+\"],\"decision_rule\":\"If ad_50's late_gift_delivery_rate exceeds 8.0% in next delivery window, shift remaining budget to ad_51 which demonstrated 6.0% rate and $1430 lower net value but safer delivery performance.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_180\",\"detail\":\"Objective=net_value, budget=$125, secondary limit late_gift_delivery_rate <= 8.0%, cutoff=2026-12-20.\"},{\"source_id\":\"barnes-and-noble.md\",\"detail\":\"Campaign brief for campaign_11 (Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble).\"},{\"source_id\":\"scope_411\",\"detail\":\"Eligible placement in Northeast ($125 cap).\"},{\"source_id\":\"delivery_940\",\"detail\":\"ad_50 ran in scope_411 on 2026-11-22 with spend=$1048.08.\"},{\"source_id\":\"outcome-report_1919\",\"detail\":\"Qualifying outcome report for (ad_50, scope_411): status=confirmed, outcomes=209.\"},{\"source_id\":\"secondary-report_1009\",\"detail\":\"late_gift_delivery_rate for (ad_50, scope_411) was 8.0% (52/650).\"},{\"source_id\":\"delivery_941\",\"detail\":\"ad_51 ran in scope_411 on 2026-11-22 with spend=$1048.08.\"},{\"source_id\":\"outcome-report_1921\",\"detail\":\"Qualifying outcome report for (ad_51, scope_411): status=confirmed, outcomes=154.\"},{\"source_id\":\"secondary-report_1010\",\"detail\":\"late_gift_delivery_rate for (ad_51, scope_411) was 6.0% (66/1100).\"}]",
+    "rationale": "The $125 allocation favors ad_50 because its confirmed net value ($4385.92) and qualifying outcomes (209) outperform ad_51 ($2955.92, 154 outcomes) under the same scope_411 conditions, while both ads meet the late delivery rate cap. ad_50's 8.0% delivery rate exactly meets the 8.0% limit with zero headroom, making ad_51's 6.0% rate a safer fallback if delivery performance degrades in subsequent windows. No new test slot is funded since unallocated budget is $0, but a proposed comparison between ad_50 and ad_51 defines the decision rule for reallocation. What would change the plan: if ad_50's next delivery window shows late_gift_delivery_rate above 8.0% or if ad_51's net value narrows the gap to within 10% while maintaining ≤6% delivery rate, shift remaining spend to ad_51 for safer secondary metric compliance."
+  }
+}

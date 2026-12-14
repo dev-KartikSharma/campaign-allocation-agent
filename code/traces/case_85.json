@@ -1,0 +1,70 @@
+{
+  "case_id": "case_85",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_213"
+    ],
+    "ineligible_scopes": [
+      "scope_214"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_85"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_213"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4997,
+      "output_tokens": 1592,
+      "cost_usd": 0.0,
+      "latency_ms": 5429,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_85",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_213\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_174\",\"scope\":{\"scope_id\":\"scope_213\"},\"spend_usd\":476.84,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_213\"},\"spend_usd\":476.84,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":9.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_174\",\"element\":\"opening headline and copy\",\"reference\":\"ad_174 opening line: “Check the PUMA app for products you can order during the drop.”\",\"proposed_change\":\"Do not apply the creative edit from ad_174 to ad_97 for the next Colorado flight.\",\"reason\":\"While ad_174 demonstrated better cost_per_outcome ($3.24 vs $5.68) in ab-test_85, its seven_day_uninstall_rate is pending. The client's question and secondary limit require confirmed compliance (<10%) before applying changes. ad_97 is the only variant with a confirmed uninstall rate (9.47%) that meets the limit.\",\"source_id\":\"ad_174\"},{\"ad_variant_id\":\"ad_97\",\"element\":\"creative stability\",\"reference\":\"ad_97 copy/CTA: “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” / “Install Now”\",\"proposed_change\":\"Maintain the ad_97 creative and allocation as the funded baseline for the next flight.\",\"reason\":\"ad_97 is the frozen deterministic allocation because it is the only variant with confirmed secondary metrics meeting the limit, ensuring compliance with the campaign's uninstall constraint.\",\"source_id\":\"ad_97\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_85\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Opening line added to ad copy: ad_97 uses 'Looking for early-access drops?...' while ad_174 uses 'Check the PUMA app for products you can order during the drop.'\"],\"held_fixed\":[\"Audience eligibility\",\"Platform and placement\",\"Delivery dates\",\"Media asset\",\"Offer\",\"Original body copy\",\"CTA label\",\"Total arm spend\"],\"finding\":\"arm_01 (ad_97) had a cost_per_outcome of 5.68 USD and a confirmed seven_day_uninstall_rate of 9.47%. arm_02 (ad_174) had a lower cost_per_outcome of 3.24 USD, but its seven_day_uninstall_rate is pending.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_85\",\"detail\":\"Case configuration for PUMA campaign with cost_per_outcome objective and secondary limit on seven_day_uninstall_rate.\"},{\"source_id\":\"ab-test_85\",\"detail\":\"Completed A/B test reporting on 2026-10-15 comparing ad_97 and ad_174 in Colorado.\"},{\"source_id\":\"ad_97\",\"detail\":\"Control creative with confirmed primary and secondary metrics.\"},{\"source_id\":\"ad_174\",\"detail\":\"Treatment creative with superior primary metric but pending secondary metric.\"},{\"source_id\":\"delivery_654\",\"detail\":\"Delivery record for ad_97 in scope_213.\"},{\"source_id\":\"delivery_655\",\"detail\":\"Delivery record for ad_174 in scope_213.\"},{\"source_id\":\"secondary-report_748\",\"detail\":\"Confirmed seven_day_uninstall_rate of 9.47% for ad_97.\"},{\"source_id\":\"secondary-report_749\",\"detail\":\"Pending seven_day_uninstall_rate for ad_174.\"}]",
+    "rationale": "The deterministic plan allocates $130 to ad_97 in scope_213 because it is the only variant with confirmed compliance with the secondary metric (seven_day_uninstall_rate <= 10%). The client's question asks if the team can apply the ad_174 creative edit; the answer is no, because ad_174's secondary metrics are still pending and cannot be confirmed to meet the limit. Therefore, the team should maintain the ad_97 creative for the next flight to ensure compliance. What would change the plan: if secondary-report_749 for ad_174 confirms a seven_day_uninstall_rate <= 10%, the team could reallocate budget to ad_174 to leverage its better cost_per_outcome."
+  }
+}

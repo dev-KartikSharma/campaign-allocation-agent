@@ -1,0 +1,73 @@
+{
+  "case_id": "case_391",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-03",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1275"
+    ],
+    "ineligible_scopes": [
+      "scope_1276"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_391"
+    ],
+    "active_ad_limits": [
+      "ad-limit_940",
+      "ad-limit_939"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_220",
+      "scope": {
+        "scope_id": "scope_1275"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6680,
+      "output_tokens": 1963,
+      "cost_usd": 0.0,
+      "latency_ms": 5945,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_391",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1275\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1275\"},\"spend_usd\":664.08,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_221\",\"scope\":{\"scope_id\":\"scope_1275\"},\"spend_usd\":664.08,\"qualifying_outcomes\":82,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_220\",\"element\":\"video opening / placement compliance\",\"proposed_change\":\"Launch ad_220 restricted to the playback window 00:08.9–00:10.5 to comply with the 'shared meal table visibly on screen' placement requirement and to leverage the 88.71% retention segment for the highest-impact first-basket cue.\",\"reference\":\"video-segment_620: 00:08.9–00:10.5, retention 88.71% (5996 playbacks at end vs 6759 at start).\",\"reason\":\"The active ad limit ad-limit_940 explicitly clears the meal-planning placement only for the window with the shared meal table. This timestamp corresponds to the highest retention segment in the approved creative ad_220, balancing compliance with audience engagement for the $160 allocation.\",\"source_id\":\"video-segment_620\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_391\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.\"],\"held_fixed\":[\"Same eligible randomized audience\",\"placement\",\"delivery dates and qualifying cohort. Offer and destination held fixed.\"],\"finding\":\"arm_01 (ad_221, spend=$664.08, outcomes=82): cost_per_outcome=8.1 USD; substitution_rate=6.38% (24/376, passed <= 10%). arm_02 (ad_220, spend=$664.08, outcomes=110): cost_per_outcome=6.04 USD; substitution_rate=7.41% (32/432, passed <= 10%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_220 original video flow (00:04.9–00:10.5)\",\"ad_220 edited to start at 00:08.9, showing the shared meal table immediately\"],\"varied\":[\"Video opening timestamp (original vs 00:08.9 cut-in)\"],\"held_fixed\":[\"ad_220 visual assets\",\"CTA 'Shop Now'\",\"Offer and destination\",\"Atlanta audience scope_1275\",\"Instagram Feed placement\"],\"decision_rule\":\"Approve the 00:08.9 cut-in if it maintains or reduces cost_per_outcome relative to 6.04 while keeping substitution_rate <= 10%.\",\"estimated_cost_usd\":null,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_391\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit substitution_rate <= 10.0%, as_of=2026-07-03.\"},{\"source_id\":\"amazon.md\",\"detail\":\"Campaign brief for campaign_18: Win the first Amazon Grocery basket.\"},{\"source_id\":\"scope_1275\",\"detail\":\"Eligible Atlanta placement: instagram_feed, tablet, iPadOS, age 25-34.\"},{\"source_id\":\"ab-test_391\",\"detail\":\"Completed A/B trial measured cost_per_outcome and substitution_rate for ad_220 and ad_221.\"},{\"source_id\":\"ad-limit_940\",\"detail\":\"Active limit: ad_220 in scope_1275 cleared only for playback with shared meal table on screen.\"},{\"source_id\":\"delivery_2230\",\"detail\":\"Ad_220 delivery in scope_1275; spend=$664.08; outcomes=110.\"},{\"source_id\":\"delivery_2229\",\"detail\":\"Ad_221 delivery in scope_1275; spend=$664.08; outcomes=82.\"},{\"source_id\":\"video-segment_620\",\"detail\":\"Ad_220 segment 00:08.9–00:10.5 shows 88.71% retention.\"},{\"source_id\":\"secondary-report_2258\",\"detail\":\"Ad_220 substitution_rate confirmed at 7.41%.\"}]",
+    "rationale": "The plan allocates the full $160 budget to ad_220 because it achieved a lower cost_per_outcome ($6.04 vs $8.10) and a passing substitution rate (7.41%) in the completed trial ab-test_391. Ad_220 is the only variant permitted by ad-limit_940 to launch in scope_1275 today, provided it is cut to the 00:08.9–00:10.5 window where the shared meal table is visible. This window was selected because it recorded 88.71% retention in video-segment_620, indicating high audience intent for the grocery first-basket offer. No budget remains unallocated; the proposed follow-up test on the opening timestamp does not consume new funds as it leverages the existing ad_220 allocation. What would change the plan: if the 00:08.9 cut-in fails to meet the secondary limit or the trial shows a cost increase, ad_221's more durable opening could be considered for a separate Chicago placement or for a different offer context."
+  }
+}

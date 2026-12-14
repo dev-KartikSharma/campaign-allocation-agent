@@ -1,0 +1,68 @@
+{
+  "case_id": "case_555",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 10,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-15",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_619"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_120"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_619"
+      },
+      "allocation_usd": 70
+    }
+  ],
+  "baseline_unallocated_budget_usd": 70,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4146,
+      "output_tokens": 1176,
+      "cost_usd": 0.0,
+      "latency_ms": 2853,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_555",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_619\"},\"allocation_usd\":70}]",
+    "unallocated_budget_usd": "70",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_619\"},\"spend_usd\":110.92,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_619\"},\"spend_usd\":110.92,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_555\",\"detail\":\"Objective=cost_per_outcome, budget=$140, secondary limit install_eligibility_rejection_rate <= 5.0%, cutoff=2026-09-15.\"},{\"source_id\":\"draftkings.md\",\"detail\":\"Campaign brief for campaign_14 (DraftKings · Get football fans through their first app session).\"},{\"source_id\":\"scope_619\",\"detail\":\"Eligible placement in designated area A ($140 cap).\"},{\"source_id\":\"ad-limit_120\",\"detail\":\"Active ad limit for (ad_64, scope_619) effective 2026-09-14: max_spend_usd=$70.\"},{\"source_id\":\"delivery_1257\",\"detail\":\"ad_63 ran in scope_619 on 2026-09-04 with spend=$110.92.\"},{\"source_id\":\"outcome-report_2639\",\"detail\":\"Qualifying outcome report for (ad_63, scope_619): status=pending, outcomes=None.\"},{\"source_id\":\"secondary-report_1326\",\"detail\":\"install_eligibility_rejection_rate for (ad_63, scope_619) was 2.31% (3/130).\"},{\"source_id\":\"delivery_1258\",\"detail\":\"ad_64 ran in scope_619 on 2026-09-04 with spend=$110.92.\"},{\"source_id\":\"outcome-report_2638\",\"detail\":\"Qualifying outcome report for (ad_64, scope_619): status=confirmed, outcomes=12.\"},{\"source_id\":\"secondary-report_1327\",\"detail\":\"install_eligibility_rejection_rate for (ad_64, scope_619) was 2.0% (2/100).\"}]",
+    "rationale": "Allocated $70 to ad_64 in scope_619 (leaving $70 of $140 unallocated) based on confirmed results by 2026-09-15 that satisfy install_eligibility_rejection_rate <= 5%. Applied the minimum threshold of 10 confirmed outcomes. What would change the plan: if pending/unavailable reports for ad_63 (scope_619) settle with install_eligibility_rejection_rate <= 5% and beat the funded option's primary efficiency, reallocate available budget toward them."
+  }
+}

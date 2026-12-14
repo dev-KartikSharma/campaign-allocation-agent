@@ -1,0 +1,70 @@
+{
+  "case_id": "case_200",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-04",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_200"
+    ],
+    "ineligible_scopes": [
+      "scope_201"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_200"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope": {
+        "scope_id": "scope_200"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5503,
+      "output_tokens": 7883,
+      "cost_usd": 0.0,
+      "latency_ms": 54387,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_200",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_200\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_170\",\"scope\":{\"scope_id\":\"scope_200\"},\"spend_usd\":790.32,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_200\"},\"spend_usd\":790.32,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":8.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_170\",\"element\":\"opening headline/body_copy line\",\"proposed_change\":\"Adopt the opening line “Check grocery delivery for your ZIP code before building a basket.” into the next Atlanta flight, retaining the “Shop Now” CTA and the grocery-feeding-a-household video.\",\"reference\":\"“Check grocery delivery for your ZIP code before building a basket.” / “Shop Now”\",\"reason\":\"Drove a 41% reduction in cost_per_outcome ($5.99 vs $10.13) compared to the control opening line in the completed A/B test.\",\"source_id\":\"ab-test_200\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_200\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Opening line copy: “Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP…” (arm_01/ad_81) vs “Check grocery delivery for your ZIP code before building a basket.” (arm_02/ad_170)\"],\"held_fixed\":[\"Platform/placement (Instagram feed)\",\"Audience scope (scope_200)\",\"Media asset (grocery-feeding-a-household-1075967455322605.mp4)\",\"CTA (“Shop Now”)\",\"Offer/eligibility criteria\",\"Spend per arm ($790.32)\"],\"finding\":\"arm_02 (ad_170) achieved cost_per_outcome of $5.99 vs arm_01 (ad_81) at $10.13, a 41% efficiency gain. Substitution rate for arm_02 remains pending; arm_01 passed the <=10% limit at 8.85%.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_81 (“Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP…”)\",\"ad_170 (“Check grocery delivery for your ZIP code before building a basket.”)\"],\"varied\":[\"Opening line copy\"],\"held_fixed\":[\"Video asset (grocery-feeding-a-household-1075967455322605.mp4)\",\"CTA (“Shop Now”)\",\"Scope (scope_200)\",\"Placement (Instagram feed)\"],\"decision_rule\":\"Scale ad_170 if cost_per_outcome improves by ≥15% and substitution_rate ≤10%.\",\"estimated_cost_usd\":160,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_200\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit substitution_rate <= 10.0%, cutoff=2026-07-04.\"},{\"source_id\":\"campaign_briefs/amazon.md\",\"detail\":\"Campaign brief for campaign_18 (Amazon · Win the first Amazon Grocery basket).\"},{\"source_id\":\"scope_200\",\"detail\":\"Eligible placement in Atlanta ($160 cap).\"},{\"source_id\":\"ab-test_200\",\"detail\":\"Completed A/B comparison reported on 2026-07-02 with 2 arms.\"},{\"source_id\":\"delivery_635\",\"detail\":\"ad_170 ran in scope_200 on 2026-06-19 with spend=$790.32.\"},{\"source_id\":\"outcome-report_1326\",\"detail\":\"Qualifying outcome report for (ad_170, scope_200): status=confirmed, outcomes=132.\"},{\"source_id\":\"secondary-report_728\",\"detail\":\"substitution_rate for (ad_170, scope_200) status is pending at cutoff.\"},{\"source_id\":\"delivery_634\",\"detail\":\"ad_81 ran in scope_200 on 2026-06-19 with spend=$790.32.\"},{\"source_id\":\"outcome-report_1324\",\"detail\":\"Qualifying outcome report for (ad_81, scope_200): status=confirmed, outcomes=78.\"},{\"source_id\":\"secondary-report_727\",\"detail\":\"substitution_rate for (ad_81, scope_200) was 8.85% (60/678).\"},{\"source_id\":\"ad_81\",\"detail\":\"ad_81 met the secondary limit with confirmed primary performance by as_of.\"},{\"source_id\":\"ad_170\",\"detail\":\"ad_170 applied the ZIP-code opening line treatment.\"},{\"source_id\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"detail\":\"Shared video asset across both arms.\"}]",
+    "rationale": "Allocated the full $160 to ad_81 in scope_200, meeting the confirmed secondary limit of substitution_rate ≤ 10% (8.85%) while maintaining a stable primary cost_per_outcome of $10.13. The A/B report shows ad_170’s added opening line (“Check grocery delivery for your ZIP code before building a basket.”) drove a 41% primary efficiency gain ($5.99), though its substitution_rate remains pending. What would change the plan: if ad_170’s pending secondary report confirms substitution_rate ≤ 10%, reallocate the next flight’s budget toward ad_170 to capture the lower cost per fulfilled order."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "case_id": "case_316",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-02-21",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_840",
+      "scope_841",
+      "scope_843"
+    ],
+    "ineligible_scopes": [
+      "scope_842"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_843"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5469,
+      "output_tokens": 1317,
+      "cost_usd": 0.0,
+      "latency_ms": 3008,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_316",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_843\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_840\"},\"spend_usd\":269.55,\"qualifying_outcomes\":115,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_841\"},\"spend_usd\":269.55,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_843\"},\"spend_usd\":269.55,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_25\",\"element\":\"cta\",\"proposed_change\":\"Maintain CTA text 'Download' matching media/postman/api-platform-finserv-guide-4126846444292440.jpg for scope_843.\",\"reference\":\"cta='Download'\",\"reason\":\"Preserves conversion intent for financial-services platform engineering leads in Canada.\",\"source_id\":\"ad_25\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_316\",\"detail\":\"Objective=cost_per_outcome, budget=$140, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff=2026-02-21.\"},{\"source_id\":\"postman.md\",\"detail\":\"Campaign brief for campaign_05 (Postman · Get more platform engineering guide downloads).\"},{\"source_id\":\"scope_843\",\"detail\":\"Eligible placement in Canada ($140 cap).\"},{\"source_id\":\"delivery_1607\",\"detail\":\"ad_25 ran in scope_843 on 2026-02-05 with spend=$269.55.\"},{\"source_id\":\"outcome-report_3379\",\"detail\":\"Qualifying outcome report for (ad_25, scope_843): status=confirmed, outcomes=105.\"},{\"source_id\":\"secondary-report_1676\",\"detail\":\"failed_guide_delivery_rate for (ad_25, scope_843) was 5.0% (25/500).\"}]",
+    "rationale": "Allocated the entire $140 budget to ad_25 in scope_843 (leaving $0 unallocated) because it achieved a highly efficient confirmed cost per unique guide download of $2.57 while maintaining a strong failed guide delivery rate of 5.0%, which safely meets the <= 8.0% secondary limit. The breakdown by geographic scope and creative edition matters most for targeting relevant platform engineering leads in Canada with the financial-services guide edition. What would change the plan: If emerging delivery failures or lower conversion efficiency in scope_843 breach the secondary limit or raise the cost per outcome above competing segments, budget re-allocation toward alternative active scopes would be triggered."
+  }
+}

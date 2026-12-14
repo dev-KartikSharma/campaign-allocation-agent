@@ -1,0 +1,86 @@
+{
+  "case_id": "case_536",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-23",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-23",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1333"
+    ],
+    "ineligible_scopes": [
+      "scope_1334"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_536"
+    ],
+    "active_ad_limits": [
+      "ad-limit_850",
+      "ad-limit_849"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_205",
+      "scope": {
+        "scope_id": "scope_1333"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8360,
+      "output_tokens": 1665,
+      "cost_usd": 0.0,
+      "latency_ms": 18055,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8494,
+      "output_tokens": 3145,
+      "cost_usd": 0.0,
+      "latency_ms": 9787,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_536",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_205\",\"scope\":{\"scope_id\":\"scope_1333\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_204\",\"scope\":{\"scope_id\":\"scope_1333\"},\"spend_usd\":362.2,\"qualifying_outcomes\":34,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.65,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_205\",\"scope\":{\"scope_id\":\"scope_1333\"},\"spend_usd\":362.2,\"qualifying_outcomes\":46,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_205\",\"element\":\"video_opening_retention\",\"proposed_change\":\"Use the current ad_205 cut in the US Eastern placement today. For follow-up, propose a test that opens with the 00:24.4–00:25.8 segment of ad_205 while holding CTA=\\\"Sign Up\\\", the video body, offer, audience, placement, destination, and all other elements fixed.\",\"reference\":\"00:24.4–00:25.8\",\"reason\":\"Video-segment_590 for ad_205 retains 88.72% of viewers (4042 to 3586 playbacks), a stronger retention dip than segments 00:21.0–00:22.5 (78.99%) and 00:22.5–00:24.4 (78.49%), suggesting the 00:24.4–00:25.8 visual is a stronger hook. The ad-limit_849 requires the purple Payment Links title card to remain readable; this cut must retain it.\",\"source_id\":\"video-segment_590\"},{\"ad_variant_id\":\"ad_205\",\"element\":\"cta_verification\",\"proposed_change\":\"Verify in the final trafficking handoff that ad_205’s CTA button reads exactly “Sign Up” and that ad_204’s “Learn More” CTA was the isolated CTA difference in arm_01 vs arm_02.\",\"reference\":\"Sign Up\",\"reason\":\"ad_205 creative summary lists cta='Sign Up' and ad_204 lists cta='Learn More'. The ab-test_536 changed_element states the traffic handoff reported a CTA difference; isolating it from the presentation change is required to report the single-element effect.\",\"source_id\":\"ad_205\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_536\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Presentation and CTA: arm_01 ran ad_204 (video get-paid-without-code-956203527035969.mp4 with CTA 'Learn More'); arm_02 ran ad_205 (video share-a-payment-link-1683921193299585.mp4 with CTA 'Sign Up').\"],\"held_fixed\":[\"Same eligible randomized US Eastern audience\",\"linkedin_feed placement in scope_1333\",\"Same delivery dates and qualifying cohort\",\"Same assigned test-mode exercise destination and offer\"],\"finding\":\"arm_01 (ad_204, spend=$362.2, outcomes=34): cost_per_outcome=10.65 USD; live_mode_misrouting_rate=0.0% (0/275, passed <= 2%). arm_02 (ad_205, spend=$362.2, outcomes=46): cost_per_outcome=7.87 USD; live_mode_misrouting_rate=0.0% (0/220, passed <= 2%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_205_standard_open (full current ad_205 cut, CTA 'Sign Up', purple Payment Links title card, video share-a-payment-link-1683921193299585.mp4)\",\"ad_205_hook_cut (ad_205 re-cut to open on the 00:24.4–00:25.8 segment, then proceed to the remainder of the video; CTA 'Sign Up', purple Payment Links title card, same video share-a-payment-link-1683921193299585.mp4)\"],\"varied\":[\"Opening video segment: standard full-video open vs. opening on the 00:24.4–00:25.8 hook segment (video-segment_590, 88.72% retention)\"],\"held_fixed\":[\"US Eastern linkedin_feed placement\",\"Small merchants trying Payment Links with a test customer audience\",\"CTA 'Sign Up'\",\"Assigned test-mode checkout destination\",\"Purple Payment Links title card readability requirement (ad-limit_849)\",\"Offer and exercise\"],\"decision_rule\":\"Arm with the lower confirmed cost_per_outcome that also keeps live_mode_misrouting_rate <= 2.0% wins; if the hook-cut arm is statistically non-inferior within a 10% margin, ship the standard cut.\",\"estimated_cost_usd\":140.0,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_536\",\"detail\":\"Objective=cost_per_outcome, budget=$140, secondary limit live_mode_misrouting_rate <= 2.0%, cutoff=2026-10-23.\"},{\"source_id\":\"stripe.md\",\"detail\":\"Campaign brief for campaign_23 (Stripe · Get merchants to complete their first Payment Link checkout) in the US Eastern market.\"},{\"source_id\":\"scope_1333\",\"detail\":\"Eligible placement in US Eastern with max_spend_usd=$140.\"},{\"source_id\":\"ab-test_536\",\"detail\":\"Completed A/B test reported on 2026-10-22: arm_01 (ad_204) 34 outcomes, arm_02 (ad_205) 46 outcomes; both secondary checks confirmed at 0.0%.\"},{\"source_id\":\"ad-limit_850\",\"detail\":\"Active ad limit for ad_204 in scope_1333 effective 2026-10-22: purple Payment Links title card must be readable; a checkout capture cannot fill the slot.\"},{\"source_id\":\"ad-limit_849\",\"detail\":\"Active ad limit for ad_205 in scope_1333 effective 2026-10-22: same purple Payment Links title card readability requirement; apply to footage actually played.\"},{\"source_id\":\"delivery_2310\",\"detail\":\"Ad_204 delivery in scope_1333 with spend=$362.2.\"},{\"source_id\":\"outcome-report_5245\",\"detail\":\"Qualifying outcome report for ad_204: confirmed 34 outcomes.\"},{\"source_id\":\"secondary-report_2327\",\"detail\":\"Live-mode misrouting rate for ad_204 was 0.0% (0/275), passed limit <= 2.0%.\"},{\"source_id\":\"delivery_2309\",\"detail\":\"Ad_205 delivery in scope_1333 with spend=$362.2.\"},{\"source_id\":\"outcome-report_5244\",\"detail\":\"Qualifying outcome report for ad_205: confirmed 46 outcomes.\"},{\"source_id\":\"secondary-report_2326\",\"detail\":\"Live-mode misrouting rate for ad_205 was 0.0% (0/220), passed limit <= 2.0%.\"},{\"source_id\":\"ad_205\",\"detail\":\"ad_205 creative: CTA='Sign Up', video media/stripe/share-a-payment-link-1683921193299585.mp4 (1,441,001 bytes).\"},{\"source_id\":\"video-segment_590\",\"detail\":\"Segment 00:24.4–00:25.8 of ad_205 retained 88.72% of viewers (4042 to 3586 playbacks).\"},{\"source_id\":\"ad_204\",\"detail\":\"ad_204 creative: CTA='Learn More', video media/stripe/get-paid-without-code-956203527035969.mp4 (456,849 bytes).\"},{\"source_id\":\"delivery_2057\",\"detail\":\"Peer ad_110 delivery in US Eastern (scope_1148), audience 'Merchants setting up a first test checkout', spend=$675.5, outcome and secondary status both 'unavailable' as of cutoff.\"},{\"source_id\":\"delivery_742\",\"detail\":\"Peer ad_109 delivery in US Eastern (scope_279), audience 'eligible small merchants', spend=$684.27, outcome and secondary status both 'unavailable' as of cutoff.\"}]",
+    "rationale": "All $140 is allocated to ad_205 in scope_1333 because ad_205 produced the lowest confirmed cost_per_outcome ($7.87 vs $10.65) while keeping live_mode_misrouting_rate at 0.0% (well under the 2.0% limit), and the budget fully funds a single full block of one US Eastern placement. The A/B test ab-test_536 changed both the video/presentation and the CTA ('Learn More' vs 'Sign Up'), so the proposed follow-up test isolates the opening video segment (00:24.4–00:25.8, 88.72% retention) while holding the CTA, audience, placement, offer, destination, and the purple Payment Links title card requirement fixed, to separate the single-element effect. Peer deliveries ad_109 and ad_110 in comparable US Eastern 'first test checkout' audiences have outcome and secondary status marked 'unavailable' as of 2026-10-23, so they cannot validate a creative idea. What would change the plan: if a future delivery of ad_109 or ad_110 reports a confirmed cost_per_outcome and secondary pass, the creative recommendation and A/B arm composition would be re-evaluated against the peer benchmark; if ad_205’s secondary rate exceeds 2.0% in live monitoring, ad_204’s cut (with its 'Learn More' CTA) would be re-promoted despite the higher cost per outcome."
+  }
+}

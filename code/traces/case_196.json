@@ -1,0 +1,70 @@
+{
+  "case_id": "case_196",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-04",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_198"
+    ],
+    "ineligible_scopes": [
+      "scope_199"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_196"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_170",
+      "scope": {
+        "scope_id": "scope_198"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5542,
+      "output_tokens": 1672,
+      "cost_usd": 0.0,
+      "latency_ms": 6386,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_196",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_170\",\"scope\":{\"scope_id\":\"scope_198\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_170\",\"scope\":{\"scope_id\":\"scope_198\"},\"spend_usd\":673.5,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_198\"},\"spend_usd\":673.5,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":8.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_170\",\"element\":\"Caption opening and CTA copy\",\"reference\":\"Ad_170 CTA ('Shop Now') and caption opening ('Check grocery delivery for your ZIP code before building a basket.')\",\"proposed_change\":\"Do not apply the proposed creative edit in Atlanta for the next flight; hold ad_170's proven creative (caption: 'Check grocery delivery for your ZIP code before building a basket.'; CTA: 'Shop Now') with its grocery-feeding-a-household video asset.\",\"reason\":\"The proposed change already tested in ab-test_196 (arm_02 vs. arm_01 control ad_81) is the active winner: 132 outcomes at $5.10 vs. control 78 at $8.63 with confirmed status. No pending metrics prevent applying the current winning ad_170; re-introducing an untested edit would reset the A/B progress and risk cost.\",\"source_id\":\"ab-test_196\"},{\"ad_variant_id\":\"ad_220\",\"element\":\"Caption and video asset pairing\",\"reference\":\"Ad_220 CTA ('Shop Now') with 'grocery-fiber-staples' video asset\",\"proposed_change\":\"Keep the fiber-staples asset as a secondary creative rotation option only if the current ad_170 flight pauses; do not substitute it for the current winner.\",\"reason\":\"ad_220 shares the CTA 'Shop Now' and a distinct grocery-fiber-staples video asset, but it was not part of the confirmed A/B test in scope_198; its performance is not yet confirmed within the same delivery window.\",\"source_id\":\"ad_220\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_196\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Control (arm_01): Caption 'Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP...' with CTA 'Shop Now'. Treatment (arm_02): Caption 'Check grocery delivery for your ZIP code before building a basket.' with CTA 'Shop Now'.\"],\"held_fixed\":[\"Shared audience eligibility: New Amazon Grocery customers checking ZIP-code delivery in Atlanta (scope_198)\",\"Platform and placement: Instagram feed, mobile, iOS\",\"Delivery date: 2026-06-19\",\"Media asset: grocery-feeding-a-household video\",\"Offer and original body copy\",\"CTA label: Shop Now\",\"Total arm spend: $673.5 each\"],\"finding\":\"arm_01 (ad_81): 78 outcomes, cost_per_outcome=8.63 USD, substitution_rate=8.85% (60/678, passed <=10%). arm_02 (ad_170): 132 outcomes, cost_per_outcome=5.10 USD, substitution_rate=9.09% (48/528, passed <=10%). arm_02 wins on primary metric with a ~41% lower cost per outcome and meets the secondary limit.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_196\",\"detail\":\"Case objective=cost_per_outcome, budget=$160, secondary limit substitution_rate <=10.0%, as_of=2026-07-04.\"},{\"source_id\":\"campaign_18\",\"detail\":\"Campaign_18 targets new Amazon Grocery customers in Atlanta and Chicago; success=first fulfilled grocery order.\"},{\"source_id\":\"scope_198\",\"detail\":\"Eligible placement: Atlanta, Instagram feed, mobile, iOS, 55+ audience, $160 spend cap.\"},{\"source_id\":\"ab-test_196\",\"detail\":\"A/B test reported on 2026-06-28 comparing ad_81 (control) vs. ad_170 (treatment) in scope_198.\"},{\"source_id\":\"ad_170\",\"detail\":\"Treatment ad: caption 'Check grocery delivery for your ZIP code before building a basket.', CTA 'Shop Now', grocery-feeding-a-household video asset.\"},{\"source_id\":\"ad_81\",\"detail\":\"Control ad: caption 'Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP...', CTA 'Shop Now', grocery-feeding-a-household video asset.\"},{\"source_id\":\"delivery_632\",\"detail\":\"ad_170 delivered in scope_198 on 2026-06-19, spend=$673.5.\"},{\"source_id\":\"delivery_631\",\"detail\":\"ad_81 delivered in scope_198 on 2026-06-19, spend=$673.5.\"},{\"source_id\":\"outcome-report_1320\",\"detail\":\"Confirmed qualifying outcomes for ad_170 in scope_198: 132.\"},{\"source_id\":\"outcome-report_1318\",\"detail\":\"Confirmed qualifying outcomes for ad_81 in scope_198: 78.\"},{\"source_id\":\"secondary-report_725\",\"detail\":\"Substitution rate for ad_170 in scope_198: 48/528 = 9.09%, confirmed.\"},{\"source_id\":\"secondary-report_724\",\"detail\":\"Substitution rate for ad_81 in scope_198: 60/678 = 8.85%, confirmed.\"}]",
+    "rationale": "The $160 allocation to ad_170 in scope_198 reflects the confirmed A/B test winner with cost_per_outcome of $5.10 and substitution_rate of 9.09%, both meeting the campaign's objectives and secondary limit by the 2026-07-04 cutoff. No untested creative edit should be applied in Atlanta for the next flight, as re-introducing a new variable would undo the measured advantage of the winning ad_170. The plan holds ad_170's caption ('Check grocery delivery for your ZIP code before building a basket.') and CTA ('Shop Now') as-is, supported by confirmed delivery and outcome reports. What would change the plan: if outcome reports for the next flight window show ad_170's substitution_rate exceeding 10.0% or cost_per_outcome deteriorating materially, a new controlled test pairing ad_220's fiber-staples video asset against ad_170 would be justified."
+  }
+}

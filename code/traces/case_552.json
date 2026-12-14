@@ -1,0 +1,77 @@
+{
+  "case_id": "case_552",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-09-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1013",
+      "scope_1014"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_424",
+      "ad-limit_425"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1013"
+      },
+      "allocation_usd": 70
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_1014"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 35,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4970,
+      "output_tokens": 1979,
+      "cost_usd": 0.0,
+      "latency_ms": 4924,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_552",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1013\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1014\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "35",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1013\"},\"spend_usd\":1118.74,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1013\"},\"spend_usd\":1118.74,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1014\"},\"spend_usd\":1188.6,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":1.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_63\",\"element\":\"cta\",\"proposed_change\":\"Maintain 'Install Now' CTA for scope_1013\",\"reason\":\"ad_63 achieved the lowest cost_per_outcome ($5.33) and met the secondary limit in scope_1013, validating the current CTA for this segment.\",\"source_id\":\"outcome-report_3905\"},{\"ad_variant_id\":\"ad_64\",\"element\":\"visual\",\"proposed_change\":\"Keep football-season-app visual for scope_1014 despite higher cost\",\"reason\":\"ad_64 in scope_1014 had a low rejection rate (1.89%) indicating good audience fit, though cost is higher; it is the only allocated ad for that scope.\",\"source_id\":\"secondary-report_1929\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_552\",\"detail\":\"Objective=cost_per_outcome, budget=$140, secondary limit install_eligibility_rejection_rate <= 5.0%, cutoff=2026-09-16.\"},{\"source_id\":\"campaign_briefs/draftkings.md\",\"detail\":\"Campaign brief for campaign_14 (DraftKings · Get football fans through their first app session).\"},{\"source_id\":\"scope_1013\",\"detail\":\"Eligible placement in designated area A ($70 cap).\"},{\"source_id\":\"scope_1014\",\"detail\":\"Eligible placement in designated area B ($35 cap).\"},{\"source_id\":\"ad-limit_424\",\"detail\":\"Active ad limit for (ad_63, scope_1013) effective 2026-09-15: max_spend_usd=$70.\"},{\"source_id\":\"ad-limit_425\",\"detail\":\"Active ad limit for (ad_64, scope_1013) effective 2026-09-15: max_spend_usd=$70.\"},{\"source_id\":\"delivery_1858\",\"detail\":\"ad_63 ran in scope_1013 on 2026-05-27 with spend=$1118.74.\"},{\"source_id\":\"outcome-report_3905\",\"detail\":\"Qualifying outcome report for (ad_63, scope_1013): status=confirmed, outcomes=210.\"},{\"source_id\":\"secondary-report_1927\",\"detail\":\"install_eligibility_rejection_rate for (ad_63, scope_1013) was 2.56% (14/546).\"},{\"source_id\":\"delivery_1859\",\"detail\":\"ad_64 ran in scope_1013 on 2026-05-27 with spend=$1118.74.\"},{\"source_id\":\"outcome-report_3907\",\"detail\":\"Qualifying outcome report for (ad_64, scope_1013): status=confirmed, outcomes=126.\"},{\"source_id\":\"secondary-report_1928\",\"detail\":\"install_eligibility_rejection_rate for (ad_64, scope_1013) was 2.61% (30/1150).\"},{\"source_id\":\"delivery_1860\",\"detail\":\"ad_64 ran in scope_1014 on 2026-05-27 with spend=$1188.6.\"},{\"source_id\":\"outcome-report_3909\",\"detail\":\"Qualifying outcome report for (ad_64, scope_1014): status=confirmed, outcomes=84.\"},{\"source_id\":\"secondary-report_1929\",\"detail\":\"install_eligibility_rejection_rate for (ad_64, scope_1014) was 1.89% (14/742).\"}]",
+    "rationale": "The plan allocates $70 to ad_63 in scope_1013 because it demonstrates the most efficient cost per outcome ($5.33) with a confirmed secondary metric within limits. An additional $35 is allocated to ad_64 in scope_1014, which meets the secondary limit despite a higher cost per outcome. The remaining $35 is left unallocated as ad_64 is not eligible for scope_1013 and no other ad variants have confirmed superior performance for the remaining budget. The creative recommendations focus on maintaining the specific CTA and visual elements that have already been validated by the outcome reports."
+  }
+}

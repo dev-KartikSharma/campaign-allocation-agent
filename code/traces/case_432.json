@@ -1,0 +1,70 @@
+{
+  "case_id": "case_432",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-09",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": true,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_552"
+    ],
+    "ineligible_scopes": [
+      "scope_553"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_112"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_552"
+      },
+      "allocation_usd": 67
+    }
+  ],
+  "baseline_unallocated_budget_usd": 68,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6007,
+      "output_tokens": 1528,
+      "cost_usd": 0.0,
+      "latency_ms": 20774,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_432",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_552\"},\"allocation_usd\":67}]",
+    "unallocated_budget_usd": "68",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_552\"},\"spend_usd\":342.35,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.97,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_552\"},\"spend_usd\":406.6,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_23\",\"element\":\"opening headline and visual hook\",\"reference\":\"ad_23 copy/CTA (Learn More)\",\"proposed_change\":\"Keep ad_23's winning offer and CTA (Learn More) and test a clearer eligibility/value opening line against the current headline (ad_23) in a controlled A/B test.\",\"reason\":\"ad_23 met the secondary limit with confirmed primary performance by as_of.\",\"source_id\":\"ad_23\"},{\"ad_variant_id\":\"ad_21\",\"element\":\"full creative refresh\",\"proposed_change\":\"Create a new creative brief for ad_21 that front-loads the gift value proposition and uses a more compelling visual hook to address the pending zero-claim status.\",\"reason\":\"ad_21 has pending qualifying outcomes with zero confirmed claims, indicating creative underperformance.\",\"source_id\":\"ad_21\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_23 current headline (Learn More)\",\"ad_23 front-loaded eligibility & outcome hook\"],\"varied\":[\"opening headline/copy cue on ad_23\"],\"held_fixed\":[\"Greater London audience\",\"placement\",\"offer\",\"CTA (Learn More)\",\"spend per arm\"],\"decision_rule\":\"Switch to the revised arm if it lowers cost per qualifying outcome while keeping rejected_eligible_area_claim_rate <= 8% after both arms settle.\",\"estimated_cost_usd\":68,\"available_for_test_usd\":68,\"fits_budget\":true,\"fits_deadline\":true},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_21 current creative (Learn More)\",\"ad_21 new creative with gift value hook\"],\"varied\":[\"opening headline, body copy, and visual elements\"],\"held_fixed\":[\"Greater London audience\",\"placement\",\"offer\",\"CTA (Learn More)\",\"spend per arm\"],\"decision_rule\":\"Replace ad_21's current creative if the new creative achieves at least 10 confirmed claims within the remaining budget while keeping rejected_eligible_area_claim_rate <= 8%.\",\"estimated_cost_usd\":68,\"available_for_test_usd\":68,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_432\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit rejected_eligible_area_claim_rate <= 8.0%, cutoff=2026-12-09.\"},{\"source_id\":\"cadbury.md\",\"detail\":\"Campaign brief for campaign_04 (Cadbury · Secret Santa Postal Service).\"},{\"source_id\":\"scope_552\",\"detail\":\"Eligible placement in Greater London (no scope cap cap).\"},{\"source_id\":\"ad-limit_112\",\"detail\":\"Active ad limit for (ad_23, scope_552) effective 2026-12-08: max_spend_usd=$67.\"},{\"source_id\":\"delivery_1154\",\"detail\":\"ad_21 ran in scope_552 on 2026-11-26 with spend=$342.35.\"},{\"source_id\":\"outcome-report_2411\",\"detail\":\"Qualifying outcome report for (ad_21, scope_552): status=pending, outcomes=None.\"},{\"source_id\":\"secondary-report_1223\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_21, scope_552) was 5.97% (40/670).\"},{\"source_id\":\"delivery_1155\",\"detail\":\"ad_23 ran in scope_552 on 2026-11-26 with spend=$406.6.\"},{\"source_id\":\"outcome-report_2410\",\"detail\":\"Qualifying outcome report for (ad_23, scope_552): status=confirmed, outcomes=50.\"},{\"source_id\":\"secondary-report_1224\",\"detail\":\"rejected_eligible_area_claim_rate for (ad_23, scope_552) was 6.06% (30/495).\"},{\"source_id\":\"ad_23\",\"detail\":\"ad_23 met the secondary limit with confirmed primary performance by as_of.\"},{\"source_id\":\"ad_20\",\"detail\":\"Peer ad with 'Shop Now' CTA and gift-focused imagery from Lindt, showing strong seasonal gift messaging.\"}]",
+    "rationale": "Allocated $67 to ad_23 in scope_552 (leaving $68 of $135 unallocated) based on confirmed results by 2026-12-09 that satisfy rejected_eligible_area_claim_rate <= 8%. ad_21 shows pending outcomes with zero confirmed claims, triggering the account note recommendation for a follow-up creative test. What would change the plan: if pending/unavailable reports for ad_21 settle with rejected_eligible_area_claim_rate <= 8% and beat the funded option's primary efficiency, reallocate available budget toward them."
+  }
+}

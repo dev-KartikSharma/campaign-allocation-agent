@@ -1,0 +1,70 @@
+{
+  "case_id": "case_312",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_838",
+      "scope_839"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_269",
+      "ad-limit_271"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_838"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4408,
+      "output_tokens": 1113,
+      "cost_usd": 0.0,
+      "latency_ms": 3820,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_312",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_838\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_838\"},\"spend_usd\":941.05,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_839\"},\"spend_usd\":941.05,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_67\",\"element\":\"video_creative\",\"proposed_change\":\"Maintain current creative; no test budget available to swap assets.\",\"reference\":\"media/red-bull/festive-plans-1-1141689365129194.mp4\",\"reason\":\"This variant drives the most efficient outcomes at $4.75 cost-per-outcome, well under the secondary cancellation limit.\",\"source_id\":\"ad_67\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_312\",\"detail\":\"Campaign case details: objective=cost_per_outcome, budget=$145, secondary limit=8.0%.\"},{\"source_id\":\"red-bull.md\",\"detail\":\"Brief for campaign_15 'Get Red Bull into the festive shop'.\"},{\"source_id\":\"scope_838\",\"detail\":\"Eligible scope: Greater London, iOS mobile, YouTube in-feed.\"},{\"source_id\":\"ad-limit_269\",\"detail\":\"Effective limit for ad_67 in scope_838: max_spend_usd=$145.00.\"},{\"source_id\":\"delivery_1602\",\"detail\":\"Historical performance for ad_67 in scope_838.\"},{\"source_id\":\"outcome-report_3369\",\"detail\":\"Confirmed outcomes for ad_67.\"},{\"source_id\":\"secondary-report_1671\",\"detail\":\"Confirmed stock_related_cancellation_rate for ad_67.\"},{\"source_id\":\"outcome-report_3371\",\"detail\":\"Confirmed outcomes for ad_68 (excluded from allocation due to limit/budget).\"}]",
+    "rationale": "The plan allocates the entire $145.00 budget to ad_67 in scope_838 because this variant yields the lowest cost per fulfilled order ($4.75 USD) while keeping the stock cancellation rate at 5.56% (below the 8% limit). No budget remains for additional spend or A/B testing, as the total campaign budget is fully utilized by the single effective allocation. The secondary metric for ad_68, although compliant, does not justify splitting the frozen budget. No candidate has pending metrics; all metrics cited are 'confirmed' as of 2026-12-17."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "case_id": "case_619",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 10,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-01",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_647"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_127"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_647"
+      },
+      "allocation_usd": 80
+    }
+  ],
+  "baseline_unallocated_budget_usd": 80,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4390,
+      "output_tokens": 1244,
+      "cost_usd": 0.0,
+      "latency_ms": 12327,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='comparison_001'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4467,
+      "output_tokens": 1190,
+      "cost_usd": 0.0,
+      "latency_ms": 17324,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='comparison_001'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_619",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_647\"},\"allocation_usd\":80}]",
+    "unallocated_budget_usd": "80",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_647\"},\"spend_usd\":106.89,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_647\"},\"spend_usd\":106.89,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_82\",\"element\":\"video_asset\",\"proposed_change\":\"Leverage the fiber staples video (grocery-fiber-staples-1651592216504856.mp4) which delivered 12 confirmed outcomes at $8.91 CPO, outperforming the feeding household video used in ad_81\",\"reason\":\"ad_82 achieved confirmed primary metric efficiency ($8.91 CPO) with 12 qualifying outcomes, meeting the 10-outcome threshold for commitment\",\"source_id\":\"outcome-report_2736\"},{\"ad_variant_id\":\"ad_82\",\"element\":\"cta\",\"proposed_change\":\"Maintain 'Shop Now' CTA which is consistent across all creatives and proven effective in the funded variant\",\"reason\":\"All tested variants use identical 'Shop Now' CTA, making it a safe constant to hold fixed\",\"source_id\":\"ad_82\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_619\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit substitution_rate <= 10.0%, cutoff=2026-07-01.\"},{\"source_id\":\"amazon.md\",\"detail\":\"Campaign brief for campaign_18 (Amazon · Win the first Amazon Grocery basket).\"},{\"source_id\":\"scope_647\",\"detail\":\"Eligible placement in Atlanta ($160 cap).\"},{\"source_id\":\"ad-limit_127\",\"detail\":\"Active ad limit for (ad_82, scope_647) effective 2026-06-30: max_spend_usd=$80.\"},{\"source_id\":\"delivery_1300\",\"detail\":\"ad_81 ran in scope_647 on 2026-06-20 with spend=$106.89.\"},{\"source_id\":\"outcome-report_2737\",\"detail\":\"Qualifying outcome report for (ad_81, scope_647): status=pending, outcomes=None.\"},{\"source_id\":\"secondary-report_1369\",\"detail\":\"substitution_rate for (ad_81, scope_647) was 7.89% (9/114).\"},{\"source_id\":\"delivery_1301\",\"detail\":\"ad_82 ran in scope_647 on 2026-06-20 with spend=$106.89.\"},{\"source_id\":\"outcome-report_2736\",\"detail\":\"Qualifying outcome report for (ad_82, scope_647): status=confirmed, outcomes=12.\"},{\"source_id\":\"secondary-report_1370\",\"detail\":\"substitution_rate for (ad_82, scope_647) was 7.53% (7/93).\"}]",
+    "rationale": "Allocated $80 to ad_82 in scope_647 (leaving $80 of $160 unallocated) based on confirmed results by 2026-07-01 that satisfy substitution_rate <= 10%. Applied the minimum threshold of 10 confirmed outcomes. What would change the plan: if pending/unavailable reports for ad_81 (scope_647) settle with substitution_rate <= 10% and beat the funded option's primary efficiency, reallocate available budget toward them."
+  }
+}

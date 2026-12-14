@@ -1,0 +1,68 @@
+{
+  "case_id": "case_494",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1318"
+    ],
+    "ineligible_scopes": [
+      "scope_1319"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_1318"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5890,
+      "output_tokens": 1456,
+      "cost_usd": 0.0,
+      "latency_ms": 5063,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_494",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1318\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1318\"},\"spend_usd\":1195.36,\"qualifying_outcomes\":320,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":320,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1318\"},\"spend_usd\":1195.36,\"qualifying_outcomes\":256,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":256,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"Offer Framing / Discount Banner\",\"proposed_change\":\"Add a discount banner 'Save $250' to ad_09's creative to adapt the incentive framing used in peer ad_10, while keeping the Apple Watch Series 12 visual, heart rate on-screen text, and 'Shop Now' CTA fixed.\",\"reference\":\"Peer ad_10 on_screen_text: 'Save $250'\",\"reason\":\"Peer ad_10 utilizes a strong discount cue for holiday gift buyers; adapting this to ad_09 (the top-performing variant) tests if adding a price incentive improves conversion without diluting the health/wellness value proposition.\",\"source_id\":\"ad_10\"},{\"ad_variant_id\":\"ad_09\",\"element\":\"Secondary Limit Compliance\",\"proposed_change\":\"Maintain current ad_09 configuration; no change required as late_gift_fulfillment_rate of 2.7% is well below the 6.0% limit.\",\"reference\":\"secondary-report_2308: late_gift_fulfillment_rate=2.7% (16/592)\",\"reason\":\"ad_09 meets the secondary constraint with a wide margin, allowing focus on primary outcome optimization.\",\"source_id\":\"secondary-report_2308\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_494\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$125, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff=2026-12-20.\"},{\"source_id\":\"campaign_02\",\"detail\":\"Campaign brief for Target · Sell more Apple gifts; focuses on net fulfilled units of featured Apple products.\"},{\"source_id\":\"scope_1318\",\"detail\":\"Eligible scope for Twin Cities, Facebook, mobile iOS, with max spend $125.\"},{\"source_id\":\"delivery_2287\",\"detail\":\"Delivery of ad_09 in scope_1318 with spend=$1195.36 on 2026-12-09.\"},{\"source_id\":\"outcome-report_4803\",\"detail\":\"ad_09 qualifying outcomes=320 (confirmed), surpassing ad_11's 256.\"},{\"source_id\":\"secondary-report_2308\",\"detail\":\"ad_09 late_gift_fulfillment_rate=2.7%, within 6.0% limit.\"},{\"source_id\":\"delivery_2290\",\"detail\":\"Peer ad_10 delivery in scope_1317 with spend=$908.16; outcome status unavailable.\"},{\"source_id\":\"ad_10\",\"detail\":\"Peer creative 'Save $250' for Garmin smartwatch, used as reference for discount framing.\"}]",
+    "rationale": "The plan allocates the full $125 to ad_09 in scope_1318 because it delivers the highest confirmed net fulfilled units (320) while comfortably meeting the secondary limit on late fulfillment (2.7% < 6.0%). Peer ad_10 (Best Buy) cannot be used to set a definitive engagement target because its outcome metrics are unavailable (delivery_2290 status=unavailable), but its 'Save $250' framing provides a testable creative direction. No A/B test is proposed because the unallocated budget is $0 and no test slots are explicitly requested in the question structure that can be funded without violating the frozen allocation. What would change the plan: If ad_10's metrics become available and show a strong conversion lift for discount framing, a reallocation to test the 'Save $250' cue on ad_09 would be considered for future budget increments."
+  }
+}

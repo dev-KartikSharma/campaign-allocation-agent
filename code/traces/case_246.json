@@ -1,0 +1,73 @@
+{
+  "case_id": "case_246",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-08",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-08",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1190"
+    ],
+    "ineligible_scopes": [
+      "scope_1191"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_246"
+    ],
+    "active_ad_limits": [
+      "ad-limit_855",
+      "ad-limit_856"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_207",
+      "scope": {
+        "scope_id": "scope_1190"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6787,
+      "output_tokens": 3194,
+      "cost_usd": 0.0,
+      "latency_ms": 34592,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_246",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_207\",\"scope\":{\"scope_id\":\"scope_1190\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_206\",\"scope\":{\"scope_id\":\"scope_1190\"},\"spend_usd\":473.16,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":8.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_207\",\"scope\":{\"scope_id\":\"scope_1190\"},\"spend_usd\":473.16,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":8.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_207\",\"element\":\"video_segment_selection\",\"proposed_change\":\"Replace the full 3.0-second 'demo-first-review' video with a cut starting at 00:02.1 (segment 'video-segment_593', 00:02.1–00:03.0) which retains 88.71% of viewers, versus the opening segments that retain only ~79%. Keep the CTA 'Sign Up' and all other creative elements fixed.\",\"reference\":\"video-segment_593 (00:02.1–00:03.0): 4606/5192 playbacks (88.71% retention); compare to video-segment_591 (00:00.0–00:01.0): 6616/8375 (79.0%)\",\"reason\":\"The 00:02.1–00:03.0 segment shows the highest retention among all segments for ad_207's video asset, indicating viewers engage most with the portion showing the actual first-review demo rather than the opening. Cutting to this segment maximizes exposure to the relevant visual while staying within the 3-second dialogue teaser constraint.\",\"source_id\":\"video-segment_593\"},{\"ad_variant_id\":\"ad_206\",\"element\":\"cta\",\"proposed_change\":\"No change to ad_206; it is not in the frozen allocation. The active ad limit for ad_206 (ad-limit_855) applies the green-sweater discussion shot requirement, but ad_206 uses the 'review-agent-work-faster' video with CTA 'Open the starter exercise'. This arm is not being funded in the baseline plan.\",\"reference\":\"ad_206 CTA: 'Open the starter exercise'; video: 'review-agent-work-faster-1594766782215046.mp4'\",\"reason\":\"ad_206 performed worse (cost_per_outcome=15.26 vs 11.27 for ad_207) and is not the selected variant. Cited for completeness of the analyzed comparison.\",\"source_id\":\"ad_206\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_246\",\"arms\":[\"arm_01 (ad_207, 'Sign Up' CTA, demo-first-review video)\",\"arm_02 (ad_206, 'Open the starter exercise' CTA, review-agent-work-faster video)\"],\"varied\":[\"Presentation of the video asset (ad_207 uses 'demo-first-review-1533986461599660.mp4', ad_206 uses 'review-agent-work-faster-1594766782215046.mp4')\",\"CTA text (ad_207: 'Sign Up', ad_206: 'Open the starter exercise')\"],\"held_fixed\":[\"Eligible randomized audience (developers in Northeast, LinkedIn feed, desktop, macOS, en-US, 18+)\",\"Placement: LinkedIn feed, Northeast\",\"Delivery dates and qualifying cohort\",\"Offer and destination\"],\"finding\":\"arm_01 (ad_207): cost_per_outcome=11.27 USD (42 outcomes), first_exercise_test_failure_rate=8.7% (36/414), passed <=12% limit. arm_02 (ad_206): cost_per_outcome=15.26 USD (31 outcomes), first_exercise_test_failure_rate=8.96% (36/402), passed <=12% limit. ad_207 is 26% more efficient per outcome.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: ad_207 with full 3.0-second 'demo-first-review' video (00:00.0–00:03.0), CTA 'Sign Up', green-sweater discussion shot per ad-limit_856\",\"Variant: ad_207 with cut starting at 00:02.1 (segment 'video-segment_593', 00:02.1–00:03.0), CTA 'Sign Up' held fixed, same video asset\"],\"varied\":[\"Video start point: full 3.0-second asset vs. cut from 00:02.1 (highest-retention segment, 88.71%)\"],\"held_fixed\":[\"ad_207 CTA: 'Sign Up'\",\"Video asset: media/cursor/demo-first-review-1533986461599660.mp4\",\"Audience: Northeast developers, LinkedIn feed, desktop, macOS\",\"Placement: LinkedIn feed, Northeast\",\"Offer and destination\",\"Green-sweater discussion shot with laptop out of frame (per ad-limit_856 clearance)\"],\"decision_rule\":\"Select the variant with lower cost_per_outcome if first_exercise_test_failure_rate remains <=12.0%. If the cut version is non-significantly worse on cost_per_outcome, retain the full asset. If the cut version is significantly better, update the delivery to the cut.\",\"estimated_cost_usd\":0.0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true,\"reason\":\"No unallocated budget remains ($0 of $125), so this test cannot be funded independently within the current campaign budget. The cut is a production change to the existing ad_207 asset; it would be tested in a future cycle or by reallocating from other budgets. The proposal is valid as a next-step test slot for when budget becomes available.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_246\",\"detail\":\"Objective=cost_per_outcome, budget=$125, secondary limit first_exercise_test_failure_rate <= 12.0%, as_of=2026-10-08.\"},{\"source_id\":\"campaign_29\",\"detail\":\"Cursor campaign to get Northeast/West Coast developers to review first passing agent change in starter repo. Total budget $660, testing allowance up to $330.\"},{\"source_id\":\"scope_1190\",\"detail\":\"Eligible Northeast LinkedIn feed placement, $125 max spend cap, active.\"},{\"source_id\":\"ad_207\",\"detail\":\"Rollout-ready variant: CTA 'Sign Up', video 'demo-first-review', highest retention at 00:02.1–00:03.0 (88.71%, video-segment_593).\"},{\"source_id\":\"ad_206\",\"detail\":\"Losing variant: CTA 'Open the starter exercise', video 'review-agent-work-faster', cost_per_outcome=15.26 USD.\"},{\"source_id\":\"ad-limit_855\",\"detail\":\"Active limit on ad_206 in scope_1190: green-sweater discussion shot, laptop out of frame; account cleared interview excerpt.\"},{\"source_id\":\"ad-limit_856\",\"detail\":\"Active limit on ad_207 in scope_1190: green-sweater discussion shot, laptop out of frame; account cleared interview excerpt. Apply limit to footage actually played.\"},{\"source_id\":\"ab-test_246\",\"detail\":\"Completed 2-arm comparison (reported 2026-10-07): ad_207 cost_per_outcome=11.27 USD vs ad_206 cost_per_outcome=15.26 USD; both secondary rates passed <=12%.\"},{\"source_id\":\"video-segment_593\",\"detail\":\"ad_207 video segment 00:02.1–00:03.0: 4606/5192 playbacks (88.71% retention), highest of all segments.\"},{\"source_id\":\"video-segment_591\",\"detail\":\"ad_207 video segment 00:00.0–00:01.0: 6616/8375 playbacks (79.0% retention), lowest retention in the asset.\"},{\"source_id\":\"delivery_2114\",\"detail\":\"ad_207 delivery in scope_1190: spend=$473.16, 42 qualifying outcomes, 960 clicks, 36415 impressions.\"},{\"source_id\":\"delivery_2113\",\"detail\":\"ad_206 delivery in scope_1190: spend=$473.16, 31 qualifying outcomes, 710 clicks, 32013 impressions.\"},{\"source_id\":\"outcome-report_5247\",\"detail\":\"Confirmed outcomes for ad_207/scope_1190: 42 first_submitted_review_of_passing_agent_change events.\"},{\"source_id\":\"secondary-report_2162\",\"detail\":\"ad_207 first_exercise_test_failure_rate: 8.7% (36/414), passes <=12% limit.\"}]",
+    "rationale": "The frozen plan allocates the full $125 to ad_207 (the higher-performing variant at $11.27/outcome vs $15.26/outcome for ad_206), with $0 unallocated. ad_207's CTA is 'Sign Up' and its video asset shows the highest viewer retention at the 00:02.1–00:03.0 segment (88.71%), which is the portion where viewers actually see the first-review demo. The proposed follow-up test swaps the full video for this high-retention cut while holding the CTA, audience, placement, offer, and destination fixed, per the client's request to isolate a single creative change. No unallocated budget exists to fund the test within this cycle; the cut is a production-level change to the existing ad_207 asset. What would change the plan: if the 00:02.1 cut fails to maintain the <=12% secondary limit or shows a significantly higher cost_per_outcome in the next test slot, revert to the full 3.0-second asset; if ad_206's 'Open the starter exercise' CTA is re-tested against the cut, that comparison must also hold the green-sweater discussion shot clearance fixed per ad-limit_855/ad-limit_856."
+  }
+}

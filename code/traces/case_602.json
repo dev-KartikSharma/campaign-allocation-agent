@@ -1,0 +1,69 @@
+{
+  "case_id": "case_602",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-08-28",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1047"
+    ],
+    "ineligible_scopes": [
+      "scope_1048",
+      "scope_1049"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_1047"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4099,
+      "output_tokens": 2115,
+      "cost_usd": 0.0,
+      "latency_ms": 5869,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_602",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1047\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1047\"},\"spend_usd\":384.1,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.49,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":4.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1047\"},\"spend_usd\":384.1,\"qualifying_outcomes\":70,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.49,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_132\",\"element\":\"cta\",\"proposed_change\":\"Swap CTA from 'Try the campaign exercise' to 'Learn More'\",\"reference\":\"CTA 'Try the campaign exercise' on ad_132 vs 'Learn More' on ad_131\",\"reason\":\"ad_131 with 'Learn More' delivered 110 outcomes ($3.49) vs ad_132 with 'Try the campaign exercise' at 70 outcomes ($5.49), both within scope_1047 and below the 10% secondary limit.\",\"source_id\":\"ad_132\"},{\"ad_variant_id\":null,\"element\":\"creative_visual\",\"proposed_change\":\"Test ad_134 (image: media/linkedin/views-without-conversions-1132163459198338.jpg + CTA 'Learn More') as a proposed variant\",\"reference\":\"Media path 'media/linkedin/views-without-conversions-1132163459198338.jpg' paired with CTA 'Learn More'\",\"reason\":\"ad_134 reuses the less-efficient visual from ad_132 (views-without-conversions) but with the superior CTA from ad_131; no confirmed metrics yet, so propose an A/B to isolate image impact.\",\"source_id\":\"ad_134\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_131 (image: designed-to-work-1117316390974202.jpg, CTA 'Learn More')\",\"ad_132 (image: views-without-conversions-1132163459198338.jpg, CTA 'Try the campaign exercise')\"],\"varied\":[\"cta\",\"image_visual\"],\"held_fixed\":[\"scope_1047\",\"platform=Facebook\",\"channel=facebook_feed\",\"device=mobile\",\"os=iOS\",\"age_band=25-44\",\"audience=Marketing leads who have yet to publish their first sandbox ad\"],\"decision_rule\":\"Select the variant with lower cost_per_outcome while keeping first_sandbox_publish_failure_rate <= 10.0%; if both meet, prefer lower cost.\",\"estimated_cost_usd\":null,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_134 (image: views-without-conversions-1132163459198338.jpg, CTA 'Learn More')\",\"ad_131 (image: designed-to-work-1117316390974202.jpg, CTA 'Learn More')\"],\"varied\":[\"image_visual\"],\"held_fixed\":[\"cta='Learn More'\",\"scope_1047\",\"platform=Facebook\",\"channel=facebook_feed\",\"device=mobile\",\"os=iOS\"],\"decision_rule\":\"Isolate image effect by holding CTA constant; choose image with lower cost_per_outcome within secondary limit.\",\"estimated_cost_usd\":null,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_602\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit first_sandbox_publish_failure_rate <= 10.0%, cutoff=2026-08-28.\"},{\"source_id\":\"campaign_briefs/linkedin.md\",\"detail\":\"Campaign brief for campaign_28 (LinkedIn · Get B2B marketers to launch their first LinkedIn ad).\"},{\"source_id\":\"scope_1047\",\"detail\":\"Eligible placement in Texas ($120 cap).\"},{\"source_id\":\"delivery_1905\",\"detail\":\"ad_131 ran in scope_1047 on 2026-04-16 with spend=$384.1.\"},{\"source_id\":\"outcome-report_4006\",\"detail\":\"Qualifying outcome report for (ad_131, scope_1047): status=confirmed, outcomes=110.\"},{\"source_id\":\"secondary-report_1974\",\"detail\":\"first_sandbox_publish_failure_rate for (ad_131, scope_1047) was 4.88% (10/205).\"},{\"source_id\":\"delivery_1906\",\"detail\":\"ad_132 ran in scope_1047 on 2026-04-16 with spend=$384.1.\"},{\"source_id\":\"outcome-report_4008\",\"detail\":\"Qualifying outcome report for (ad_132, scope_1047): status=confirmed, outcomes=70.\"},{\"source_id\":\"secondary-report_1975\",\"detail\":\"first_sandbox_publish_failure_rate for (ad_132, scope_1047) was 7.53% (44/584).\"}]",
+    "rationale": "All $120 is allocated to ad_131 in scope_1047 because it achieved the lowest confirmed cost_per_outcome ($3.49 vs $5.49) with a secondary failure rate of 4.88% (well under the 10% limit). The key breakdown is CTA wording ('Learn More' vs 'Try the campaign exercise') and the associated image visual; ad_131's superior CTA likely drives the 57% higher outcome count. ad_134 (new image + 'Learn More' CTA) remains untested and should be evaluated in a future test slot to isolate image impact. What would change the plan: if ad_134's A/B results confirm lower cost_per_outcome while maintaining the secondary limit, the allocation would shift to ad_134 in a subsequent reporting window."
+  }
+}

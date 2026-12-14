@@ -1,0 +1,70 @@
+{
+  "case_id": "case_48",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_173"
+    ],
+    "ineligible_scopes": [
+      "scope_174"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_48"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_160",
+      "scope": {
+        "scope_id": "scope_173"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5202,
+      "output_tokens": 2143,
+      "cost_usd": 0.0,
+      "latency_ms": 6190,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_48",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_160\",\"scope\":{\"scope_id\":\"scope_173\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_160\",\"scope\":{\"scope_id\":\"scope_173\"},\"spend_usd\":342.36,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":19.2,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_173\"},\"spend_usd\":342.36,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_160\",\"element\":\"caption opening line\",\"proposed_change\":\"Claim that ad_160's caption opening line \\\"See which team owns a charge before your next AI-spend review.\\\" drove the improvement; repeat it in ad_161 and ad_56 while keeping the \\\"Learn More\\\" CTA and media/ramp/ai-cost-ownership-2699190287187759.jpg unchanged.\",\"reference\":\"See which team owns a charge before your next AI-spend review.\",\"reason\":\"ab-test_48 randomized arm_01 vs arm_02 and holds audience, platform, placement, dates, media asset, offer, body copy, CTA, and spend constant, supporting a single-edit claim.\",\"source_id\":\"ab-test_48\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_48\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"This is the Ramp control in Northeast. The caption opens with “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy.\"],\"held_fixed\":[\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Ramp control ran on LinkedIn feed in Northeast on 2025-10-13.\"],\"finding\":\"arm_01 (ad_54, spend=$342.36, outcomes=44): cost_per_outcome=7.78 USD; qualified_demo_no_show_rate=18.75% (33/176, passed <= 20%). arm_02 (ad_160, spend=$342.36, outcomes=100): cost_per_outcome=3.42 USD; qualified_demo_no_show_rate=19.2% (24/125, passed <= 20%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_161 with caption \\\"See which team owns a charge before your next AI-spend review.\\\" and CTA \\\"See Details\\\"\",\"ad_56 with caption \\\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace…\\\" and CTA \\\"Learn More\\\"\"],\"varied\":[\"Caption opening line and CTA label\"],\"held_fixed\":[\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"scope_173 audience and Northeast placement\"],\"decision_rule\":\"If the improved caption with \\\"Learn More\\\" beats ad_56 at equal spend, isolate caption effect; if \\\"See Details\\\" loses, keep \\\"Learn More\\\" as the repeatable element.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_48\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit qualified_demo_no_show_rate <= 20.0%, cutoff=2026-01-16.\"},{\"source_id\":\"ramp.md\",\"detail\":\"Campaign brief for campaign_12 (Ramp · Get finance teams to attend a Ramp AI-spend demo).\"},{\"source_id\":\"scope_173\",\"detail\":\"Eligible placement in Northeast ($130 cap).\"},{\"source_id\":\"ab-test_48\",\"detail\":\"Completed A/B comparison reported on 2025-10-22 with 2 arms.\"},{\"source_id\":\"delivery_594\",\"detail\":\"ad_160 ran in scope_173 on 2025-10-13 with spend=$342.36.\"},{\"source_id\":\"outcome-report_1244\",\"detail\":\"Qualifying outcome report for (ad_160, scope_173): status=confirmed, outcomes=100.\"},{\"source_id\":\"secondary-report_686\",\"detail\":\"qualified_demo_no_show_rate for (ad_160, scope_173) was 19.2% (24/125).\"},{\"source_id\":\"delivery_593\",\"detail\":\"ad_54 ran in scope_173 on 2025-10-13 with spend=$342.36.\"},{\"source_id\":\"outcome-report_1242\",\"detail\":\"Qualifying outcome report for (ad_54, scope_173): status=confirmed, outcomes=44.\"},{\"source_id\":\"secondary-report_685\",\"detail\":\"qualified_demo_no_show_rate for (ad_54, scope_173) was 18.75% (33/176).\"},{\"source_id\":\"ad_160\",\"detail\":\"ad_160 met the secondary limit with confirmed primary performance by as_of.\"},{\"source_id\":\"ad_161\",\"detail\":\"Peer creative ad_161 shares media/ramp/ai-cost-ownership-2699190287187759.jpg and uses CTA \\\"See Details\\\".\"},{\"source_id\":\"ad_56\",\"detail\":\"Peer creative ad_56 shares media/ramp/ai-cost-ownership-2699190287187759.jpg and uses CTA \\\"Learn More\\\".\"}]",
+    "rationale": "We claim the single edit is ad_160's caption opening line \"See which team owns a charge before your next AI-spend review.\", because ab-test_48 varied only the caption while holding audience, media, CTA, offer, and spend fixed; it lowered cost_per_outcome from $7.78 (ad_54) to $3.42 (ad_160) while both arms stayed under the 20% no-show limit. To repeat, apply the same opening line to ad_161 and ad_56 in scope_173. What would change the plan: if a proposed A/B holding the caption constant but changing only CTA shows that \"Learn More\" is the actual driver, the repeat target should be the CTA, not the caption."
+  }
+}

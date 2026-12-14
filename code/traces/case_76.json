@@ -1,0 +1,68 @@
+{
+  "case_id": "case_76",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-11",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_353"
+    ],
+    "ineligible_scopes": [
+      "scope_354"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_353"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5805,
+      "output_tokens": 1847,
+      "cost_usd": 0.0,
+      "latency_ms": 6040,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_76",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_353\"},\"spend_usd\":1234.08,\"qualifying_outcomes\":288,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":83.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":88.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"spend_usd\":1234.08,\"qualifying_outcomes\":192,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":88.18,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":88.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_23\",\"element\":\"video creative asset and CTA\",\"proposed_change\":\"Retain ad_23's existing video asset 'secret-santa-shushing-santa-10s-4489686971290814.mp4' and CTA 'Learn More'. Ensure the 10-second creative explicitly directs users to scan the QR code at the specific Greater London poster location to claim the free gift.\",\"reason\":\"ad_23 is the only variant that meets the 88% secondary limit for approved_poster_share_of_qr_entries. The current CTA 'Learn More' is generic; aligning it with the specific action of scanning a QR code at a participating poster can improve the eligibility confirmation rate.\",\"source_id\":\"ad_23\"},{\"ad_variant_id\":\"ad_21\",\"element\":\"video creative asset\",\"proposed_change\":\"Consider pausing ad_21 or replacing its video asset 'secret-santa-jeff-6s-1654608049659933.mp4' with a variant that better emphasizes the 'Secret Santa' gifting mechanic and poster-specific instructions.\",\"reason\":\"ad_21 fails the 88% secondary limit (83.33% vs 88.0% required). While it has a lower cost_per_outcome (4.29 vs 6.43), it does not meet the mandatory audited rate for the poster network.\",\"source_id\":\"ad_21\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_23 with CTA 'Learn More'\",\"ad_23 with CTA 'Scan Poster to Claim'\"],\"varied\":[\"CTA text\"],\"held_fixed\":[\"Video asset 'secret-santa-shushing-santa-10s-4489686971290814.mp4'\",\"Scope scope_353\",\"Audience 35-54 adults in Greater London\"],\"decision_rule\":\"Adopt the variant with the highest confirmed eligible gift claim rate while maintaining approved_poster_share_of_qr_entries >= 88%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_76\",\"detail\":\"Objective is cost_per_outcome with a secondary limit of approved_poster_share_of_qr_entries >= 88.0%.\"},{\"source_id\":\"campaign_04\",\"detail\":\"Campaign brief for Cadbury Secret Santa Postal Service in Greater London.\"},{\"source_id\":\"scope_353\",\"detail\":\"Eligible placement in Greater London for ad_23 with a max spend of $135.0.\"},{\"source_id\":\"delivery_851\",\"detail\":\"ad_23 ran in scope_353 with confirmed spend of $1234.08.\"},{\"source_id\":\"outcome-report_1712\",\"detail\":\"Qualifying outcome report for ad_23 confirms 192 outcomes.\"},{\"source_id\":\"secondary-report_2512\",\"detail\":\"approved_poster_share_of_qr_entries for ad_23 is 88.18%, meeting the 88.0% limit.\"},{\"source_id\":\"ad_23\",\"detail\":\"Creative summary for ad_23 uses video asset 'secret-santa-shushing-santa-10s-4489686971290814.mp4' with CTA 'Learn More'.\"},{\"source_id\":\"ad_21\",\"detail\":\"Creative summary for ad_21 uses video asset 'secret-santa-jeff-6s-1654608049659933.mp4' with CTA 'Learn More'.\"},{\"source_id\":\"secondary-report_2511\",\"detail\":\"approved_poster_share_of_qr_entries for ad_21 is 83.33%, failing the 88.0% limit.\"},{\"source_id\":\"ad_20\",\"detail\":\"Peer delivery ad_20 in Greater London has unavailable outcome and secondary metrics.\"}]",
+    "rationale": "The plan allocates $135 to ad_23 in scope_353 because it is the only variant that meets the mandatory 88% limit for approved_poster_share_of_qr_entries with a confirmed 88.18% rate. While ad_21 has a lower cost per outcome (4.29 vs 6.43), it fails the secondary limit at 83.33%, making it ineligible for the poster network support goal. The recommendation focuses on optimizing ad_23's CTA to 'Scan Poster to Claim' to further drive eligible claims, as the current 'Learn More' CTA is generic. Peer ads in the same region have unavailable metrics, so they cannot inform the creative decision. What would change the plan: if ad_21's secondary rate improved to >= 88% upon re-audit, its lower cost_per_outcome would make it the preferred allocation."
+  }
+}

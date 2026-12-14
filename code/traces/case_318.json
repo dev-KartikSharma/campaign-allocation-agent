@@ -1,0 +1,83 @@
+{
+  "case_id": "case_318",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-07",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-07",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_156"
+    ],
+    "ineligible_scopes": [
+      "scope_157"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_318"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_154",
+      "scope": {
+        "scope_id": "scope_156"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5886,
+      "output_tokens": 1129,
+      "cost_usd": 0.0,
+      "latency_ms": 38407,
+      "guard_passed": false,
+      "guard_errors": [
+        "evidence_refs must cite case_318 or the campaign brief (campaign_08)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5917,
+      "output_tokens": 1437,
+      "cost_usd": 0.0,
+      "latency_ms": 15716,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_318",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_154\",\"scope\":{\"scope_id\":\"scope_156\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_154\",\"scope\":{\"scope_id\":\"scope_156\"},\"spend_usd\":574.98,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.9,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_156\"},\"spend_usd\":574.98,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_154\",\"element\":\"opening headline copy\",\"proposed_change\":\"Use the upfront qualification-focused line 'Check whether your Android model qualifies before starting an estimate.' instead of standard discount messaging like 'Save on a new iPhone 18 Pro by trading in your Android phone.'\",\"reference\":\"“Check whether your Android model qualifies before starting an estimate.”\",\"reason\":\"This single edit drove a 127% increase in first completed eligible trade-in estimates (from 66 to 150) and lowered cost per outcome from $8.71 to $3.83 while maintaining a safe invalid estimate rate below the 8.0% threshold.\",\"source_id\":\"ab-test_318\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_318\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Opening caption of the ad: Arm A Control ('Save on a new iPhone 18 Pro by trading in your Android phone.') vs. Arm B Treatment ('Check whether your Android model qualifies before starting an estimate.').\"],\"held_fixed\":[\"Audience eligibility (Phone owners checking an upgrade trade-in estimate in California), platform and placement (Google Ads on google_display), mobile device, iOS operating system, media asset, CTA button label ('Check trade-in value'), and total arm spend ($574.98).\"],\"finding\":\"Arm B (ad_154) generated 150 completed trade-in estimates vs. Arm A (ad_37) generating 66, lowering cost per outcome from $8.71 to $3.83 and keeping invalid estimate rate at 6.9% (below the 8% limit).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_318\",\"detail\":\"Campaign case specifying total campaign budget, primary cost per outcome metric, and secondary limit of invalid_estimate_rate <= 8.0%.\"},{\"source_id\":\"campaign_08\",\"detail\":\"Campaign brief details emphasizing encouragement of eligible iPhone and Android phone owners to complete trade-in estimates.\"},{\"source_id\":\"ab-test_318\",\"detail\":\"A/B test in scope_156 comparing control ad_37 (Arm A) and qualification-focused treatment ad_154 (Arm B).\"},{\"source_id\":\"ad_154\",\"detail\":\"Winning treatment variant featuring the 'Check whether your Android model qualifies before starting an estimate.' opening caption.\"},{\"source_id\":\"ad_37\",\"detail\":\"Control variant featuring the standard discount caption: 'Save on a new iPhone 18 Pro by trading in your Android phone.'\"},{\"source_id\":\"outcome-report_1192\",\"detail\":\"Confirmed outcome report of 150 qualifying estimates for ad_154.\"},{\"source_id\":\"secondary-report_659\",\"detail\":\"Confirmed secondary report of 48 invalid estimates out of 696 (6.9%) for ad_154.\"}]",
+    "rationale": "We allocate the full $155 budget to ad_154 because it has a confirmed cost per outcome of $3.83 (compared to $8.71 for ad_37) and an invalid estimate rate of 6.9%, which complies with the 8% limit. This outcome confirms the account team's claim that prompting users to check model eligibility upfront significantly improves the rate of completed trade-in estimates. Since all candidate performance metrics are fully confirmed, no pending reports exist that would alter this plan."
+  }
+}

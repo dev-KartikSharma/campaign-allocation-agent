@@ -1,0 +1,69 @@
+{
+  "case_id": "case_547",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-20",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1010",
+      "scope_1011"
+    ],
+    "ineligible_scopes": [
+      "scope_1012"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_124",
+      "scope": {
+        "scope_id": "scope_1011"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5107,
+      "output_tokens": 2312,
+      "cost_usd": 0.0,
+      "latency_ms": 6499,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_547",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1011\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1010\"},\"spend_usd\":673.28,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"value\":6718.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1010\"},\"spend_usd\":673.28,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"value\":4030.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1011\"},\"spend_usd\":673.28,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"net_value\",\"value\":3694.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1011\"},\"spend_usd\":673.28,\"qualifying_outcomes\":208,\"primary\":{\"name\":\"net_value\",\"value\":8062.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_124\",\"element\":\"cta\",\"proposed_change\":\"Replace generic 'Check availability' with a specific urgency CTA like 'Reserve before Coastal stock runs out' to align with the 'sell before it sells out' objective and high net value performance.\",\"reference\":\"Check availability\",\"reason\":\"ad_124 in scope_1011 delivered the highest confirmed net value ($8,062.72) and outcomes (208), suggesting the current creative resonates; tightening the CTA to emphasize scarcity could further reduce friction and improve conversion without raising the 5.0% return rate above the 8.0% limit.\",\"source_id\":\"ad_124\"},{\"ad_variant_id\":\"ad_123\",\"element\":\"visual_elements\",\"proposed_change\":\"Supplement the static image with a short video loop or add on-screen text overlays highlighting 'Open-ear' benefit to differentiate from ad_124's headphone video and capture mobile users if caps change.\",\"reference\":\"coastal-sport-open-earbuds-2400310990780695.jpg\",\"reason\":\"ad_123 in scope_1010 had higher outcomes (176 vs 112) but lower net value ($6,718.72 vs $4,030.72) and a higher return rate (5.77% vs 4.41%), indicating potential mismatch between the static image and purchase intent; enriching visuals could align intent and reduce returns.\",\"source_id\":\"ad_123\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_124_scope_1011\",\"ad_123_scope_1011\"],\"varied\":[\"creative_id (ad_124 video/Check availability vs ad_123 image/Shop Now)\"],\"held_fixed\":[\"scope_1011 (New York desktop, 35-54, Facebook feed)\",\"objective (net_value)\",\"secondary_limit (coastal_collection_return_rate <= 8.0%)\"],\"decision_rule\":\"Allocate additional budget to the arm with higher net contribution per dollar while maintaining return rate <= 8.0%; if ad_123 shows improved net value with stable returns, reallocate from ad_124.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_547\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-20.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 (Bose · Sell the Bose Coastal Collection before it sells out).\"},{\"source_id\":\"scope_1010\",\"detail\":\"Eligible placement in New York mobile iOS ($0 cap).\"},{\"source_id\":\"scope_1011\",\"detail\":\"Eligible placement in New York desktop web ($155 cap).\"},{\"source_id\":\"delivery_1855\",\"detail\":\"ad_124 ran in scope_1011 on 2026-06-02 with spend=$673.28.\"},{\"source_id\":\"outcome-report_3899\",\"detail\":\"Qualifying outcome report for (ad_124, scope_1011): status=confirmed, outcomes=208.\"},{\"source_id\":\"secondary-report_1924\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_1011) was 5.0% (16/320).\"},{\"source_id\":\"delivery_1854\",\"detail\":\"ad_123 ran in scope_1011 on 2026-06-02 with spend=$673.28.\"},{\"source_id\":\"outcome-report_3897\",\"detail\":\"Qualifying outcome report for (ad_123, scope_1011): status=confirmed, outcomes=104.\"},{\"source_id\":\"secondary-report_1923\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_1011) was 5.76% (40/695).\"}]",
+    "rationale": "The plan allocates the full $155 to ad_124 in scope_1011 because it delivered the highest confirmed net value ($8,062.72) and most outcomes (208) while maintaining a 5.0% return rate well below the 8.0% limit. The breakdown that matters is net contribution from retained orders: ad_124 generated ~$38.78 net value per dollar, significantly outperforming ad_123 in the same scope (~$5.49 net value per dollar). This efficiency is driven by ad_124's video format and 'Check availability' CTA, which likely better signals scarcity and aligns with the 'sell before it sells out' brief. Since no additional budget is unallocated ($0), no new tests can be funded; the next spend is only viable if scope caps are raised or if ad_124's performance continues to justify exclusive allocation over ad_123 in future cycles."
+  }
+}

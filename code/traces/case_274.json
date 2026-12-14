@@ -1,0 +1,83 @@
+{
+  "case_id": "case_274",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-31",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-31",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1202"
+    ],
+    "ineligible_scopes": [
+      "scope_1201",
+      "scope_1203"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope": {
+        "scope_id": "scope_1202"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5905,
+      "output_tokens": 1110,
+      "cost_usd": 0.0,
+      "latency_ms": 3434,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] proposed arm='ad_01 (current control)' is a generic placeholder; name a concrete ad_id, copy/CTA quote, visual detail, or timestamp.",
+        "evidence_refs must cite case_274 or the campaign brief (campaign_01)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5994,
+      "output_tokens": 1137,
+      "cost_usd": 0.0,
+      "latency_ms": 3396,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_274",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1202\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1202\"},\"spend_usd\":504.15,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_1202\"},\"spend_usd\":504.15,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_01\",\"element\":\"visual_elements\",\"proposed_change\":\"Maintain focus on 'woman holding a power drill' and 'young child playing' as these contextual elements correlate with the lower cost_per_outcome of 6.3 USD.\",\"reason\":\"The ad_01 creative outperformed ad_05 (which featured a 'tipping dresser' without human context) by 25% in cost efficiency.\",\"source_id\":\"ad_01\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_01 (woman holding power drill)\",\"ad_03 (woman pointing finger in warning gesture)\"],\"varied\":[\"visual_elements\"],\"held_fixed\":[\"cta\",\"on_screen_text\"],\"decision_rule\":\"Select the visual approach that yields the lowest cost_per_outcome while maintaining kit_eligibility_rejection_rate <= 12%.\",\"estimated_cost_usd\":300,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_274\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit kit_eligibility_rejection_rate <= 12.0%.\"},{\"source_id\":\"campaign_01\",\"detail\":\"Campaign brief for IKEA wall-anchoring kit request campaign.\"},{\"source_id\":\"outcome-report_4472\",\"detail\":\"ad_01 achieved 80 confirmed outcomes at 6.3 USD/outcome.\"},{\"source_id\":\"outcome-report_4474\",\"detail\":\"ad_05 achieved 60 confirmed outcomes at 8.4 USD/outcome.\"}]",
+    "rationale": "The current plan prioritizes ad_01 due to its superior cost_per_outcome of 6.3 USD compared to ad_05's 8.4 USD. Both creatives meet the secondary kit_eligibility_rejection_rate limit of 12%. What would change the plan: If future fulfillment logs show a spike in rejection rates for ad_01, we would pivot to testing ad_03 to determine if a more direct 'warning gesture' visual improves eligibility verification."
+  }
+}

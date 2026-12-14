@@ -1,0 +1,68 @@
+{
+  "case_id": "case_309",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-08",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-08",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_484"
+    ],
+    "ineligible_scopes": [
+      "scope_485"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_38",
+      "scope": {
+        "scope_id": "scope_484"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4385,
+      "output_tokens": 1315,
+      "cost_usd": 0.0,
+      "latency_ms": 4888,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_309",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_484\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_484\"},\"spend_usd\":1450.96,\"qualifying_outcomes\":266,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":9.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_484\"},\"spend_usd\":1450.96,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_38\",\"element\":\"CTA\",\"proposed_change\":\"Change CTA from 'Shop Now' to 'Check trade-in value'\",\"reference\":\"Shop Now\",\"reason\":\"Aligns the call-to-action with the specific objective of first completed eligible trade-in estimates rather than generic shopping, which matches ad_37's CTA and the campaign's success event definition.\",\"source_id\":\"ad_38\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_38 with CTA 'Shop Now' (media: media/apple/iphone-trade-in-1446205074020714.jpg)\",\"ad_38 with CTA 'Check trade-in value' (media: media/apple/iphone-trade-in-1446205074020714.jpg)\"],\"varied\":[\"CTA text\"],\"held_fixed\":[\"media creative (media/apple/iphone-trade-in-1446205074020714.jpg)\",\"scope_484 targeting (California, iOS, 25-34)\",\"budget allocation\"],\"decision_rule\":\"Select the arm with the lowest cost_per_outcome that maintains invalid_estimate_rate <= 8.0% and completes the required sample size within the $155 budget window.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_309\",\"detail\":\"Objective=cost_per_outcome, budget=$155, secondary limit invalid_estimate_rate <= 8.0%, cutoff=2026-11-08.\"},{\"source_id\":\"campaign_briefs/apple.md\",\"detail\":\"Campaign brief for campaign_08 (Apple · Get more shoppers to price a phone trade-in) specifying success event as first_completed_eligible_trade_in_estimate.\"},{\"source_id\":\"delivery_1052\",\"detail\":\"ad_38 ran in scope_484 on 2026-10-19 with spend=$1450.96.\"},{\"source_id\":\"outcome-report_2177\",\"detail\":\"Qualifying outcome report for (ad_38, scope_484): status=confirmed, outcomes=196.\"},{\"source_id\":\"secondary-report_1121\",\"detail\":\"invalid_estimate_rate for (ad_38, scope_484) was 6.0% (84/1400), meeting the <= 8.0% limit.\"},{\"source_id\":\"delivery_1051\",\"detail\":\"ad_37 ran in scope_484 on 2026-10-19 with spend=$1450.96.\"},{\"source_id\":\"outcome-report_2175\",\"detail\":\"Qualifying outcome report for (ad_37, scope_484): status=confirmed, outcomes=266.\"},{\"source_id\":\"secondary-report_1120\",\"detail\":\"invalid_estimate_rate for (ad_37, scope_484) was 9.0% (126/1400), exceeding the <= 8.0% limit.\"}]",
+    "rationale": "The $155 is allocated entirely to ad_38 in scope_484 because it is the only confirmed active creative that satisfies the invalid_estimate_rate <= 8.0% constraint (6.0% observed) within the California iOS mobile window. Although ad_37 has a lower cost_per_outcome ($5.45 vs $7.40), its 9.0% invalid rate violates the secondary limit, making ad_38 the only compliant choice. The creative recommendation to update ad_38's CTA from 'Shop Now' to 'Check trade-in value' aims to reduce further invalid estimates by aligning the user's intent with the specific trade-in estimation task. This adjustment would change the plan if new test data showed that 'Check trade-in value' increased ad_38's cost_per_outcome above the current $7.40 benchmark or pushed its invalid rate above the 8% ceiling. Since no test budget remains unallocated, the recommendation is framed as an iterative refinement rather than a funded A/B test."
+  }
+}

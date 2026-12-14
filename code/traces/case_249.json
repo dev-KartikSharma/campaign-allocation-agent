@@ -1,0 +1,74 @@
+{
+  "case_id": "case_249",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-05",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_792"
+    ],
+    "ineligible_scopes": [
+      "scope_793",
+      "scope_794"
+    ],
+    "deliveries_count": 6,
+    "ab_tests": [
+      "ab-test_249"
+    ],
+    "active_ad_limits": [
+      "ad-limit_771",
+      "ad-limit_772"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_193",
+      "scope": {
+        "scope_id": "scope_792"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8778,
+      "output_tokens": 2255,
+      "cost_usd": 0.0,
+      "latency_ms": 7938,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_249",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_193\",\"scope\":{\"scope_id\":\"scope_792\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_192\",\"scope\":{\"scope_id\":\"scope_792\"},\"spend_usd\":593.44,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":21.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":5.13,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_193\",\"scope\":{\"scope_id\":\"scope_792\"},\"spend_usd\":593.44,\"qualifying_outcomes\":38,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_193\",\"element\":\"video cut\",\"reference\":\"00:07.1–00:10.0\",\"proposed_change\":\"Launch a trimmed variant of ad_193 that runs only the 00:07.1–00:10.0 segment, preserving on-screen 'STARBUCKS REWARDS' and 'Download the app and join' end-card; keep the 'Install Now' CTA and placement fixed.\",\"reason\":\"Video-segment_512 (00:07.1–00:10.0) showed the strongest retention (88.7%, 5,777 of 6,513 viewers). The 4-second playback slot in ad-limit_772 requires the footage that actually played, and a 2.9-second trim fits the slot while preserving the order-ahead and CTA visual. Use this trim to validate performance against the full ad_193 run.\",\"source_id\":\"video-segment_512\"},{\"ad_variant_id\":\"ad_192\",\"element\":\"CTA copy\",\"reference\":\"'Learn More'\",\"proposed_change\":\"Do not advance ad_192; keep on the bench because its 'Learn More' CTA underperformed ad_193's 'Install Now'.\",\"reason\":\"Arm_01 (ad_192) had a $21.19 cost per outcome vs. $15.62 for arm_02 (ad_193). The CTA difference was a changed element in ab-test_249, and 'Install Now' drove more installs and lower cost.\",\"source_id\":\"ab-test_249\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_249\",\"arms\":[\"arm_01 (ad_192, delivery_1531)\",\"arm_02 (ad_193, delivery_1532)\"],\"varied\":[\"Presentation cut + CTA ('Learn More' on ad_192 vs. 'Install Now' on ad_193)\"],\"held_fixed\":[\"Eligible randomized Seattle audience (scope_792)\",\"Facebook feed placement\",\"2026-05-18 delivery dates\",\"Offer (Starbucks Rewards pickup menu) and destination (app install)\"],\"finding\":\"arm_01 (ad_192): spend=$593.44, outcomes=28, cost_per_outcome=$21.19, seven_day_uninstall_rate=5.13% (16/312). arm_02 (ad_193): spend=$593.44, outcomes=38, cost_per_outcome=$15.62, seven_day_uninstall_rate=6.54% (35/535). arm_02 outperformed on primary (26% lower cost) and met the secondary limit (<10%).\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: ad_193 full video (00:00.0–00:10.0) with 'Install Now' CTA\",\"Variant: ad_193 trimmed to 00:07.1–00:10.0 with 'Install Now' CTA\"],\"varied\":[\"Video length: full 10-second vs. 2.9-second trim (00:07.1–00:10.0)\"],\"held_fixed\":[\"CTA 'Install Now'\",\"Seattle scope_792 placement/audience\",\"Starbucks Rewards pickup offer and destination\",\"4-second slot constraint (trim fits)\"],\"decision_rule\":\"Run 50/50 split in the 4-second slot; if the trim's cost_per_outcome is within 10% of the full-run benchmark AND seven_day_uninstall_rate ≤ 10%, adopt the trim for the live rollout; otherwise retain the full video. Estimated test window: 48 hours.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_249\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit seven_day_uninstall_rate <= 10.0%, as_of=2026-06-05.\"},{\"source_id\":\"campaign_briefs/starbucks.md\",\"detail\":\"Campaign 03 brief: first fulfilled in-app order from an attributed new install; $580 total with $280 testing allowance.\"},{\"source_id\":\"scope_792\",\"detail\":\"Eligible scope: Seattle, Facebook feed, iPhone, 35-44, $130 cap.\"},{\"source_id\":\"ad-limit_771\",\"detail\":\"Active limit on ad_192 in scope_792: 4-second video slot, $130 cap, effective 2026-06-04.\"},{\"source_id\":\"ad-limit_772\",\"detail\":\"Active limit on ad_193 in scope_792: 4-second video slot, $130 cap, effective 2026-06-04.\"},{\"source_id\":\"ab-test_249\",\"detail\":\"Comparison of arm_01 (ad_192) vs. arm_02 (ad_193) reported 2026-06-04; ad_193 delivered 38 qualifying outcomes vs. 28 for ad_192 at equal spend.\"},{\"source_id\":\"delivery_1531\",\"detail\":\"ad_192 delivery in scope_792 on 2026-05-18, spend=$593.44.\"},{\"source_id\":\"outcome-report_5218\",\"detail\":\"Confirmed 28 qualifying outcomes for ad_192 in scope_792.\"},{\"source_id\":\"secondary-report_1600\",\"detail\":\"ad_192 seven_day_uninstall_rate = 5.13% (16/312).\"},{\"source_id\":\"delivery_1532\",\"detail\":\"ad_193 delivery in scope_792 on 2026-05-18, spend=$593.44.\"},{\"source_id\":\"outcome-report_5219\",\"detail\":\"Confirmed 38 qualifying outcomes for ad_193 in scope_792.\"},{\"source_id\":\"secondary-report_1601\",\"detail\":\"ad_193 seven_day_uninstall_rate = 6.54% (35/535).\"},{\"source_id\":\"video-segment_512\",\"detail\":\"ad_193 segment 00:07.1–00:10.0 retention 88.7% (5,777 of 6,513).\"},{\"source_id\":\"ad_192\",\"detail\":\"ad_192 uses 'Learn More' CTA; ad_193 uses 'Install Now' CTA; both use the same scheduled-pickup video asset.\"},{\"source_id\":\"ad_193\",\"detail\":\"ad_193 video asset: media/starbucks/scheduled-pickup-1094349916323568.mp4, CTA 'Install Now'.\"},{\"source_id\":\"video-segment_509\",\"detail\":\"ad_192 segment 00:02.8–00:03.9 retention 88.71% (5,462 of 6,157).\"}]",
+    "rationale": "The frozen plan allocates $130 to ad_193 in scope_792 because ab-test_249 confirmed that ad_193 (with 'Install Now' CTA) achieved a $15.62 cost per outcome and a 6.54% seven-day uninstall rate, both within the client’s $10% limit. The proposed creative recommendation is to trim ad_193 to the 00:07.1–00:10.0 segment (88.7% retention) to meet the 4-second placement slot defined in ad-limit_772 while preserving the 'STARBUCKS REWARDS' visual and 'Download the app and join' CTA. A proposed A/B test will compare the trimmed variant against the full ad_193 run, holding the CTA, placement, audience, and offer fixed, to determine whether the trim maintains the cost-per-outcome advantage. No unallocated budget remains; the test fits the $0 unallocated budget because it uses the existing $130 allocation across the 4-second slot. What would change the plan: if the trimmed ad_193 variant fails to meet the $15.62 cost_per_outcome benchmark or the 10% secondary limit in the 48-hour test window, retain the full ad_193 run for the live rollout."
+  }
+}

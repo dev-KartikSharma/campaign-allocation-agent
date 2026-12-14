@@ -1,0 +1,84 @@
+{
+  "case_id": "case_587",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-11",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-04-11",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1351"
+    ],
+    "ineligible_scopes": [
+      "scope_1350",
+      "scope_1352"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope": {
+        "scope_id": "scope_1351"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3456,
+      "output_tokens": 1358,
+      "cost_usd": 0.0,
+      "latency_ms": 19513,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='cmp_58_vs_61'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3537,
+      "output_tokens": 1136,
+      "cost_usd": 0.0,
+      "latency_ms": 16649,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_587",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1351\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1351\"},\"spend_usd\":338.94,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.42,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1351\"},\"spend_usd\":338.94,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_58\",\"element\":\"cta\",\"proposed_change\":\"Maintain 'Schedule a test post' CTA as it drove lowest cost per outcome ($3.77) among tested variants\",\"reason\":\"ad_58 achieved 90 qualifying outcomes at $3.77 CPO vs ad_61's 66 outcomes at $5.14 CPO, with both meeting secondary failure rate limits\",\"source_id\":\"outcome-report_4897\"},{\"ad_variant_id\":\"ad_61\",\"element\":\"cta\",\"proposed_change\":\"Replace 'Schedule a test post' with 'Schedule a test post' (identical) to test secondary creative elements\",\"reason\":\"ad_61 underperformed ad_58 on primary metric; need to isolate whether CTA or other elements drive performance difference\",\"source_id\":\"outcome-report_4899\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_587\",\"detail\":\"Objective=cost_per_outcome, budget=$135, secondary limit two_channel_publication_failure_rate <= 12.0%, cutoff=2026-04-11.\"},{\"source_id\":\"fanout.md\",\"detail\":\"Campaign brief for campaign_13 (Fanout · Publish the first cross-post).\"},{\"source_id\":\"scope_1351\",\"detail\":\"Eligible placement in US Eastern ($135 cap).\"},{\"source_id\":\"delivery_2332\",\"detail\":\"ad_58 ran in scope_1351 on 2026-03-31 with spend=$338.94.\"},{\"source_id\":\"outcome-report_4897\",\"detail\":\"Qualifying outcome report for (ad_58, scope_1351): status=confirmed, outcomes=90.\"},{\"source_id\":\"secondary-report_2347\",\"detail\":\"two_channel_publication_failure_rate for (ad_58, scope_1351) was 10.42% (30/288).\"},{\"source_id\":\"delivery_2333\",\"detail\":\"ad_61 ran in scope_1351 on 2026-03-31 with spend=$338.94.\"},{\"source_id\":\"outcome-report_4899\",\"detail\":\"Qualifying outcome report for (ad_61, scope_1351): status=confirmed, outcomes=66.\"},{\"source_id\":\"secondary-report_2348\",\"detail\":\"two_channel_publication_failure_rate for (ad_61, scope_1351) was 9.8% (30/306).\"},{\"source_id\":\"delivery_2335\",\"detail\":\"Reference extract for review as requested in question.\"}]",
+    "rationale": "Allocated $135 to ad_58 in scope_1351 (leaving $0 of $135 unallocated) based on confirmed results by 2026-04-11 that satisfy two_channel_publication_failure_rate <= 12%. ad_58 achieved $3.77 CPO vs ad_61's $5.14 CPO, making it the clear winner for first verified two-channel cross-posts. What would change the plan: if delivery_2335 reveals different performance patterns or if additional test budget becomes available for creative iteration."
+  }
+}

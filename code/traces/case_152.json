@@ -1,0 +1,69 @@
+{
+  "case_id": "case_152",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-17",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-17",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1139"
+    ],
+    "ineligible_scopes": [
+      "scope_1138",
+      "scope_1140"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope": {
+        "scope_id": "scope_1139"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7428,
+      "output_tokens": 1219,
+      "cost_usd": 0.0,
+      "latency_ms": 5325,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_152",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1139\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1139\"},\"spend_usd\":328.55,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":6.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1139\"},\"spend_usd\":328.55,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":6.82,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"headline/body_copy/cta/visual_elements\",\"proposed_change\":\"Create a reference extraction from delivery_2043 that isolates ad_33's 8-panel fit-and-finish image set to evaluate whether the specific visual sequence drove its $3.29 cost-per-retained-outcome advantage over ad_34's single-panel variant. Confirm if the reference report includes 'retained_eligible_stack_case_order' metrics; if it only contains raw spend/impressions, it cannot serve as a usable benchmark for this client's secondary constraint.\",\"reason\":\"Client explicitly asked if the past report (delivery_2043) provides a usable benchmark. Current data shows ad_33 outperformed ad_34 in cost efficiency (3.29 vs 4.11 USD), but a direct A/B test to validate if ad_33's multi-image carousel is the driver is required to ensure the benchmark is not an artifact of the reference extract's specific scope.\",\"reference\":\"media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg through media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg\",\"source_id\":\"delivery_2043\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_33 (8-panel fit-and-finish image carousel)\",\"ad_34 (single 480x600 image: fit-and-finish-03.jpg)\"],\"varied\":[\"Visual format (8-panel carousel vs single image)\",\"Cost efficiency of creative asset count\"],\"held_fixed\":[\"Audience (Compatible iPhone owners, Mumbai)\",\"Platform (Facebook Feed, Mobile, iOS)\",\"Language (en-IN)\",\"CTA (None, as per creative_summaries for ad_33/ad_34)\",\"Secondary metric (eligible_case_return_rate <= 10.0%)\"],\"decision_rule\":\"Adopt the variant with the lower cost_per_outcome that maintains a secondary return rate below 10%. If the benchmark report (delivery_2043) confirms ad_33's retained outcomes, prioritize ad_33. If the 8-panel format shows diminishing returns on retention, test a reduced 3-panel variant.\",\"fits_budget\":true,\"fits_deadline\":true,\"estimated_cost_usd\":0.0,\"available_for_test_usd\":0}]",
+    "evidence_refs_json": "[{\"source_id\":\"delivery_2043\",\"detail\":\"Reference extract requested by client to validate benchmark strength for retained eligible Stack Leatherette case orders.\"},{\"source_id\":\"ad_33\",\"detail\":\"Campaign ad using 8-panel fit-and-finish image set; confirmed $3.29 cost_per_outcome and 6.06% return rate in scope_1139.\"},{\"source_id\":\"ad_34\",\"detail\":\"Campaign ad using single image asset (fit-and-finish-03.jpg); confirmed $4.11 cost_per_outcome and 6.82% return rate in scope_1139.\"},{\"source_id\":\"scope_1139\",\"detail\":\"Eligible Mumbai placement (Facebook, Mobile, iOS) where ad_33 and ad_34 achieved their confirmed metrics.\"},{\"source_id\":\"case_152\",\"detail\":\"Review of cost_per_outcome objective with secondary constraint of eligible_case_return_rate <= 10.0%.\"}]",
+    "rationale": "The current frozen plan allocates the full $150 to ad_33 because it is the more efficient variant ($3.29 vs $4.11 cost-per-outcome) and meets the 10% return limit (6.06%). However, the client's query about a 'stronger past report' suggests a need to validate if ad_33's performance is a usable, replicable benchmark. Since no peer deliveries or additional test slots are available to isolate the 'retained eligible case order' metric explicitly from the reference extract, the plan holds ad_33 as the best available deterministic choice. What would change the plan: If the reference extract (delivery_2043) confirms that ad_34's single-image format has a lower long-term return rate when returns settle, or if a proposed 3-panel variant tests significantly better on cost efficiency, the allocation should shift to that higher-retaining, lower-cost variant."
+  }
+}

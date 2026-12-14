@@ -1,0 +1,76 @@
+{
+  "case_id": "case_293",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-02",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_291",
+      "scope_292"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_16"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_291"
+      },
+      "allocation_usd": 62
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_292"
+      },
+      "allocation_usd": 58
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 7924,
+      "output_tokens": 1729,
+      "cost_usd": 0.0,
+      "latency_ms": 25877,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_293",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_291\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_292\"},\"allocation_usd\":58}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_291\"},\"spend_usd\":105.0,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":30,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":12.07,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_291\"},\"spend_usd\":105.0,\"qualifying_outcomes\":23,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":23,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_292\"},\"spend_usd\":105.0,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":18,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"video opening\",\"proposed_change\":\"Test a cut of ad_13 that opens with the 00:03–00:04 segment (visual/text cue: STARBUCKS REWARDS) while holding copy, CTA, offer, and audience fixed.\",\"reference\":\"00:03–00:04\",\"reason\":\"Segment video-segment_446 (00:03–00:04) retained 87.8% of viewers (331/377 playbacks).\",\"source_id\":\"video-segment_446\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"arms\":[\"Seattle ad_13 ($60)\",\"Boston ad_12 ($60)\",\"Two-market bundle ($42 Seattle ad_13 + $58 Boston ad_12)\"],\"varied\":[\"market coverage\",\"spend distribution\"],\"held_fixed\":[\"ad_13 creative\",\"ad_12 creative\"],\"decision_rule\":\"Maximize total qualifying orders while keeping combined uninstall rate <= 10.0%.\",\"estimated_cost_usd\":100.0,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_293\",\"detail\":\"Objective=max_confirmed_outcomes, budget=$120, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff=2026-06-02.\"},{\"source_id\":\"ad-limit_16\",\"detail\":\"Active ad limit for (ad_13, scope_291) effective 2026-06-01: max_spend_usd=$62.\"},{\"source_id\":\"outcome-report_1511\",\"detail\":\"Qualifying outcome report for (ad_13, scope_291): status=confirmed, outcomes=23.\"},{\"source_id\":\"secondary-report_825\",\"detail\":\"seven_day_uninstall_rate for (ad_13, scope_291) was 8.0% (4/50).\"},{\"source_id\":\"outcome-report_1513\",\"detail\":\"Qualifying outcome report for (ad_12, scope_292): status=confirmed, outcomes=18.\"},{\"source_id\":\"secondary-report_826\",\"detail\":\"seven_day_uninstall_rate for (ad_12, scope_292) was 8.33% (4/48).\"},{\"source_id\":\"video-segment_446\",\"detail\":\"Segment video-segment_446 (00:03–00:04) retained 87.8% of viewers (331/377 playbacks).\"}]",
+    "rationale": "The Two-market bundle is selected as it yields 17 qualifying orders (10 Seattle + 7 Boston) with a combined uninstall rate of 10.0% (2 uninstalls / 30 total installs), maximizing outcomes within the $120 budget and the 10% secondary limit. Standalone Seattle ($60, 12 orders) and Boston ($60, 8 orders) options yield only 20 orders total but exceed the budget if combined ($120) and do not offer the same efficiency. What would change the plan: If the bundle's projected uninstall rate were > 10%, the standalone Seattle buy (ad_13) would be preferred for its 8.0% rate."
+  }
+}

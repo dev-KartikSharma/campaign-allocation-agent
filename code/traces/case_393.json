@@ -1,0 +1,70 @@
+{
+  "case_id": "case_393",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-30",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_129"
+    ],
+    "ineligible_scopes": [
+      "scope_130"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_393"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_144",
+      "scope": {
+        "scope_id": "scope_129"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6672,
+      "output_tokens": 2041,
+      "cost_usd": 0.0,
+      "latency_ms": 7240,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_393",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_144\",\"scope\":{\"scope_id\":\"scope_129\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_129\"},\"spend_usd\":464.45,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":10.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_144\",\"scope\":{\"scope_id\":\"scope_129\"},\"spend_usd\":464.45,\"qualifying_outcomes\":130,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":10.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_144\",\"element\":\"CTA\",\"reference\":\"See Details\",\"proposed_change\":\"Keep the \\\"See Details\\\" CTA as the standard for all future eligible ad variants in scope_129, as it was part of the winning treatment that drove a 54% reduction in cost per outcome compared to ad_01.\",\"reason\":\"The CTA \\\"See Details\\\" was the primary varied element in the ab-test_393 treatment arm that resulted in a confirmed cost per outcome of $3.57, significantly better than the $7.74 for \\\"Learn More\\\".\",\"source_id\":\"ab-test_393\"},{\"ad_variant_id\":\"ad_144\",\"element\":\"headline\",\"reference\":\"Check your dresser model before requesting the free anchoring kit.\",\"proposed_change\":\"Reuse the specific model-checking instruction \\\"Check your dresser model before requesting the free anchoring kit\\\" in new ad variants for scope_129 to preempt eligibility rejections.\",\"reason\":\"This instructional opening line, combined with the visual of a woman holding a power drill, successfully maintained the secondary rejection rate at 10.89% (under the 12.0% limit) while driving the highest volume of confirmed outcomes.\",\"source_id\":\"ad_144\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_393\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”.\"],\"held_fixed\":[\"Both arms shared audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"and total arm spend. The IKEA control ran on Instagram feed in New York City on 2025-12-06.\"],\"finding\":\"arm_01 (ad_01, spend=$464.45, outcomes=60): cost_per_outcome=7.74 USD; kit_eligibility_rejection_rate=10.71% (45/420, passed <= 12%). arm_02 (ad_144, spend=$464.45, outcomes=130): cost_per_outcome=3.57 USD; kit_eligibility_rejection_rate=10.89% (55/505, passed <= 12%).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_393\",\"detail\":\"Objective=cost_per_outcome, budget=$120, secondary limit kit_eligibility_rejection_rate <= 12.0%, cutoff=2026-01-30.\"},{\"source_id\":\"ikea.md\",\"detail\":\"Campaign brief for campaign_01 (IKEA · Get the free wall-anchoring kit) confirming the free wall-anchoring kit offer.\"},{\"source_id\":\"scope_129\",\"detail\":\"Eligible placement in New York City ($120 cap) targeting Dresser owners looking up anchoring instructions.\"},{\"source_id\":\"ab-test_393\",\"detail\":\"Completed A/B comparison reported on 2025-12-15 comparing ad_01 (arm_01) vs ad_144 (arm_02).\"},{\"source_id\":\"delivery_526\",\"detail\":\"ad_01 ran in scope_129 on 2025-12-06 with spend=$464.45.\"},{\"source_id\":\"outcome-report_1108\",\"detail\":\"Qualifying outcome report for (ad_01, scope_129): status=confirmed, outcomes=60.\"},{\"source_id\":\"secondary-report_615\",\"detail\":\"kit_eligibility_rejection_rate for (ad_01, scope_129) was 10.71% (45/420).\"},{\"source_id\":\"delivery_527\",\"detail\":\"ad_144 ran in scope_129 on 2025-12-06 with spend=$464.45.\"},{\"source_id\":\"outcome-report_1110\",\"detail\":\"Qualifying outcome report for (ad_144, scope_129): status=confirmed, outcomes=130.\"},{\"source_id\":\"secondary-report_616\",\"detail\":\"kit_eligibility_rejection_rate for (ad_144, scope_129) was 10.89% (55/505).\"},{\"source_id\":\"ad_144\",\"detail\":\"Creative summary for ad_144: CTA is 'See Details', visual shows a woman holding a power drill with a child playing, on-screen text is 'Anchoring furniture keeps homes safer'.\"}]",
+    "rationale": "We can confidently claim that the combination of the instructional opening line 'Check your dresser model before requesting the free anchoring kit' and the 'See Details' CTA in ad_144 drove a 54% reduction in cost per outcome compared to the control ad_01. The plan allocates the full $120 budget to ad_144 in scope_129 because it is the only variant that met the secondary limit of <= 12% rejection rate while achieving the best primary performance. This element can be repeated in future variants for the same audience, provided the visual context of the 'power drill' and 'family safety' remains consistent. What would change the plan: if the next test slot revealed that the instructional line alone (without the CTA change) outperformed ad_144, we would isolate the headline as the primary driver for future scaling."
+  }
+}

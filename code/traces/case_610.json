@@ -1,0 +1,85 @@
+{
+  "case_id": "case_610",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-06-19",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1369"
+    ],
+    "ineligible_scopes": [
+      "scope_1370"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_1369"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4007,
+      "output_tokens": 1787,
+      "cost_usd": 0.0,
+      "latency_ms": 5315,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] proposed varied=\"CTA text: ad_123 uses 'Shop Now', ad_125 uses 'Shop Now' (currently identical, but ad_125 is proposed to be the test arm with 'Check Coastal Sport Open-Ear Earbuds Availability' if a new variant is created, or we compare ad_123 vs a hypothetical new arm)\" is a generic placeholder; name the exact isolated creative/copy/visual/timestamp change."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4052,
+      "output_tokens": 1256,
+      "cost_usd": 0.0,
+      "latency_ms": 13629,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='comp_001'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_610",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1369\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1369\"},\"spend_usd\":518.72,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"value\":4185.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1369\"},\"spend_usd\":518.72,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"value\":4185.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_123\",\"element\":\"cta\",\"proposed_change\":\"Replace 'Shop Now' with 'Check Coastal Sport Open-Ear Earbuds Availability' to surface SKU availability before collection messaging\",\"reason\":\"Placement approval requires open-ear earbuds visibility; current CTA does not highlight availability\",\"source_id\":\"case_610\"},{\"ad_variant_id\":\"ad_124\",\"element\":\"cta\",\"proposed_change\":\"Replace 'Check availability' with 'Check Coastal QuietComfort Headphones Availability' to align with open-ear requirement and clarify product\",\"reason\":\"Placement approval requires open-ear earbuds; ad_124 uses QuietComfort headphones which may not satisfy the open-ear mandate\",\"source_id\":\"case_610\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_610\",\"detail\":\"Objective=net_value, budget=$155, secondary limit coastal_collection_return_rate <= 8.0%, cutoff=2026-06-19.\"},{\"source_id\":\"bose.md\",\"detail\":\"Campaign brief for campaign_26 (Bose · Sell the Bose Coastal Collection before it sells out).\"},{\"source_id\":\"scope_1369\",\"detail\":\"Eligible placement in New York ($155 cap).\"},{\"source_id\":\"delivery_2357\",\"detail\":\"ad_123 ran in scope_1369 on 2026-06-06 with spend=$518.72.\"},{\"source_id\":\"outcome-report_4950\",\"detail\":\"Qualifying outcome report for (ad_123, scope_1369): status=confirmed, outcomes=112.\"},{\"source_id\":\"secondary-report_2368\",\"detail\":\"coastal_collection_return_rate for (ad_123, scope_1369) was 5.0% (18/360).\"},{\"source_id\":\"delivery_2358\",\"detail\":\"ad_124 ran in scope_1369 on 2026-06-06 with spend=$518.72.\"},{\"source_id\":\"outcome-report_4952\",\"detail\":\"Qualifying outcome report for (ad_124, scope_1369): status=confirmed, outcomes=112.\"},{\"source_id\":\"secondary-report_2369\",\"detail\":\"coastal_collection_return_rate for (ad_124, scope_1369) was 4.84% (12/248).\"}]",
+    "rationale": "Allocated $155 to ad_123 in scope_1369 (leaving $0 of $155 unallocated) based on confirmed results by 2026-06-19 that satisfy coastal_collection_return_rate <= 8%. The placement review requires open-ear earbuds visibility; ad_123's image asset shows Coastal Sport Open-Ear Earbuds, satisfying the mandate. What would change the plan: if ad_123's open-ear imagery is deemed insufficiently prominent, ad_125 (identical creative with modified CTA) could replace it."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "case_id": "case_111",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-11-15",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_370"
+    ],
+    "ineligible_scopes": [
+      "scope_371"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_370"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4408,
+      "output_tokens": 1490,
+      "cost_usd": 0.0,
+      "latency_ms": 5403,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_111",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_370\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_370\"},\"spend_usd\":440.05,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":13.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_370\"},\"spend_usd\":440.05,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_139\",\"element\":\"Video Creative\",\"proposed_change\":\"Modify the video asset \\\"automate-release-notes-1123269653856922.mp4\\\" to increase clarity on verifying outputs, aiming to lower the 13.0% workflow_verification_failure_rate.\",\"reference\":\"media/github/automate-release-notes-1123269653856922.mp4\",\"reason\":\"ad_139 has a 13.0% failure rate, exceeding the 12.0% limit. Clearer instructions on matching expected results could reduce verification failures and allow budget allocation to this cheaper ($4.19 vs $5.50) variant.\",\"source_id\":\"secondary-report_946\"},{\"ad_variant_id\":\"ad_140\",\"element\":\"Landing Page / Video CTA\",\"proposed_change\":\"Maintain the current \\\"Download\\\" CTA and verify that the subsequent install-to-workflow verification flow has strong guidance to sustain the 10.0% failure rate.\",\"reference\":\"CTA: \\\"Download\\\"\",\"reason\":\"ad_140 currently meets the 12.0% limit (10.0%) and should be continuously monitored to ensure it stays within bounds for the next $130 allocation.\",\"source_id\":\"secondary-report_947\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_111\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit workflow_verification_failure_rate <= 12.0%, cutoff=2026-11-15.\"},{\"source_id\":\"github.md\",\"detail\":\"Campaign brief for campaign_30: optimizing for first verified completed workflow in a practice organization.\"},{\"source_id\":\"scope_370\",\"detail\":\"Eligible scope for US Northeast with a $130 cap on YouTube mobile iOS.\"},{\"source_id\":\"delivery_877\",\"detail\":\"Historical spend data for ad_139 (spent=$440.05) in scope_370.\"},{\"source_id\":\"outcome-report_1774\",\"detail\":\"Confirmed outcomes for ad_139: 105.\"},{\"source_id\":\"secondary-report_946\",\"detail\":\"Confirmed workflow_verification_failure_rate for ad_139: 13.0% (39/300), which fails the <=12.0% limit.\"},{\"source_id\":\"delivery_878\",\"detail\":\"Historical spend data for ad_140 (spent=$440.05) in scope_370.\"},{\"source_id\":\"outcome-report_1776\",\"detail\":\"Confirmed outcomes for ad_140: 80.\"},{\"source_id\":\"secondary-report_947\",\"detail\":\"Confirmed workflow_verification_failure_rate for ad_140: 10.0% (42/420), which passes the <=12.0% limit.\"}]",
+    "rationale": "The next $130 is allocated entirely to ad_140 because it is the only variant that meets the strict secondary limit of a 12.0% maximum workflow verification failure rate. While ad_139 generated more outcomes (105 vs 80) at a cheaper cost ($4.19 vs $5.50), its 13.0% failure rate strictly violates the client's constraints. ad_140's 10.0% failure rate allows us to safely continue funding this creative. What would change the plan: If ad_139's onboarding or workflow instructions were updated and its verification failure rate successfully dropped below 12% in a new test, we would re-allocate the remaining budget to ad_139 to take advantage of its superior cost per outcome."
+  }
+}

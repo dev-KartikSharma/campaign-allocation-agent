@@ -1,0 +1,69 @@
+{
+  "case_id": "case_190",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-07-26",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1159"
+    ],
+    "ineligible_scopes": [
+      "scope_1158",
+      "scope_1160"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_1159"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6220,
+      "output_tokens": 1628,
+      "cost_usd": 0.0,
+      "latency_ms": 7485,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_190",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1159\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1159\"},\"spend_usd\":657.76,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1159\"},\"spend_usd\":657.76,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":4.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"visual/creative concept\",\"reference\":\"media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg (ad_105)\",\"proposed_change\":\"Adapt the 'mint-series drinks preview' concept from Gong Cha Vietnam (ad_105) to create a new variant for ad_102, showcasing the tiramisu drinks in a fresh, 'preview' style similar to the peer creative, while retaining ad_102's core product focus.\",\"reason\":\"The peer creative from Gong Cha Vietnam (a direct competitor in the bubble tea space) successfully uses a 'series preview' visual hook. Although audience/comparison is not perfect (Vietnam vs US markets, different brands), the visual strategy of teasing a new flavor series is a high-signal idea to test for engagement on the US market's new tiramisu drinks.\",\"source_id\":\"ad_105\"},{\"ad_variant_id\":\"ad_102\",\"element\":\"CTA/Copy\",\"reference\":\"ad_106 CTA: 'Learn More'\",\"proposed_change\":\"Test replacing the generic 'Learn More' CTA (seen in ad_106) with a more direct conversion CTA like 'Order Now' or 'Get Pickup Code' on ad_102 to drive the specific 'fulfilled_paid_featured_tiramisu_drink_order' outcome.\",\"reason\":\"ad_102 is the top performer on cost_per_outcome ($4.33) and secondary limit (4.35% cancellation). Optimizing its CTA to reduce friction towards the 'fulfilled' state could further lower cost per outcome.\",\"source_id\":\"ad_106\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_102 (current winner)\",\"ad_102_new (adapted 'mint-preview' visual from ad_105)\"],\"varied\":[\"visual_concept\",\"media_assets\"],\"held_fixed\":[\"audience (Customers choosing between the oolong and matcha pickup drinks)\",\"placement (facebook_feed)\",\"device (mobile)\",\"os (iOS)\",\"language (en-US)\",\"age_band (18+)\"],\"decision_rule\":\"Prefer the arm with lower cost_per_fulfilled_outcome that keeps paid_pickup_cancellation_rate <= 8.0%.\",\"estimated_cost_usd\":null,\"available_for_test_usd\":0,\"fits_budget\":false,\"fits_deadline\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_190\",\"detail\":\"Case objective, budget, and secondary limit constraints.\"},{\"source_id\":\"chagee.md\",\"detail\":\"Campaign brief specifying target market and success criteria.\"},{\"source_id\":\"delivery_2071\",\"detail\":\"Reference extract specified in the question (likely ad_102 delivery context, though delivery_2068/2069 are the direct ad_102/101 deliveries).\"},{\"source_id\":\"outcome-report_4346\",\"detail\":\"ad_102 confirmed outcomes.\"},{\"source_id\":\"secondary-report_2122\",\"detail\":\"ad_102 secondary cancellation rate.\"},{\"source_id\":\"ad_105\",\"detail\":\"Peer creative (Gong Cha Vietnam) used for inspiration.\"},{\"source_id\":\"delivery_740\",\"detail\":\"Peer delivery context showing ad_105 ran in Ho Chi Minh City with 'unavailable' outcome metrics.\"}]",
+    "rationale": "We allocate the full $135 budget to ad_102 in scope_1159 because it demonstrated the lowest cost per outcome ($4.33) and met the secondary limit (4.35% cancellation <= 8.0%). While ad_101 also performed well, ad_102 is the stronger winner. We suggest using the 'mint-series drinks preview' visual concept from peer ad_105 (Gong Cha Vietnam) as a high-signal creative test idea, noting that peer audience/window comparability is limited due to geographic and brand differences, but the visual 'preview' tactic is adaptable. No budget remains for an immediate live test (unallocated_budget_usd=0), so the proposed comparison is a conceptual brief for the next available test window or budget reallocation."
+  }
+}

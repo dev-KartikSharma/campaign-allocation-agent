@@ -1,0 +1,68 @@
+{
+  "case_id": "case_597",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 10,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_642"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_125"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_642"
+      },
+      "allocation_usd": 62
+    }
+  ],
+  "baseline_unallocated_budget_usd": 63,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 5745,
+      "output_tokens": 1112,
+      "cost_usd": 0.0,
+      "latency_ms": 3290,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_597",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_642\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": "63",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_642\"},\"spend_usd\":87.76,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":null,\"unit\":\"count\",\"status\":\"pending\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_642\"},\"spend_usd\":87.76,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":12,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_597\",\"detail\":\"Budget is USD 125, objective is max_confirmed_outcomes, secondary limit is late_gift_fulfillment_rate <= 6.0, cutoff is 2026-12-16, and min confirmed outcomes is 10.\"},{\"source_id\":\"campaign_briefs/target.md\",\"detail\":\"Campaign 02 targets selling more Apple gifts through Target for the December window, with a total budget of USD 650.\"},{\"source_id\":\"scope_642\",\"detail\":\"Eligible scope in Twin Cities with a max_spend_usd cap of 125.0.\"},{\"source_id\":\"ad-limit_125\",\"detail\":\"Active ad limit on ad_11 in scope_642 with a max_spend_usd cap of 62.0 effective 2026-12-15.\"},{\"source_id\":\"delivery_1293\",\"detail\":\"Delivery for ad_09 in scope_642 on 2026-12-05 with spend of 87.76 USD.\"},{\"source_id\":\"outcome-report_2720\",\"detail\":\"Outcome report for ad_09 in scope_642 with status pending and 0 outcomes.\"},{\"source_id\":\"delivery_1294\",\"detail\":\"Delivery for ad_11 in scope_642 on 2026-12-05 with spend of 87.76 USD.\"},{\"source_id\":\"outcome-report_2719\",\"detail\":\"Outcome report for ad_11 in scope_642 with status confirmed and 12 qualifying outcomes.\"}]",
+    "rationale": "The plan allocates 62 USD to ad_11 in scope_642 because it achieved 12 confirmed qualifying outcomes, exceeding the minimum threshold of 10, and maintained a late_gift_fulfillment_rate of 3.54% below the 6.0% limit. The unallocated budget of 63 USD remains unallocated because no other active options meet the confirmed outcomes threshold within the secondary limit. Peer ads and creative variants lack confirmed outcome data to justify additional allocation. What would change the plan: if ad_09's pending outcome report confirms at least 10 outcomes with a late_gift_fulfillment_rate <= 6.0%, the unallocated budget could be redirected to that variant."
+  }
+}

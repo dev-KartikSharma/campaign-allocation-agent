@@ -1,0 +1,95 @@
+{
+  "case_id": "case_575",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-14",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1029",
+      "scope_1030"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_451",
+      "ad-limit_450"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1029"
+      },
+      "allocation_usd": 75
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1030"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "baseline_unallocated_budget_usd": 40,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8040,
+      "output_tokens": 1790,
+      "cost_usd": 0.0,
+      "latency_ms": 23734,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='cmp_001'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 8117,
+      "output_tokens": 1674,
+      "cost_usd": 0.0,
+      "latency_ms": 19387,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] unknown or post-cutoff comparison_id='cmp_001'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    }
+  ],
+  "fallback_used": true,
+  "csv_row": {
+    "case_id": "case_575",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1029\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1030\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": "40",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1029\"},\"spend_usd\":521.36,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1029\"},\"spend_usd\":521.36,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":8.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1030\"},\"spend_usd\":553.92,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_34\",\"element\":\"media\",\"proposed_change\":\"Use single-image creative from ad_34 (media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg) for both Mumbai and Delhi NCR placements\",\"reason\":\"ad_34 achieved lowest cost per outcome ($3.26 in Mumbai, $6.29 in Delhi NCR) among tested variants while meeting secondary return rate limits\",\"source_id\":\"outcome-report_3946\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_575\",\"detail\":\"Objective=cost_per_outcome, budget=$150, secondary limit eligible_case_return_rate <= 10.0%, cutoff=2026-05-14.\"},{\"source_id\":\"dailyobjects.md\",\"detail\":\"Campaign brief for campaign_07 (DailyObjects · Sell the Stack Leatherette case).\"},{\"source_id\":\"scope_1029\",\"detail\":\"Eligible placement in Mumbai ($75 cap).\"},{\"source_id\":\"scope_1030\",\"detail\":\"Eligible placement in Delhi NCR ($35 cap).\"},{\"source_id\":\"ad-limit_451\",\"detail\":\"Active ad limit for (ad_33, scope_1029) effective 2026-05-13: max_spend_usd=$75.\"},{\"source_id\":\"ad-limit_450\",\"detail\":\"Active ad limit for (ad_34, scope_1029) effective 2026-05-13: max_spend_usd=$75.\"},{\"source_id\":\"delivery_1878\",\"detail\":\"ad_33 ran in scope_1029 on 2025-11-10 with spend=$521.36.\"},{\"source_id\":\"outcome-report_3948\",\"detail\":\"Qualifying outcome report for (ad_33, scope_1029): status=confirmed, outcomes=112.\"},{\"source_id\":\"secondary-report_1947\",\"detail\":\"eligible_case_return_rate for (ad_33, scope_1029) was 7.55% (80/1060).\"},{\"source_id\":\"delivery_1877\",\"detail\":\"ad_34 ran in scope_1029 on 2025-11-10 with spend=$521.36.\"},{\"source_id\":\"outcome-report_3946\",\"detail\":\"Qualifying outcome report for (ad_34, scope_1029): status=confirmed, outcomes=160.\"},{\"source_id\":\"secondary-report_1946\",\"detail\":\"eligible_case_return_rate for (ad_34, scope_1029) was 8.51% (32/376).\"},{\"source_id\":\"delivery_1879\",\"detail\":\"ad_34 ran in scope_1030 on 2025-11-10 with spend=$553.92.\"},{\"source_id\":\"outcome-report_3950\",\"detail\":\"Qualifying outcome report for (ad_34, scope_1030): status=confirmed, outcomes=88.\"},{\"source_id\":\"secondary-report_1948\",\"detail\":\"eligible_case_return_rate for (ad_34, scope_1030) was 7.76% (108/1392).\"}]",
+    "rationale": "Allocated $75 to ad_34 in scope_1029, $35 to ad_34 in scope_1030 (leaving $40 of $150 unallocated) based on confirmed results by 2026-05-14 that satisfy eligible_case_return_rate <= 10%. ad_34 outperformed ad_33 with 43% lower cost per outcome in Mumbai ($3.26 vs $4.66). What would change the plan: if ad_34's Delhi NCR performance degrades or secondary return rate exceeds 10% in live testing."
+  }
+}

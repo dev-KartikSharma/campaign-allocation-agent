@@ -1,0 +1,84 @@
+{
+  "case_id": "case_425",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-18",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": true
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1287"
+    ],
+    "ineligible_scopes": [
+      "scope_1286",
+      "scope_1288"
+    ],
+    "deliveries_count": 4,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_1287"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 3963,
+      "output_tokens": 1275,
+      "cost_usd": 0.0,
+      "latency_ms": 12441,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0].varied must be a non-empty list of strings.",
+        "comparisons[0] unknown or post-cutoff comparison_id='cpo_comparison_97_vs_98'.",
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4046,
+      "output_tokens": 1067,
+      "cost_usd": 0.0,
+      "latency_ms": 15070,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_425",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1287\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1287\"},\"spend_usd\":951.36,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1287\"},\"spend_usd\":951.36,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_97\",\"element\":\"media\",\"proposed_change\":\"Replace image with app-exclusive-drops visual to test higher-converting creative\",\"reason\":\"ad_98 uses app-exclusive-drops imagery and achieved 7.84% uninstall rate vs 8.51% for ad_97\",\"source_id\":\"delivery_2246\"},{\"ad_variant_id\":\"ad_97\",\"element\":\"cta\",\"proposed_change\":\"Maintain 'Install Now' CTA\",\"reason\":\"Both ad_97 and ad_98 use identical CTA; no variation needed\",\"source_id\":\"ad_97\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_425\",\"detail\":\"Objective=cost_per_outcome, budget=$130, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff=2026-10-18.\"},{\"source_id\":\"puma.md\",\"detail\":\"Campaign brief for campaign_21 (PUMA · Turn early-access interest into a first PUMA app order).\"},{\"source_id\":\"scope_1287\",\"detail\":\"Eligible placement in Colorado ($130 cap).\"},{\"source_id\":\"delivery_2245\",\"detail\":\"ad_97 ran in scope_1287 on 2026-10-07 with spend=$951.36.\"},{\"source_id\":\"outcome-report_4718\",\"detail\":\"Qualifying outcome report for (ad_97, scope_1287): status=confirmed, outcomes=168.\"},{\"source_id\":\"secondary-report_2272\",\"detail\":\"seven_day_uninstall_rate for (ad_97, scope_1287) was 8.51% (48/564).\"},{\"source_id\":\"delivery_2246\",\"detail\":\"ad_98 ran in scope_1287 on 2026-10-07 with spend=$951.36.\"},{\"source_id\":\"outcome-report_4720\",\"detail\":\"Qualifying outcome report for (ad_98, scope_1287): status=confirmed, outcomes=120.\"},{\"source_id\":\"secondary-report_2273\",\"detail\":\"seven_day_uninstall_rate for (ad_98, scope_1287) was 7.84% (48/612).\"}]",
+    "rationale": "Allocated $130 to ad_97 in scope_1287 (leaving $0 of $130 unallocated) based on confirmed results by 2026-10-18 that satisfy seven_day_uninstall_rate <= 10%. Delivery_2248 reference shows ad_97 achieved $5.66 CPO with 168 outcomes, outperforming ad_98's $7.93 CPO with 120 outcomes. What would change the plan: if delivery_2248 reveals different performance patterns or new creative variants emerge."
+  }
+}

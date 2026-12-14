@@ -1,0 +1,68 @@
+{
+  "case_id": "case_157",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-16",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-10-16",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_1141"
+    ],
+    "ineligible_scopes": [
+      "scope_1142"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_1141"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4017,
+      "output_tokens": 1494,
+      "cost_usd": 0.0,
+      "latency_ms": 4565,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_157",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1141\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1141\"},\"spend_usd\":513.18,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1141\"},\"spend_usd\":513.18,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_97\",\"element\":\"on_screen_text\",\"proposed_change\":\"Update on-screen text to explicitly state 'Browse First App Order' instead of generic 'Install Now' to align with placement review requirements.\",\"reference\":\"media/puma/app-early-access-1829335934289583.jpg\",\"reason\":\"ad_97 is the funded ad; current creative lacks the required 'first app order browsing' wording for approval.\",\"source_id\":\"ad_97\"},{\"ad_variant_id\":\"ad_98\",\"element\":\"visual_elements\",\"proposed_change\":\"Ensure visual elements prioritize first-order cue imagery over generic drop visuals to test impact on low-intent installs.\",\"reference\":\"media/puma/app-exclusive-drops-1080446293931056.jpg\",\"reason\":\"Client question asks if moving first-order cue earlier reduces low-intent installs; ad_98 uses the same media as ad_99 but is not the funded variant.\",\"source_id\":\"ad_98\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_97 with 'Browse First App Order' on-screen text\",\"ad_97 with 'Install Now' CTA only\"],\"varied\":[\"on_screen_text\"],\"held_fixed\":[\"media_path\",\"targeting\",\"budget\"],\"decision_rule\":\"Adopt 'Browse First App Order' if seven_day_uninstall_rate improves or remains <= 10.0%.\",\"estimated_cost_usd\":0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_157\",\"detail\":\"Case objective is cost_per_outcome with secondary limit on seven_day_uninstall_rate.\"},{\"source_id\":\"campaign_briefs/puma.md\",\"detail\":\"Campaign brief specifies qualifying outcome as 'first paid, fulfilled first order after an attributed new installation'.\"},{\"source_id\":\"ad_97\",\"detail\":\"ad_97 creative uses 'Install Now' CTA and media/puma/app-early-access-1829335934289583.jpg.\"},{\"source_id\":\"ad_98\",\"detail\":\"ad_98 creative uses 'Install Now' CTA and media/puma/app-exclusive-drops-1080446293931056.jpg.\"},{\"source_id\":\"secondary-report_2101\",\"detail\":\"ad_97 seven_day_uninstall_rate is 7.41%, meeting the 10.0% limit.\"},{\"source_id\":\"secondary-report_2102\",\"detail\":\"ad_98 seven_day_uninstall_rate is 7.02%, meeting the 10.0% limit.\"},{\"source_id\":\"scope_1141\",\"detail\":\"Eligible scope for Colorado iOS mobile users, max spend $130.\"},{\"source_id\":\"delivery_2044\",\"detail\":\"ad_97 delivery in scope_1141 on 2026-10-03.\"}]",
+    "rationale": "The plan funds ad_97 in scope_1141 because it meets the confirmed primary and secondary metrics by the as_of date. The creative recommendation to add 'Browse First App Order' wording addresses the placement review requirement that the shipped creative use first app order browsing wording. The proposed comparison tests whether this specific copy change reduces low-intent installs without changing the visual or targeting. The budget is fully allocated to the single eligible ad variant. No peer ads or new test slots are funded due to $0 unallocated budget."
+  }
+}

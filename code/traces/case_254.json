@@ -1,0 +1,68 @@
+{
+  "case_id": "case_254",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 11,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-05-05",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": false,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_454"
+    ],
+    "ineligible_scopes": [],
+    "deliveries_count": 2,
+    "ab_tests": [],
+    "active_ad_limits": [
+      "ad-limit_97"
+    ]
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_454"
+      },
+      "allocation_usd": 80
+    }
+  ],
+  "baseline_unallocated_budget_usd": 80,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 4579,
+      "output_tokens": 1166,
+      "cost_usd": 0.0,
+      "latency_ms": 3448,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_254",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_454\"},\"allocation_usd\":80}]",
+    "unallocated_budget_usd": "80",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_454\"},\"spend_usd\":81.74,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.27,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_454\"},\"spend_usd\":81.74,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_128\",\"element\":\"cta\",\"proposed_change\":\"Maintain CTA\",\"reference\":\"Shop Now\",\"reason\":\"The ad is fully funded to the $80 cap, has 13 confirmed outcomes (>= 11 required), and meets the substitution rate limit; the active ceiling prevents scaling the CTA test with current funds.\",\"source_id\":\"ad_128\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_254\",\"detail\":\"Objective=cost_per_outcome, budget=$160, secondary limit featured_bar_substitution_rate <= 10.0%, cutoff=2026-05-05.\"},{\"source_id\":\"campaign_briefs/hersheys.md\",\"detail\":\"Campaign brief for campaign_27 (Hershey’s · Sell the new HERSHEY’S Creme Bars). Testing allowance up to USD 310.\"},{\"source_id\":\"scope_454\",\"detail\":\"Eligible placement in Northeast (no scope cap).\"},{\"source_id\":\"ad-limit_97\",\"detail\":\"Active ad limit for (ad_128, scope_454) effective 2026-05-04: max_spend_usd=$80.\"},{\"source_id\":\"delivery_1006\",\"detail\":\"ad_128 ran in scope_454 on 2026-04-24 with spend=$81.74.\"},{\"source_id\":\"outcome-report_2069\",\"detail\":\"Qualifying outcome report for (ad_128, scope_454): status=confirmed, outcomes=13.\"},{\"source_id\":\"secondary-report_1075\",\"detail\":\"featured_bar_substitution_rate for (ad_128, scope_454) was 8.11% (6/74).\"}]",
+    "rationale": "Committed $80 to ad_128 in scope_454, which is the only variant currently meeting the 11 confirmed outcomes threshold (13 outcomes) and satisfying the <= 10.0% substitution limit. The remaining $80 is left unallocated because the active ad limit caps ad_128 spend at $80 and ad_127 has pending primary metrics. This plan fully funds the proven option within the $160 total budget. What would change the plan: if ad_127's pending outcome report confirms >= 11 outcomes with a secondary rate <= 10.0%, the remaining $80 can be deployed to ad_127 before the booking deadline."
+  }
+}

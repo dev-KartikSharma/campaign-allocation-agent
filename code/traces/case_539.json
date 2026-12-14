@@ -1,0 +1,83 @@
+{
+  "case_id": "case_539",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-01-30",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_127"
+    ],
+    "ineligible_scopes": [
+      "scope_128"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_539"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_143",
+      "scope": {
+        "scope_id": "scope_127"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6614,
+      "output_tokens": 1720,
+      "cost_usd": 0.0,
+      "latency_ms": 21176,
+      "guard_passed": false,
+      "guard_errors": [
+        "comparisons[0] analyzed comparison missing finding."
+      ]
+    },
+    {
+      "attempt": 2,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6683,
+      "output_tokens": 1783,
+      "cost_usd": 0.0,
+      "latency_ms": 8038,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_539",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_143\",\"scope\":{\"scope_id\":\"scope_127\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_127\"},\"spend_usd\":668.01,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":10.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_143\",\"scope\":{\"scope_id\":\"scope_127\"},\"spend_usd\":668.01,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":11.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_143\",\"element\":\"caption opening line\",\"reference\":\"“Check your dresser model before requesting the free anchoring kit.”\",\"proposed_change\":\"Maintain the 'Check your dresser model before requesting the free anchoring kit.' opening line in ad_143. This specific framing was the tested change in arm_02 of ab-test_539 and resulted in 182 confirmed outcomes vs 84 for the control arm_01 (ad_01), demonstrating a significant improvement in cost-per-outcome (3.67 USD vs 7.95 USD).\",\"reason\":\"The claim of improvement is directly supported by the randomized controlled test where the modified copy led to double the qualifying outcomes under identical spend and audience conditions.\",\"source_id\":\"ab-test_539\"},{\"ad_variant_id\":\"ad_143\",\"element\":\"visual asset\",\"reference\":\"media/ikea/free-kit-family-context-1336231831609815.jpg (woman holding a power drill, young child playing)\",\"proposed_change\":\"Continue using the 'family context' visual (woman with drill/child) for this campaign. It was held fixed across both arms of ab-test_539, confirming that the performance lift is attributable to the copy change rather than a visual shift.\",\"reason\":\"Since the visual was controlled, the success of the new copy can be confidently attributed to the textual prompt 'Check your dresser model', validating the current creative composition for future iterations.\",\"source_id\":\"media/ikea/free-kit-family-context-1336231831609815.jpg\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_539\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Caption opening line: Control arm_01 used 'Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…'; Treatment arm_02 used 'Check your dresser model before requesting the free anchoring kit.'\"],\"held_fixed\":[\"Audience eligibility (Dresser owners looking up anchoring instructions)\",\"Platform and placement (Instagram feed, New York City)\",\"Media asset (media/ikea/free-kit-family-context-1336231831609815.jpg)\",\"CTA label ('Learn More')\",\"Total arm spend ($668.01 each)\"],\"finding\":\"arm_02 (ad_143) achieved a cost_per_outcome of 3.67 USD with 182 confirmed outcomes, compared to arm_01 (ad_01) which had a cost_per_outcome of 7.95 USD with 84 outcomes. The secondary metric kit_eligibility_rejection_rate was 11.02% for arm_02 and 10.71% for arm_01, both within the <= 12% limit.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_539\",\"detail\":\"Case objective is cost_per_outcome for confirmed eligible kit requests; secondary limit is kit_eligibility_rejection_rate <= 12%.\"},{\"source_id\":\"ab-test_539\",\"detail\":\"Randomized test in NYC comparing control copy (ad_01) vs modified opening line (ad_143). Reported 2025-12-15.\"},{\"source_id\":\"ad_143\",\"detail\":\"Treatment variant with 'Check your dresser model...' copy. Confirmed 182 outcomes at 3.67 USD cost.\"},{\"source_id\":\"ad_01\",\"detail\":\"Control variant with 'Own an eligible IKEA dresser...' copy. Confirmed 84 outcomes at 7.95 USD cost.\"},{\"source_id\":\"delivery_524\",\"detail\":\"Funded delivery for ad_143 in scope_127.\"},{\"source_id\":\"outcome-report_1104\",\"detail\":\"Confirms 182 qualifying outcomes for ad_143.\"},{\"source_id\":\"secondary-report_613\",\"detail\":\"Confirms 11.02% rejection rate for ad_143 (78/708), passing the <= 12% limit.\"}]",
+    "rationale": "The plan allocates the full $120 budget to ad_143 in scope_127 because it demonstrated a 54% reduction in cost-per-outcome (3.67 vs 7.95 USD) in the completed ab-test_539. The improvement is attributed specifically to the copy edit 'Check your dresser model before requesting the free anchoring kit,' which pre-qualifies users and likely reduces ineligible requests, evidenced by the secondary metric staying within the 12% rejection limit. This allows us to claim the copy edit drove the efficiency gain. The plan is robust as long as the 'Check your model' friction does not significantly reduce overall click-through volume to a degree that offsets the cost savings in new, untested audience segments."
+  }
+}

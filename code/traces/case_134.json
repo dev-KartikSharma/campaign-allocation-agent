@@ -1,0 +1,70 @@
+{
+  "case_id": "case_134",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "mode": "llm",
+  "constraints": {
+    "min_confirmed_outcomes": 0,
+    "single_full_block": false,
+    "shared_caps": [],
+    "ad_contributions": {},
+    "per_arm_usd": null,
+    "one_time_fee_usd": 0.0,
+    "estimated_test_cost_usd": null,
+    "start_date": "2026-12-12",
+    "deadline_date": null,
+    "fits_deadline": null,
+    "test_slots": [],
+    "worst_case_bound": null,
+    "asks_for_proposed_test": false,
+    "asks_for_creative_rec": true,
+    "asks_for_peer_idea": false
+  },
+  "evidence_summary": {
+    "eligible_scopes": [
+      "scope_142"
+    ],
+    "ineligible_scopes": [
+      "scope_143"
+    ],
+    "deliveries_count": 3,
+    "ab_tests": [
+      "ab-test_134"
+    ],
+    "active_ad_limits": []
+  },
+  "baseline_allocations": [
+    {
+      "ad_variant_id": "ad_148",
+      "scope": {
+        "scope_id": "scope_142"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "baseline_unallocated_budget_usd": 0,
+  "llm_attempts": [
+    {
+      "attempt": 1,
+      "provider": "openai_compat",
+      "model": "auto",
+      "input_tokens": 6789,
+      "output_tokens": 2280,
+      "cost_usd": 0.0,
+      "latency_ms": 6739,
+      "guard_passed": true,
+      "guard_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "csv_row": {
+    "case_id": "case_134",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_148\",\"scope\":{\"scope_id\":\"scope_142\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": "0",
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_148\",\"scope\":{\"scope_id\":\"scope_142\"},\"spend_usd\":506.16,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.37,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_142\"},\"spend_usd\":506.16,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":7.27,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_148\",\"element\":\"Caption Headline\",\"proposed_change\":\"Retain the direct instructional caption 'Find a participating Secret Santa poster to start your gift claim.'\",\"reference\":\"arm_02 caption text from ab-test_134\",\"reason\":\"The direct instruction (Ad 148) outperformed the soft-curiosity caption (Ad 21) by 127% in claim volume, establishing that directness drives conversion for this offer.\",\"source_id\":\"ab-test_134\"},{\"ad_variant_id\":\"ad_148\",\"element\":\"Call-to-Action\",\"proposed_change\":\"Retain the 'See Details' button to align with the claim-confirmation objective.\",\"reference\":\"arm_02 CTA 'See Details'\",\"reason\":\"CTA variation was the second varied element; 'See Details' outperformed 'Learn More' by 55% in clicks (1,739 vs 1,626) with a lower rejected rate.\",\"source_id\":\"ab-test_134\"},{\"ad_variant_id\":\"ad_22\",\"element\":\"Media Duration\",\"proposed_change\":\"Adopt the 6-second video 'secret-santa-jeff-6s' for new variants, replacing the 15-second/10-second options.\",\"reference\":\"media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\",\"reason\":\"The winning creative ad_148 uses the 6-second asset; ad_22 (15s) and ad_23 (10s) share the same 'Learn More' CTA as the losing control, implying the 6s format is critical to the performance gap.\",\"source_id\":\"ad_148\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_134\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Caption: 'What if you could send a free gift' vs 'Find a participating Secret Santa poster'\",\"CTA: 'Learn More' vs 'See Details'\"],\"held_fixed\":[\"Media Asset: secret-santa-jeff-6s\",\"Audience: Adults near participating Secret Santa posters\",\"Platform: Facebook Feed (Mobile iOS)\"],\"finding\":\"ad_148 outperformed ad_21 by 127% in claims (150 vs 66) and reduced rejected claim rate by 0.73pp, confirming the single creative edit (direct caption + specific CTA) is responsible for the improvement.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_148: 'Find a participating Secret Santa poster' + 'See Details'\",\"ad_150 (New): 'Find a participating Secret Santa poster' + 'Start Claim'\"],\"varied\":[\"CTA Wording: 'See Details' vs 'Start Claim'\"],\"held_fixed\":[\"Caption: 'Find a participating Secret Santa poster to start your gift claim.'\",\"Media: 6s Jeff video\",\"Scope: scope_142\"],\"decision_rule\":\"Select CTA with >10% relative improvement in cost_per_outcome and secondary < 8.0%.\",\"estimated_cost_usd\":0.0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_148: 6s Video + Direct Caption\",\"ad_22: 15s Video + Direct Caption\"],\"varied\":[\"Video Duration: 6s vs 15s\"],\"held_fixed\":[\"Caption: 'Find a participating Secret Santa poster to start your gift claim.'\",\"CTA: 'See Details'\",\"Scope: scope_142\"],\"decision_rule\":\"Select video length with lowest cost_per_outcome while maintaining secondary < 8.0%.\",\"estimated_cost_usd\":0.0,\"available_for_test_usd\":0,\"fits_budget\":true,\"fits_deadline\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_134\",\"detail\":\"Campaign objective, budget, and secondary limit definition.\"},{\"source_id\":\"ad_148\",\"detail\":\"Winning variant: direct caption, 'See Details' CTA, 6s video.\"},{\"source_id\":\"ad_21\",\"detail\":\"Losing variant: curiosity caption, 'Learn More' CTA, 6s video.\"},{\"source_id\":\"ab-test_134\",\"detail\":\"Comparison of ad_148 vs ad_21 in scope_142.\"},{\"source_id\":\"outcome-report_1150\",\"detail\":\"Confirmed 150 qualifying outcomes for ad_148.\"},{\"source_id\":\"outcome-report_1148\",\"detail\":\"Confirmed 66 qualifying outcomes for ad_21.\"},{\"source_id\":\"secondary-report_637\",\"detail\":\"Rejected claim rate of 6.54% for ad_148.\"},{\"source_id\":\"media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\",\"detail\":\"6-second video asset used in the winning ad_148 variant.\"},{\"source_id\":\"ad_22\",\"detail\":\"15-second video variant for proposed duration testing.\"},{\"source_id\":\"ad_20\",\"detail\":\"Peer ad for Lindt in Greater London with 'Shop Now' CTA.\"}]",
+    "rationale": "The frozen plan allocates the remaining $135 to ad_148, the variant that achieved a 2.29x cost-per-outcome advantage and lower rejected claim rate in ab-test_134. The account team's attribution to a 'single creative edit' is supported, as ad_148 combined a direct instructional caption with a specific 'See Details' CTA, both of which outperformed the control's softer copy. While ad_20 (Lindt) operates in the same market, its 'Shop Now' CTA and unavailability of outcome data make it less relevant than internal variant testing. What would change the plan: if post-launch monitoring of ad_148 in scope_142 shows the rejected claim rate approaching the 8.0% limit, or if the 15-second video (ad_22) demonstrates superior cost-efficiency in a future test, the allocation should be reallocated to the new winner."
+  }
+}
